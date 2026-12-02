@@ -44,6 +44,7 @@ theme:
 nav:
   - Analisis:
     - Indice: analisis/index.md
+    - "El problema para comprar casa no es el sueldo mensual sino l": analisis/2026-12-02/index.md
     - "Cantante iraní recibe 74 latigazos por actuar sin hijab": analisis/2026-11-24/index.md
     - "Felipe González tira de ironía para acusar a Bono de apoyar ": analisis/2026-11-23/index.md
     - "Pedro Sánchez vuelve a Andalucía para activar el voto tras l": analisis/2026-11-22/index.md

@@ -4,7 +4,7 @@ description: Cómo funciona Somos El Encuadre, criterios de verificación y tran
 ---
 
 
-> 🌐 [Ler original em espanhol](../pt/sobre.md)
+> 🌐 [Ler original em espanhol](/sobre/)
 
 # Método y Proyecto
 

@@ -9,7 +9,7 @@ medio: BBC World
 ---
 
 
-> 🌐 [Original auf Spanisch lesen](../../../de/noticias/2026-11-23/002-los-di-logos-clim-ticos-de-la-onu-m-s-extensos-de.md)
+> 🌐 [Original auf Spanisch lesen](/noticias/2026-11-23/002-los-di-logos-clim-ticos-de-la-onu-m-s-extensos-de/)
 
 **Desmontando el encuadre de “Longest‑ever UN climate talks end with no deal as deep divisions exposed”**
 

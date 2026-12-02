@@ -5,7 +5,7 @@ description: "Análisis de 1800 palabras sobre la visita de Pedro Sánchez a And
 ---
 
 
-> 🌐 [Ler original em espanhol](../../../pt/analisis/2026-11-22/index.md)
+> 🌐 [Ler original em espanhol](/analisis/2026-11-22/)
 
 @@EEPROT0@@
 @@EEPROT1@@

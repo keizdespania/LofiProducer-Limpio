@@ -9,7 +9,7 @@ medio: Al Jazeera
 ---
 
 
-> 🌐 [Original auf Spanisch lesen](../../../de/noticias/2026-11-23/005-cop31-qu-viene-despu-s-del-colapso-de-las-negoc.md)
+> 🌐 [Original auf Spanisch lesen](/noticias/2026-11-23/005-cop31-qu-viene-despu-s-del-colapso-de-las-negoc/)
 
 **COP31: ¿Qué sigue después del colapso de las negociaciones climáticas de la ONU?**  
 

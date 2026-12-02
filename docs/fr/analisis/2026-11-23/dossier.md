@@ -9,8 +9,21 @@ medio: OkDiario
 ---
 
 
-> 🌐 [Lire l'original en espagnol](../../../analisis/2026-11-23/dossier.md)
+> 🌐 [Lire l'original en espagnol](/analisis/2026-11-23/dossier/)
 
+@@EEPROT0@@
+@@EEPROT1@@
+@@EEPROT2@@
+@@EEPROT3@@Inicio@@EEPROT4@@@@EEPROT5@@›@@EEPROT6@@@@EEPROT7@@Análisis@@EEPROT8@@@@EEPROT9@@›@@EEPROT10@@2026-11-23
+@@EEPROT11@@
+@@EEPROT12@@
+@@EEPROT13@@📁 Dossier Ejecutivo@@EEPROT14@@
+@@EEPROT15@@Publicado:@@EEPROT16@@ 2026-11-23 &nbsp;·&nbsp; @@EEPROT17@@Tipo:@@EEPROT18@@ Dossier Ejecutivo
+@@EEPROT19@@
+@@EEPROT20@@
+@@EEPROT21@@
+
+@@EEPROT22@@@@EEPROT23@@
 **Análisis de la manipulación mediática en el titular**
 
 | Elemento | Qué ocurre | Por qué es manipulador |
@@ -36,10 +49,22 @@ medio: OkDiario
 
 El titular de OkDiario combina **ironía**, **provocación** y **asociación de nombres** para crear un gancho que desvíe la atención de la falta de pruebas y fomente una percepción negativa inmediata. Reconocer estos mecanismos te permite no caer en la trampa de la manipulación y buscar la información completa antes de formarte una opinión.
 
-@@EEPROT0@@
+@@EEPROT24@@
 
 
-@@EEPROT1@@
+@@EEPROT25@@
 
 
-@@EEPROT2@@
+@@EEPROT26@@
+
+@@EEPROT27@@
+
+@@EEPROT28@@
+@@EEPROT29@@
+@@EEPROT30@@𝕏 Compartir@@EEPROT31@@
+@@EEPROT32@@@ Threads@@EEPROT33@@
+@@EEPROT34@@in LinkedIn@@EEPROT35@@
+@@EEPROT36@@✈ Telegram@@EEPROT37@@
+@@EEPROT38@@
+@@EEPROT39@@
+@@EEPROT40@@

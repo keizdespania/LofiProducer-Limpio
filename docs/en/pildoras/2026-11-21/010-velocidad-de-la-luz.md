@@ -2,7 +2,7 @@
 title: "La velocidad de la luz en el vacío: 299.792.458 m/s"
 ---
 
-> 🌐 [Read original in Spanish](../../../en/pildoras/2026-11-21/010-velocidad-de-la-luz.md)
+> 🌐 [Read original in Spanish](/pildoras/2026-11-21/010-velocidad-de-la-luz/)
 
 dato: "299792458"
 ---

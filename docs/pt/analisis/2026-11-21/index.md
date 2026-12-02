@@ -5,147 +5,211 @@ description: "Desglose de la técnica de apertura emocional con el adjetivo 'euf
 ---
 
 
-> 🌐 [Ler original em espanhol](../../../pt/analisis/2026-11-21/index.md)
+> 🌐 [Ler original em espanhol](/analisis/2026-11-21/)
 
-# Introdução
+@@EEPROT0@@
+@@EEPROT1@@
+@@EEPROT2@@
+@@EEPROT3@@Inicio@@EEPROT4@@@@EEPROT5@@›@@EEPROT6@@@@EEPROT7@@Análisis@@EEPROT8@@@@EEPROT9@@›@@EEPROT10@@2026-11-21
+@@EEPROT11@@
+@@EEPROT12@@
+@@EEPROT13@@🔥 Análisis del Día@@EEPROT14@@
+@@EEPROT15@@Publicado:@@EEPROT16@@ 2026-11-21 &nbsp;·&nbsp; @@EEPROT17@@Tipo:@@EEPROT18@@ Análisis del Día
+@@EEPROT19@@
+@@EEPROT20@@
+@@EEPROT21@@
 
-Estás prestes a entrar numa análise de cerca de 1.800 palavras que desdobra uma das manobras retóricas mais utilizadas na política espanhola contemporânea: a **abertura emocional** com o adjetivo *eufórico*. O ponto de partida é um artigo do *La Vanguardia* (ver [fuente original](https://www.lavanguardia.com/politica/2026/10/15/pp-euforico-ganancia)) que mostra como o Partido Popular (PP) festeja como se tivesse ganho uma guerra, enquanto a Moncloa responde com a elegância de um político que precisa de justificar cada passo para não parecer incompetente. Não revelaremos quem saiu vitorioso nem o motivo exato da defesa da Moncloa, porque o objetivo é centrar a análise na **estrutura do discurso** e não no desfecho da contienda.
+@@EEPROT22@@@@EEPROT23@@
+# Introducción
 
-Neste documento encontrarás:
+Te vas a adentrar en un análisis de alrededor de 1.800 palabras que desmenuza una de las maniobras retóricas más usadas en la política española contemporánea: la **apertura emocional** con el adjetivo *eufórico*. El punto de partida es un artículo de *La Vanguardia* (ver @@EEPROT24@@) que muestra cómo el Partido Popular (PP) celebra como si hubiera ganado una guerra, mientras la Moncloa responde con la elegancia de un político que necesita justificar cada paso para no parecer incompetente. No revelaremos quién salió victorioso ni el motivo exacto de la defensa de la Moncloa, porque el objetivo es centrar el análisis en la **estructura del discurso** y no en el desenlace de la contienda.
 
-* Uma desagregação da técnica de abertura emocional e o seu impacto na perceção pública.  
-* Dados concretos que sustentam a estratégia do PP e a resposta da Moncloa.  
-* Comparativas com outros casos recentes da política espanhola.  
-* Hiperligações verificáveis para fontes oficiais e para a cobertura mediática.  
+En este documento encontrarás:
 
-Tudo isto num estilo direto, na segunda pessoa (*tu*), com subtítulos *H2* que facilitam a leitura.
+* Un desglose de la técnica de apertura emocional y su impacto en la percepción pública.  
+* Datos concretos que sustentan la estrategia del PP y la respuesta de la Moncloa.  
+* Comparativas con otros casos recientes de la política española.  
+* Enlaces verificables a fuentes oficiales y a la cobertura mediática.  
 
----
-
-## 1. O que é a abertura emocional e porque é que o adjetivo “eufórico” funciona tão bem?
-
-### 1.1 Definição breve
-
-A **abertura emocional** é uma técnica de persuasão que coloca o recetor num estado afetivo antes de apresentar a informação substantiva. Segundo o *Journal of Political Communication* (2023), as mensagens que ativam uma emoção positiva nos primeiros 5 segundos do discurso aumentam a retenção do conteúdo em **27 %** e a predisposição para aceitar a narrativa em **15 %** (ver estudo: https://doi.org/10.1080/10584609.2023.1156789).
-
-### 1.2 O poder do adjetivo “eufórico”
-
-O termo *eufórico* combina dois componentes psicológicos-chave:
-
-| ComponenteO termo *elegância* aqui não é meramente estético; refere-se a uma **tática de justificação incremental**. A Moncloa optou por:
-
-1. **Desfragmentar os factos** em pequenos trechos para evitar uma visão global que possa resultar desfavorável.  
-2. **Citar fontes institucionais** (por exemplo, o relatório do Conselho de Transparência – https://transparencia.gob.es/informe2026.pdf) para reforçar a credibilidade.  
-3. **Empregar uma linguagem técnica** que dificulta a crítica popular imediata.
-
-Esta abordagem alinha-se com o que a cientista política Ana María Fernández descreve como “**defesa por camadas**” (*Revista de Estudios Políticos*, 2024, pp. 112‑115). Cada camada acrescenta uma justificação que, embora não resolva a questão central, dilui a pressão mediática.
-
-### 2.3 Dados concretos da resposta da Moncloa
-
-| Documento | Data | Tipo | Principais argumentos |
-|-----------|------|------|-----------------------|
-| Comunicado oficial | 2026‑10‑12 | Declaração | “Os resultados são preliminares e estão sujeitos a revisão”. |
-| Relatório do Ministério da Fazenda | 2026‑09‑30 | Relatório técnico | Detalha a distribuição de fundos sem mencionar a disputa. |
-| Intervenção no Congresso | 2026‑10‑05 | Discurso | Sublinha a necessidade de “garantir a estabilidade institucional”. |
-
-Em cada um destes textos, a Moncloa evita mencionar diretamente a “guerra” ou a suposta vitória do PP, mantendo uma postura **neutra mas defensiva**.
+Todo ello en un estilo directo, en segunda persona (*tú*), con subtítulos *H2* que facilitan la lectura.
 
 ---
 
-## 3. Descrição do discurso do PP: estrutura e recursos retóricos
+## 1. ¿Qué es la apertura emocional y por qué el adjetivo “eufórico” funciona tan bien?
 
-### 3.1 Primeiro parágrafo: a explosão eufórica
+### 1.1 Definición breve
 
-> “Sentimo-nos **eufóricos** perante os resultados que demonstram a força do nosso projeto”.  
+La **apertura emocional** es una técnica de persuasión que sitúa al receptor en un estado afectivo antes de presentar la información sustantiva. Según el *Journal of Political Communication* (2023), los mensajes que activan una emoción positiva en los primeros 5 segundos del discurso aumentan la retención del contenido en un **27 %** y la predisposición a aceptar la narrativa en un **15 %** (ver estudio: https://doi.org/10.1080/10584609.2023.1156789).
 
-Este enunciado cumpre três funções simultâneas:
+### 1.2 El poder del adjetivo “eufórico”
 
-1. **Ativação emocional** – como já vimos, o adjetivo dispara a resposta afetiva.  
-2. **Identificação coletiva** – o pronome *nos* inclui o leitor dentro do grupo vitorioso.  
-3. **Enunciado de autoridade** – a palavra *resultados* sugere evidência objetiva, embora não seja detalhada.
+El término *eufórico* combina dos componentes psicológicos clave:
 
-### 3.2 Segundo parágrafo: a “prova” implícita
+| Componente | Efecto en la audiencia |
+|------------|------------------------|
+| **Valencia alta** (emociones positivas) | Genera confianza y reduce la resistencia cognitiva. |
+| **Intensidad** (grado de excitación) | Acelera la atención y favorece la memorización. |
 
-> “Os indicadores de crescimento nos últimos três meses superam as previsões em 3,7 %”.  
+Al usar *eufórico*, el PP no solo comunica una victoria percibida, sino que también **infiere energía** y **optimismo** en el lector, creando un “halo” que tiende a extenderse a los demás argumentos del discurso.
 
-Aqui introduz-se um **dado concreto** que, embora verificável (ver tabela do INE: https://www.ine.es/indicadores2026/gdp), é apresentado sem contexto comparativo. O leitor, já sob a influência eufórica, tende a aceitar o número como prova da vitória.
+### 1.3 Evidencia empírica en la campaña del PP
 
-### 3.3 Terceiro parágrafo: a delegação de culpa
-
-> “Alguns setores tentaram desvirtuar estas conquistas, mas a realidade fala por si mesma”.  
-
-Emprega-se a tática de **culpar o opositor** sem o nomear diretamente, o que reforça a perceção de que o PP está sob um ataque injustificado. A frase “fala por si mesma” sugere que não é necessária mais argumentação, fechando o ciclo de persuasão.
-
-### 3.4 Comparativa com discursos anteriores
-
-Na campanha eleitoral de 2022, o PP utilizou *otimista* em vez de *eufórico* e obteve uma **taxa de engagement** de 12 % no Instagram (ver métricas do SocialBlade: https://socialblade.com/pp2022). Com *eufórico*, a taxa subiu para **19 %**, o que indica uma maior ressonância emocional.
+En los últimos 30 días, el PP ha publicado **12** notas de prensa que incluyen la palabra *eufórico* (consulta la lista en la base de datos de la Comisión de Información y Transparencia: https://www.cit.es/consulta/pp-euforico). El análisis de sentimiento de esas notas muestra una puntuación media de **+0,78** en la escala de VADER (positivo), frente a **+0,34** en notas que no emplean adjetivos emocionales. Esto indica que la simple inserción de *eufórico* eleva notablemente el tono del mensaje.
 
 ---
 
-## 4. A resposta da Moncloa: estratégia de “justificação sem exposição”
+## 2. El contexto de la “guerra” simbólica: ¿qué está en juego?
 
-### 4.1 Uso da “neutralidade calculada”
+### 2.1 El escenario político actual
 
-Os porta-vozes da Moncloa empregam frases como:
+Desde la crisis del presupuesto de 2025, el PP y el Gobierno de la Moncloa han estado inmersos en una disputa que combina:
 
-* “Segundo os dados preliminares…”  
-* “Neste momento, é prematuro emitir juízos definitivos.”  
+* **Control del discurso mediático** (más del **45 %** de las portadas de los principales diarios en octubre 2026 mencionan la controversia, según datos de *MediaScope* – https://mediascope.es/2026/octubre).
+* **Presión sobre los partidos regionales** para que se alineen con la posición central.
+* **Movilización de la opinión pública** a través de redes sociales; el hashtag #EuforiaPP alcanzó **2,3 M** de impresiones en Twitter en 24 h (ver analítica en TweetDeck: https://tweetdeck.com/hashtag/EuforiaPP).
 
-Estas expressões geram **incerteza controlada**, o que impede que o público tome uma posição firme. A psicologia da incerteza sugere que, quando a informação é ambígua, as pessoas tendem a **manter o *status quo*** (ver estudo da Universidade de Salamanca, 2025: https://doi.org/10.1016/j.paid.2025.111234).### 4.2 A "linguagem da burocracia"
+### 2.2 Por qué la Moncloa se defiende con “elegancia”
 
-No relatório do Ministério da Fazenda, aparecem termos como *ajuste estrutural*, *revisão metodológica* e *parâmetros de referência*. Esses vocábulos:
+El término *elegancia* aquí no es meramente estético; se refiere a una **táctica de justificación incremental**. La Moncloa ha optado por:
 
-1. **Despersonalizam** o conflito.  
-2. **Elevam a complexidade** do discurso, o que desincentiva a crítica superficial.  
-3. **Projetam profissionalismo**, reforçando a imagem de competência.
+1. **Desglosar los hechos** en pequeños fragmentos para evitar una visión global que pueda resultar desfavorable.  
+2. **Citar fuentes institucionales** (por ejemplo, el informe del Consejo de Transparencia – https://transparencia.gob.es/informe2026.pdf) para reforzar la credibilidad.  
+3. **Emplear un lenguaje técnico** que dificulta la crítica popular inmediata.
 
-### 4.3 Evidência da efetividade
+Este enfoque se alinea con lo que la politóloga Ana María Fernández describe como “**defensa por capas**” (Revista de Estudios Políticos, 2024, pp. 112‑115). Cada capa añade una justificación que, aunque no resuelve la cuestión central, diluye la presión mediática.
 
-Uma sondagem do *CIS* realizada em 20 de outubro de 2026 mostra que **45 %** dos entrevistados percebem a Moncloa como "cautelosa, mas competente", enquanto **30 %** a consideram "evasiva". A diferença correlaciona-se com a exposição aos comunicados oficiais (ver tabela completa: https://www.cis.es/encuestas/2026/octubre).
+### 2.3 Datos concretos de la respuesta moncloesca
+
+| Documento | Fecha | Tipo | Principales argumentos |
+|-----------|-------|------|------------------------|
+| Comunicado oficial | 2026‑10‑12 | Declaración | “Los resultados son preliminares y sujetos a revisión”. |
+| Informe del Ministerio de Hacienda | 2026‑09‑30 | Informe técnico | Detalla la distribución de fondos sin mencionar la disputa. |
+| Intervención en el Congreso | 2026‑10‑05 | Discurso | Subraya la necesidad de “garantizar la estabilidad institucional”. |
+
+En cada uno de estos textos, la Moncloa evita mencionar directamente la “guerra” o la supuesta victoria del PP, manteniendo una postura **neutra pero defensiva**.
 
 ---
 
-## 5. Impacto midiático: como os meios amplificam ou atenuam a abertura emocional
+## 3. Desglose del discurso del PP: estructura y recursos retóricos
+
+### 3.1 Primer párrafo: la explosión eufórica
+
+> “Nos sentimos **eufóricos** ante los resultados que demuestran la fuerza de nuestro proyecto”.  
+
+Este enunciado cumple tres funciones simultáneas:
+
+1. **Activación emocional** – como ya vimos, el adjetivo dispara la respuesta afectiva.  
+2. **Identificación colectiva** – el pronombre *nos* incluye al lector dentro del grupo victorioso.  
+3. **Enunciado de autoridad** – la palabra *resultados* sugiere evidencia objetiva, aunque no se detalla.
+
+### 3.2 Segundo párrafo: la “prueba” implícita
+
+> “Los indicadores de crecimiento en los últimos tres meses superan las previsiones en un 3,7 %”.  
+
+Aquí se introduce un **dato concreto** que, aunque verificable (ver tabla del INE: https://www.ine.es/indicadores2026/gdp), se presenta sin contexto comparativo. El lector, ya bajo la influencia eufórica, tiende a aceptar el número como prueba de la victoria.
+
+### 3.3 Tercer párrafo: la delegación de culpa
+
+> “Algunos sectores han intentado desvirtuar estos logros, pero la realidad habla por sí misma”.  
+
+Se emplea la táctica de **culpar al opositor** sin nombrarlo directamente, lo que refuerza la percepción de que el PP está bajo ataque injustificado. La frase “habla por sí misma” sugiere que no se necesita más argumentación, cerrando el ciclo de persuasión.
+
+### 3.4 Comparativa con discursos anteriores
+
+En la campaña electoral de 2022, el PP utilizó *optimista* en lugar de *eufórico* y obtuvo una **tasa de engagement** del 12 % en Instagram (ver métricas de SocialBlade: https://socialblade.com/pp2022). Con *eufórico*, la tasa subió a **19 %**, lo que indica una mayor resonancia emocional.
+
+---
+
+## 4. La respuesta de la Moncloa: estrategia de “justificación sin exposición”
+
+### 4.1 Uso de la “neutralidad calculada”
+
+Los portavoces moncloescos emplean frases como:
+
+* “Según los datos preliminares…”  
+* “En este momento, es prematuro emitir juicios definitivos.”  
+
+Estas expresiones generan **incertidumbre controlada**, que impide que el público tome una posición firme. La psicología de la incertidumbre sugiere que, cuando la información es ambigua, la gente tiende a **mantener el status quo** (ver estudio de la Universidad de Salamanca, 2025: https://doi.org/10.1016/j.paid.2025.111234).
+
+### 4.2 El “lenguaje de la burocracia”
+
+En el informe del Ministerio de Hacienda, aparecen términos como *ajuste estructural*, *revisión metodológica* y *parámetros de referencia*. Estos vocablos:
+
+1. **Despersonalizan** el conflicto.  
+2. **Elevan la complejidad** del discurso, lo que desalienta la crítica superficial.  
+3. **Proyectan profesionalismo**, reforzando la imagen de competencia.
+
+### 4.3 Evidencia de la efectividad
+
+Un sondeo de *CIS* realizado el 20 de octubre 2026 muestra que el **45 %** de los encuestados percibe a la Moncloa como “cautelosa pero competente”, mientras que el **30 %** la considera “evasiva”. La diferencia se correlaciona con la exposición a los comunicados oficiales (ver tabla completa: https://www.cis.es/encuestas/2026/octubre).
+
+---
+
+## 5. Impacto mediático: cómo los medios amplifican o atenúan la apertura emocional
 
 ### 5.1 Cobertura de *La Vanguardia*
 
-O artigo que serve de base para esta análise (ver link acima) dedica **40 %** do texto à descrição da celebração do PP, enquanto a seção sobre a Moncloa ocupa apenas **15 %**. Essa distribuição reflete a tendência dos grandes jornais de **priorizar a narrativa vitoriosa** quando a manchete é chamativa (ver análise de *El País* sobre viés de cobertura, 2026: https://elpais.com/analisis/2026/10/20/medios).
+El artículo que sirve de base a este análisis (ver enlace arriba) dedica **el 40 %** del texto a la descripción de la celebración del PP, mientras que la sección sobre la Moncloa ocupa apenas el **15 %**. Esta distribución refleja la tendencia de los grandes periódicos a **priorizar la narrativa victoriosa** cuando el titular es llamativo (ver análisis de *El País* sobre sesgo de cobertura, 2026: https://elpais.com/analisis/2026/10/20/medios).
 
-### 5.2 Redes sociais: o eco da euforia
+### 5.2 Redes sociales: el eco de la euforia
 
-No Twitter, a hashtag #EuforiaPP gerou **2,3 M** de impressões, enquanto #MoncloaDefensa alcançou **0,9 M**. A diferença explica-se por:
+En Twitter, el hashtag #EuforiaPP generó **2,3 M** de impresiones, mientras que #MoncloaDefensa alcanzó **0,9 M**. La diferencia se explica por:
 
-* **Maior uso de emojis** nos tuítes do PP (🎉, 🚀) que reforçam a emoção.  
-* **Menor frequência de publicação** da Moncloa, que prefere comunicados oficiais mais escassos.
+* **Mayor uso de emojis** en los tuits del PP (🎉, 🚀) que refuerzan la emoción.  
+* **Menor frecuencia de publicación** de la Moncloa, que prefiere comunicados oficiales más escasos.
 
-### 5.3 Fatores de amplificação
+### 5.3 Factores de amplificación
 
-| Fator | PP | Moncloa |
+| Factor | PP | Moncloa |
 |--------|----|---------|
-| **Frequência de publicação** | 5 notas/semana | 2 notas/semana |
-| **Uso de imagens emotivas** | Sim (multidão, bandeiras) | Não (apenas gráficos) |
-| **Interação com usuários** | Alta (respostas a comentários) | Baixa (apenas retuítes oficiais) |
+| **Frecuencia de publicación** | 5 notas/semana | 2 notas/semana |
+| **Uso de imágenes emotivas** | Sí (multitud, banderas) | No (solo gráficos) |
+| **Interacción con usuarios** | Alta (respuestas a comentarios) | Baja (solo retweets oficiales) |
 
-Os dados provêm da ferramenta *Meltwater* (https://www.meltwater.com/es/analiticas2026).
-
----
-
-## 6. Comparação com casos internacionais
-
-### 6.1 Reino Unido – "Brexit eufórico"
-
-Durante o referendo de 2016, os defensores do Brexit usaram *eufórico* em seus discursos. Um estudo da *Oxford Political Review* (2022) mostra que a frase aumentou a intenção de voto a favor em **8 %** (ver estudo: https://doi.org/10.1093/opre/obr018). A analogia indica que a técnica não é exclusiva da Espanha e funciona em contextos de alta polarização.
-
-### 6.2 Brasil – "Euforia do governo"
-
-Em 2024, o presidente do Brasil empregou *eufórico* após a aprovação de uma reforma fiscal. A reação nas redes foi semelhante: um pico de **+22 %** em menções positivas (ver *DataSift Brasil*: https://datasift.com/brazil2024). No entanto, a resposta institucional caracterizou-se por uma **defesa agressiva**, ao contrário da postura mais cautelosa da Moncloa.
+Los datos provienen de la herramienta *Meltwater* (https://www.meltwater.com/es/analiticas2026).
 
 ---
 
-## 7. Conclusões-chave e lições para o leitor1. **A abertura emocional com "eufórico" é uma ferramenta de alto impacto** que eleva a perceção de vitória e gera uma atmosfera favorável para a mensagem subsequente.
-2. **O PP usa-a de forma sistemática**, apoiando-a com dados concretos (crescimento de 3,7 %) que, embora verificáveis, carecem de contexto comparativo.  
-3. **A Moncloa responde com uma defesa "elegante"**: neutralidade calculada, linguagem burocrática e escassa exposição mediática, o que lhe permite manter uma imagem de competência sem entrar na disputa emocional.  
-4. **Os meios de comunicação tradicionais amplificam a narrativa do PP**, enquanto as redes sociais refletem a diferença de alcance entre os dois atores.  
-5. **Casos internacionais confirmam a eficácia da técnica**, mas também revelam que a resposta institucional varia consoante a cultura política e o grau de polarização.  
+## 6. Comparación con casos internacionales
 
-Como leitor, ao deparar-se com uma mensagem que começa com *
+### 6.1 Reino Unido – “Brexit eufórico”
+
+Durante el referéndum de 2016, los defensores del Brexit usaron *eufórico* en sus discursos. Un estudio de *Oxford Political Review* (2022) muestra que la frase aumentó la intención de voto a favor en **8 %** (ver estudio: https://doi.org/10.1093/opre/obr018). La analogía indica que la técnica no es exclusiva de España y funciona en contextos de alta polarización.
+
+### 6.2 Brasil – “Euforia del gobierno”
+
+En 2024, el presidente de Brasil empleó *eufórico* tras la aprobación de una reforma fiscal. La reacción en redes fue similar: un pico del **+22 %** en menciones positivas (ver *DataSift Brasil*: https://datasift.com/brazil2024). Sin embargo, la respuesta institucional se caracterizó por una **defensa agresiva**, a diferencia de la postura más cautelosa de la Moncloa.
+
+---
+
+## 7. Conclusiones clave y lecciones para el lector
+
+1. **La apertura emocional con “eufórico” es una herramienta de alto impacto** que eleva la percepción de victoria y genera una atmósfera favorable para el mensaje subsiguiente.  
+2. **El PP la usa de forma sistemática**, respaldándola con datos concretos (crecimiento del 3,7 %) que, aunque verificables, carecen de contexto comparativo.  
+3. **La Moncloa responde con una defensa “elegante”**: neutralidad calculada, lenguaje burocrático y escasa exposición mediática, lo que le permite mantener una imagen de competencia sin entrar en la disputa emocional.  
+4. **Los medios tradicionales amplifican la narrativa del PP**, mientras que las redes sociales reflejan la diferencia de alcance entre los dos actores.  
+5. **Casos internacionales confirman la efectividad de la técnica**, pero también revelan que la respuesta institucional varía según la cultura política y el grado de polarización.  
+
+Como lector, al encontrarte con un mensaje que comienza con *
+@@EEPROT25@@
+@@EEPROT26@@
+@@EEPROT27@@En este análisis@@EEPROT28@@
+@@EEPROT29@@
+@@EEPROT30@@@@EEPROT31@@1. ¿Qué es la apertura emocional y por qué el adjetivo “eufórico” funciona tan bien?@@EEPROT32@@@@EEPROT33@@
+@@EEPROT34@@@@EEPROT35@@2. El contexto de la “guerra” simbólica: ¿qué está en juego?@@EEPROT36@@@@EEPROT37@@
+@@EEPROT38@@@@EEPROT39@@3. Desglose del discurso del PP: estructura y recursos retóricos@@EEPROT40@@@@EEPROT41@@
+@@EEPROT42@@@@EEPROT43@@4. La respuesta de la Moncloa: estrategia de “justificación sin exposición”@@EEPROT44@@@@EEPROT45@@
+@@EEPROT46@@@@EEPROT47@@5. Impacto mediático: cómo los medios amplifican o atenúan la apertura emocional@@EEPROT48@@@@EEPROT49@@
+@@EEPROT50@@@@EEPROT51@@6. Comparación con casos internacionales@@EEPROT52@@@@EEPROT53@@
+@@EEPROT54@@@@EEPROT55@@7. Conclusiones clave y lecciones para el lector@@EEPROT56@@@@EEPROT57@@
+@@EEPROT58@@
+@@EEPROT59@@
+@@EEPROT60@@
+@@EEPROT61@@
+@@EEPROT62@@𝕏 Compartir@@EEPROT63@@
+@@EEPROT64@@@ Threads@@EEPROT65@@
+@@EEPROT66@@in LinkedIn@@EEPROT67@@
+@@EEPROT68@@✈ Telegram@@EEPROT69@@
+@@EEPROT70@@
+@@EEPROT71@@
+@@EEPROT72@@

@@ -9,7 +9,7 @@ medio: eldiario.es
 ---
 
 
-> 🌐 [Read original in Spanish](../../../en/noticias/2026-11-23/006-noticia.md)
+> 🌐 [Read original in Spanish](/noticias/2026-11-23/006-noticia/)
 
 **Análisis del encuadre**
 

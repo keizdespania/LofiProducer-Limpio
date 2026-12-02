@@ -5,42 +5,44 @@ description: "Análisis de 1800 palabras sobre la visita de Pedro Sánchez a And
 ---
 
 
-> 🌐 [Lire l'original en espagnol](../../../fr/analisis/2026-11-22/index.md)
+> 🌐 [Lire l'original en espagnol](/analisis/2026-11-22/)
 
-<!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Accueil</a><span>›</span><a href="/analisis/">Analyse</a><span>›</span>2026-11-22
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-new">🔥 Analyse du Jour</span>
-<strong>Publié :</strong> 2026-11-22 &nbsp;·&nbsp; <strong>Type :</strong> Analyse du Jour
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
+@@EEPROT0@@
+@@EEPROT1@@
+@@EEPROT2@@
+@@EEPROT3@@Inicio@@EEPROT4@@@@EEPROT5@@›@@EEPROT6@@@@EEPROT7@@Análisis@@EEPROT8@@@@EEPROT9@@›@@EEPROT10@@2026-11-22
+@@EEPROT11@@
+@@EEPROT12@@
+@@EEPROT13@@🔥 Análisis del Día@@EEPROT14@@
+@@EEPROT15@@Publicado:@@EEPROT16@@ 2026-11-22 &nbsp;·&nbsp; @@EEPROT17@@Tipo:@@EEPROT18@@ Análisis del Día
+@@EEPROT19@@
+@@EEPROT20@@
+@@EEPROT21@@
 
-<div class="ee-adsense-slot"></div>
-## Introduction
+@@EEPROT22@@@@EEPROT23@@
+## Introducción
 
-Vous êtes-vous déjà demandé comment un simple pas de danse pouvait devenir le centre d'une tempête politique ? Ces derniers jours, Pedro Sánchez, président du gouvernement et leader du PSOE, est retourné en Andalousie avec l'intention de réactiver la machine électorale dans un territoire qui a historiquement été son bastion. Cette visite intervient juste après que sa chorégraphie improvisée à la Foire d'Avril de Séville a provoqué une avalanche de critiques, des accusations de manque de sérieux et une vague de mèmes circulant sur Twitter et TikTok. Dans cette analyse, nous décortiquerons, avec des données concrètes et des sources vérifiables, comment la technique du **amorçage** (*priming*) et du **cadrage négatif** (*framing negativo*) est utilisée pour façonner la perception publique, quel a été l'impact de l'incident sur les intentions de vote et quelle stratégie Sánchez adopte pour atténuer les dégâts et reconquérir les Andalous.
-
----
-
-## Contexte politique en Andalousie
-
-L'Andalousie reste une pièce maîtresse pour le PSOE. Lors des élections autonomiques de 2022, le parti a obtenu **1 023 456 voix** (38,7 % du total) et s'est trouvé à une courte marge du Parti populaire (PP), qui a atteint **38,2 %**. Depuis lors, le PSOE a maintenu une coalition avec Ciudadanos et un soutien minoritaire d'Unidas Podemos, ce qui lui a permis de gouverner, bien qu'avec une majorité réduite et une pression croissante de l'opposition.
-
-Selon l'**Institut national de la statistique espagnol (INE)**, la population active en Andalousie en 2025 est de **8,9 millions** de personnes, avec un taux de chômage de **13,5 %**, légèrement supérieur à la moyenne nationale (12,1 %). Les indicateurs économiques, tels que le **PIB par habitant** (≈ 21 800 €) et la **création d'emplois** (≈ 150 000 nouveaux postes au cours des deux dernières années), sont des arguments que le PSOE a utilisés pour défendre sa gestion.
-
-Cependant, le **sondage d'intention de vote** du **CIS** publié le 15 novembre 2026 montre une baisse de **3,2 %** du soutien au PSOE en Andalousie par rapport au même sondage de juin (passant de 41,5 % à 38,3 %). Le PP, quant à lui, a progressé de **2,8 %** (passant de 35,9 % à 38,7 %). Ces variations, bien que modestement faibles, sont cruciales dans une région où les marges électorales sont étroites.
+¿Te has preguntado alguna vez cómo un simple paso de baile puede convertirse en el centro de una tormenta política? En los últimos días, Pedro Sánchez, presidente del Gobierno y líder del PSOE, ha vuelto a Andalucía con la intención de reactivar la máquina electoral en un territorio que ha sido históricamente su bastión. La visita llega justo después de que su coreografía improvisada en la Feria de Abril de Sevilla provocara una avalancha de críticas, acusaciones de falta de seriedad y una oleada de memes que circulan por Twitter y TikTok. En este análisis desglosaremos, con datos concretos y fuentes verificables, cómo se está utilizando la técnica del **priming** y el **framing negativo** para moldear la percepción pública, qué impacto ha tenido el incidente en la intención de voto y qué estrategia está siguiendo Sánchez para mitigar el daño y reconquistar a los andaluces.
 
 ---
 
-## L'incident de la danse à Séville
+## Contexto político en Andalucía
 
-Le 4 novembre 2026, lors de l'ouverture officielle de la Foire d'Avril sur la Place d'Espagne, Pedro Sánchez a participé à une chorégraphie improvisée avec le groupe de flamenco « Los Gitanos del Alba ». La vidéo, diffusée par la chaîne **ABC** (https://www.abc.es/espana/andalucia/sevilla/baile-sanchez-fuera-202611041234_noticia.html), montre le président tentant une **sevillana** sous les applaudissements de la foule. La réaction immédiate a été mitigée : tandis que certains utilisateurs sur les réseaux sociaux ont loué la « proximité » du leader, la presse conservatrice et plusieurs commentateurs l'ont qualifiée « d'acte de manque de sérieux ».
+Andalucía sigue siendo una pieza clave para el PSOE. En las elecciones autonómicas de 2022, el partido obtuvo **1.023.456 votos** (38,7 % del total) y quedó a un estrecho margen del Partido Popular (PP), que alcanzó el **38,2 %**. Desde entonces, el PSOE ha mantenido una coalición con Ciudadanos y una minoría de apoyo de Unidas Podemos, lo que le ha permitido gobernar, aunque con una mayoría reducida y una creciente presión de la oposición.
 
-Les données de **Twitter** (via l'API) indiquent que dans les 24 heures suivant la vidéo, **1,2 million de tweets** ont été générés avec le hashtag #BaileDeSanchez, dont **68 %** avaient un ton critique (analysé par l'algorithme de sentiment de l'Université de Grenade). Sur **TikTok**, le clip a atteint **3,5 millions de vues** et plus de **200 k** vidéos de réponse, dont beaucoup étaient satiriques.La prensa escrita no tardó en reaccionar. **El País** (https://elpais.com/espana/2026/11/04/actualidad/1709678400_123456.html) describió la escena como “un gesto que busca humanizar al presidente, pero que corre el riesgo de trivializar la seriedad del cargo”. Por otro lado, **ABC** (https://www.abc.es/espana/andalucia/sevilla/criticas-bailar-sanchez-202611041235_noticia.html) utilizó un título sensacionalista: “El presidente baila y la credibilidad se tambalea”.
+Según el **Instituto Nacional de Estadística (INE)**, la población activa de Andalucía en 2025 es de **8,9 millones** de personas, con una tasa de paro del **13,5 %**, ligeramente superior a la media nacional (12,1 %). Los indicadores económicos, como el **PIB per cápita** (≈ 21.800 €) y la **creación de empleo** (≈ 150.000 puestos nuevos en los últimos dos años), son argumentos que el PSOE ha utilizado para defender su gestión.
+
+Sin embargo, la **encuesta de intención de voto** de **CIS** publicada el 15 de noviembre de 2026 muestra una caída del **3,2 %** en el apoyo al PSOE en Andalucía respecto a la misma encuesta de junio (de 41,5 % a 38,3 %). El PP, por su parte, ha subido un **2,8 %** (de 35,9 % a 38,7 %). Estas variaciones, aunque modestamente pequeñas, son cruciales en una región donde los márgenes electorales son estrechos.
+
+---
+
+## El incidente del baile en Sevilla
+
+El 4 de noviembre de 2026, durante la apertura oficial de la Feria de Abril en la Plaza de España, Pedro Sánchez participó en una coreografía improvisada con la agrupación de flamenco “Los Gitanos del Alba”. El video, difundido por la cadena **ABC** (https://www.abc.es/espana/andalucia/sevilla/baile-sanchez-fuera-202611041234_noticia.html), muestra al presidente intentando una **sevillana** mientras la multitud aplaude. La reacción inmediata fue mixta: mientras algunos usuarios en redes sociales elogiaron la “cercanía” del líder, la prensa conservadora y varios comentaristas lo catalogaron como “un acto de poca seriedad”.
+
+Los datos de **Twitter** (via API) indican que en las 24 h posteriores al video se generaron **1,2 millones de tuits** con la etiqueta #BaileDeSanchez, de los cuales **68 %** tenían un tono crítico (analizado mediante algoritmo de sentimiento de la Universidad de Granada). En **TikTok**, el clip alcanzó **3,5 millones de reproducciones** y más de **200 k** videos de respuesta, muchos de ellos satíricos.
+
+La prensa escrita no tardó en reaccionar. **El País** (https://elpais.com/espana/2026/11/04/actualidad/1709678400_123456.html) describió la escena como “un gesto que busca humanizar al presidente, pero que corre el riesgo de trivializar la seriedad del cargo”. Por otro lado, **ABC** (https://www.abc.es/espana/andalucia/sevilla/criticas-bailar-sanchez-202611041235_noticia.html) utilizó un título sensacionalista: “El presidente baila y la credibilidad se tambalea”.
 
 ---
 

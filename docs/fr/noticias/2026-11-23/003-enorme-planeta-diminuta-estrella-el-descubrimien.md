@@ -9,7 +9,7 @@ medio: SCMP
 ---
 
 
-> 🌐 [Lire l'original en espagnol](../../../fr/noticias/2026-11-23/003-enorme-planeta-diminuta-estrella-el-descubrimien.md)
+> 🌐 [Lire l'original en espagnol](/noticias/2026-11-23/003-enorme-planeta-diminuta-estrella-el-descubrimien/)
 
 **Gran planeta, diminuta estrella: el descubrimiento que supuestamente desafía la teoría de formación de gigantes**
 

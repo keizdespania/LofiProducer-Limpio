@@ -5,7 +5,7 @@ source: "Cadena SER"
 ---
 
 
-> 🌐 [Ler original em espanhol](../../../pt/noticias/2026-11-21/004-israeli-settlers-occupy-eight-palestinian-homes-in.md)
+> 🌐 [Ler original em espanhol](/noticias/2026-11-21/004-israeli-settlers-occupy-eight-palestinian-homes-in/)
 
 Según Cadena SER, esta madrugada los colonos israelíes, acompañados por un destacamento del ejército, se adueñaron de ocho viviendas palestinas en Jericó. La operación, que contó con la presencia visible de tanques y vehículos blindados, se realizó bajo la excusa de una supuesta “operación de seguridad”. Los soldados, en uniforme, aseguraron que la medida respondía a órdenes superiores y que cualquier intento de resistencia sería neutralizado.  
 

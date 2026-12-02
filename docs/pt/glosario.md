@@ -4,7 +4,7 @@ hide:
 ---
 
 
-> 🌐 [Ler original em espanhol](../pt/glosario.md)
+> 🌐 [Ler original em espanhol](/glosario/)
 
 @@EEPROT0@@
   @@EEPROT1@@El Arsenal Cognitivo@@EEPROT2@@

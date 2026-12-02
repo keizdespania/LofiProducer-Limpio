@@ -5,18 +5,25 @@ hide:
 
 <div class="holo-hero">
 <h1>El Archivo del Anti-Medio</h1>
-<p>Todo nuestro arsenal. 66 análisis publicados. Sin filtros, con enlaces verificables.</p>
+<p>Todo nuestro arsenal. 67 análisis publicados. Sin filtros, con enlaces verificables.</p>
 </div>
 
 <div class="holo-filters">
-  <button class="holo-filter-btn active" data-filter="all">Todos (66)</button>
-  <button class="holo-filter-btn" data-filter="diario">Diarios (25)</button>
+  <button class="holo-filter-btn active" data-filter="all">Todos (67)</button>
+  <button class="holo-filter-btn" data-filter="diario">Diarios (26)</button>
   <button class="holo-filter-btn" data-filter="dossier">Dossiers (21)</button>
   <button class="holo-filter-btn" data-filter="angulo">Ángulos (20)</button>
 </div>
 
 <div class="ee-adsense-slot" id="adsense-index-top" data-slot="index-top"></div>
 <div class="holo-grid" id="archivo-grid">
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-02/'" data-category="diario">
+    <div class="holo-badge badge-new">🔥 Análisis del Día</div>
+    
+    <h3>El problema para comprar casa no es el sueldo mensual sino la entrada, según el primer…</h3>
+    <p>Claro, porque lo que realmente nos frena es la entrada, no el salario que recibimos cada mes, así que olvida el trabajo y ahorra para la entrada, ¡eso sí que es</p>
+    <div class="holo-meta"><span>📅 2026-12-02</span></div>
+  </div>
   <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-24/'" data-category="diario">
     <div class="holo-badge badge-new">🔥 Análisis del Día</div>
     

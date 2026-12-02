@@ -5,7 +5,7 @@ source: "El Español"
 ---
 
 
-> 🌐 [Ler original em espanhol](../../../pt/noticias/2026-11-21/001-la-moviola-del-debate-feij-o-subraya-la-desgana.md)
+> 🌐 [Ler original em espanhol](/noticias/2026-11-21/001-la-moviola-del-debate-feij-o-subraya-la-desgana/)
 
 Te habrás fijado en la moviola del último debate televisivo: Feijóo no perdió el tiempo y acusó a Sánchez de mostrar “desgana y silencios” ante los problemas de la economía y la seguridad. En cambio, Sánchez contraatacó señalando la “mala educación” de Feijóe al evitar preguntas incómodas y lanzar insultos velados. Según El Español, la escena se convirtió en una coreografía de culpa mutua, donde cada líder intenta trasladar la responsabilidad al otro para reforzar la identidad de su base.
 

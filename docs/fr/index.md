@@ -4,68 +4,110 @@ hide:
   - toc
 ---
 
-<div class="ee-home">
-  <section class="ee-hero-dia">
-    <div class="ee-hero-badge">📌 ÉDITION 2026-11-23 · EL ENCUADRE</div>
-    <h1 class="ee-hero-titulo"><a href="/fr/analisis/2026-11-23/angulo/">El ángulo: Felipe González tira de ironía para acusar a Bono de apoyar a Sánchez en…</a></h1>
-    <p class="ee-hero-desc">Analyses, dossiers, angles et couverture de la journée du 23 novembre 2026.</p>
-    <a href="/fr/analisis/2026-11-23/angulo/" class="btn-hero">Lire l'analyse complète →</a>
-  </section>
-  <section class="ee-ticker">
-    <div class="ee-ticker-titulo">⚡ CLÉS DU 23 NOVEMBRE</div>
-    <ul class="ee-ticker-lista">
-      <li><a href="/fr/analisis/2026-11-23/dossier/"><span class="ee-ticker-num">01</span> Dossier: Felipe González tira de ironía para acusar a Bono de apoyar a Sánchez en…</a></li>
-      <li><a href="/fr/analisis/2026-11-23/"><span class="ee-ticker-num">02</span> Felipe González tira de ironía para acusar a Bono de apoyar a Sánchez en beneficio…</a></li>
-      <li><a href="/fr/analisis/2026-11-23/pildora/"><span class="ee-ticker-num">03</span> Píldora: Felipe González tira de ironía para acusar a Bono de apoyar a Sánchez en…</a></li>
-      <li><a href="/fr/noticias/2026-11-23/001-s-nchez-agita-el-populismo-econ-mico-y-carga-contra-las/"><span class="ee-ticker-num">04</span> Sánchez agita el populismo económico y carga contra las multinacionales, el Ibex y los…</a></li>
-      <li><a href="/fr/noticias/2026-11-23/002-los-di-logos-clim-ticos-de-la-onu-m-s-extensos-de/"><span class="ee-ticker-num">05</span> Los diálogos climáticos de la ONU más extensos de la historia terminan sin acuerdo, revelando profundas divisiones</a></li>
-    </ul>
-  </section>
-  <section class="ee-main-layout">
-    <div class="ee-main-col">
-      <h2 class="ee-section-title">Publications mises en avant (2026-11-23)</h2>
-      <div class="holo-grid">
-        <a class="holo-card" href="/fr/analisis/2026-11-23/angulo/" style="display:block;text-decoration:none;padding:1rem;border:1px solid rgba(0,240,255,0.22);border-radius:10px;background:rgba(10,10,18,0.85);">
-          <div class="holo-badge" style="font-size:0.75rem;opacity:0.85;">ANALISIS</div>
-          <h3 style="margin:0.4rem 0 0;font-size:1.05rem;">El ángulo: Felipe González tira de ironía para acusar a Bono de apoyar a Sánchez en…</h3>
-        </a>
-        <a class="holo-card" href="/fr/analisis/2026-11-23/dossier/" style="display:block;text-decoration:none;padding:1rem;border:1px solid rgba(0,240,255,0.22);border-radius:10px;background:rgba(10,10,18,0.85);">
-          <div class="holo-badge" style="font-size:0.75rem;opacity:0.85;">ANALISIS</div>
-          <h3 style="margin:0.4rem 0 0;font-size:1.05rem;">Dossier: Felipe González tira de ironía para acusar a Bono de apoyar a Sánchez en…</h3>
-        </a>
-        <a class="holo-card" href="/fr/analisis/2026-11-23/" style="display:block;text-decoration:none;padding:1rem;border:1px solid rgba(0,240,255,0.22);border-radius:10px;background:rgba(10,10,18,0.85);">
-          <div class="holo-badge" style="font-size:0.75rem;opacity:0.85;">ANALISIS</div>
-          <h3 style="margin:0.4rem 0 0;font-size:1.05rem;">Felipe González tira de ironía para acusar a Bono de apoyar a Sánchez en beneficio…</h3>
-        </a>
-        <a class="holo-card" href="/fr/analisis/2026-11-23/pildora/" style="display:block;text-decoration:none;padding:1rem;border:1px solid rgba(0,240,255,0.22);border-radius:10px;background:rgba(10,10,18,0.85);">
-          <div class="holo-badge" style="font-size:0.75rem;opacity:0.85;">ANALISIS</div>
-          <h3 style="margin:0.4rem 0 0;font-size:1.05rem;">Píldora: Felipe González tira de ironía para acusar a Bono de apoyar a Sánchez en…</h3>
-        </a>
-        <a class="holo-card" href="/fr/noticias/2026-11-23/001-s-nchez-agita-el-populismo-econ-mico-y-carga-contra-las/" style="display:block;text-decoration:none;padding:1rem;border:1px solid rgba(0,240,255,0.22);border-radius:10px;background:rgba(10,10,18,0.85);">
-          <div class="holo-badge" style="font-size:0.75rem;opacity:0.85;">NOTICIAS</div>
-          <h3 style="margin:0.4rem 0 0;font-size:1.05rem;">Sánchez agita el populismo económico y carga contra las multinacionales, el Ibex y los…</h3>
-        </a>
-        <a class="holo-card" href="/fr/noticias/2026-11-23/002-los-di-logos-clim-ticos-de-la-onu-m-s-extensos-de/" style="display:block;text-decoration:none;padding:1rem;border:1px solid rgba(0,240,255,0.22);border-radius:10px;background:rgba(10,10,18,0.85);">
-          <div class="holo-badge" style="font-size:0.75rem;opacity:0.85;">NOTICIAS</div>
-          <h3 style="margin:0.4rem 0 0;font-size:1.05rem;">Los diálogos climáticos de la ONU más extensos de la historia terminan sin acuerdo, revelando profundas divisiones</h3>
-        </a>
-        <a class="holo-card" href="/fr/noticias/2026-11-23/003-enorme-planeta-diminuta-estrella-el-descubrimien/" style="display:block;text-decoration:none;padding:1rem;border:1px solid rgba(0,240,255,0.22);border-radius:10px;background:rgba(10,10,18,0.85);">
-          <div class="holo-badge" style="font-size:0.75rem;opacity:0.85;">NOTICIAS</div>
-          <h3 style="margin:0.4rem 0 0;font-size:1.05rem;">Enorme planeta, diminuta estrella: el descubrimiento cuestiona la visión tradicional de cómo se forman los gigantes.</h3>
-        </a>
-        <a class="holo-card" href="/fr/noticias/2026-11-23/004-rulo-y-la-contrabanda-anuncia-su-disco-m-s-ntimo-nac/" style="display:block;text-decoration:none;padding:1rem;border:1px solid rgba(0,240,255,0.22);border-radius:10px;background:rgba(10,10,18,0.85);">
-          <div class="holo-badge" style="font-size:0.75rem;opacity:0.85;">NOTICIAS</div>
-          <h3 style="margin:0.4rem 0 0;font-size:1.05rem;">Rulo y la Contrabanda anuncia su disco más íntimo: «Nace de la máxima devastación»</h3>
-        </a>
-        <a class="holo-card" href="/fr/noticias/2026-11-23/005-cop31-qu-viene-despu-s-del-colapso-de-las-negoc/" style="display:block;text-decoration:none;padding:1rem;border:1px solid rgba(0,240,255,0.22);border-radius:10px;background:rgba(10,10,18,0.85);">
-          <div class="holo-badge" style="font-size:0.75rem;opacity:0.85;">NOTICIAS</div>
-          <h3 style="margin:0.4rem 0 0;font-size:1.05rem;">COP31: ¿Qué viene después del colapso de las negociaciones climáticas de la ONU?</h3>
-        </a>
-        <a class="holo-card" href="/fr/noticias/2026-11-23/006-noticia/" style="display:block;text-decoration:none;padding:1rem;border:1px solid rgba(0,240,255,0.22);border-radius:10px;background:rgba(10,10,18,0.85);">
-          <div class="holo-badge" style="font-size:0.75rem;opacity:0.85;">NOTICIAS</div>
-          <h3 style="margin:0.4rem 0 0;font-size:1.05rem;"></h3>
-        </a>
-      </div>
-    </div>
-  </section>
-</div>
+
+> 🌐 [Lire l'original en espagnol](/)
+
+@@EEPROT0@@
+
+@@EEPROT1@@
+  @@EEPROT2@@📌 HOY EN EL ENCUADRE@@EEPROT3@@
+  
+  @@EEPROT4@@@@EEPROT5@@Cantante iraní recibe 74 latigazos por actuar sin hijab@@EEPROT6@@@@EEPROT7@@
+  @@EEPROT8@@En realidad se trata de un episodio de censura extrema donde un artista es castigado brutalmente por su elección de vestimenta, reforzando la idea de que la lib@@EEPROT9@@
+  @@EEPROT10@@Leer análisis completo →@@EEPROT11@@
+@@EEPROT12@@
+
+@@EEPROT13@@@@EEPROT14@@
+@@EEPROT15@@
+  @@EEPROT16@@⚡ ÚLTIMA HORA@@EEPROT17@@
+  @@EEPROT18@@
+@@EEPROT19@@@@EEPROT20@@@@EEPROT21@@01@@EEPROT22@@ Felipe González tira de ironía para acusar a Bono de apoyar a Sánchez en benefic@@EEPROT23@@@@EEPROT24@@
+@@EEPROT25@@@@EEPROT26@@@@EEPROT27@@02@@EEPROT28@@ Pedro Sánchez vuelve a Andalucía para activar el voto tras la polémica del baile@@EEPROT29@@@@EEPROT30@@
+@@EEPROT31@@@@EEPROT32@@@@EEPROT33@@03@@EEPROT34@@ Análisis de la apertura emocional 'eufórico' en la retórica del PP y la defensa @@EEPROT35@@@@EEPROT36@@
+@@EEPROT37@@@@EEPROT38@@@@EEPROT39@@04@@EEPROT40@@ El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:@@EEPROT41@@@@EEPROT42@@
+@@EEPROT43@@@@EEPROT44@@@@EEPROT45@@05@@EEPROT46@@ Dossier del día: El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:@@EEPROT47@@@@EEPROT48@@
+  @@EEPROT49@@
+@@EEPROT50@@
+
+@@EEPROT51@@
+
+  @@EEPROT52@@
+    @@EEPROT53@@Más análisis@@EEPROT54@@
+    @@EEPROT55@@
+  @@EEPROT56@@
+    @@EEPROT57@@📄 Ángulo del Día@@EEPROT58@@
+    @@EEPROT59@@
+    @@EEPROT60@@La cita que lo cambia todo@@EEPROT61@@
+    @@EEPROT62@@Analisis cita: La cita que lo cambia todo@@EEPROT63@@
+    @@EEPROT64@@@@EEPROT65@@📅 2026-11-19@@EEPROT66@@@@EEPROT67@@
+  @@EEPROT68@@
+  @@EEPROT69@@
+    @@EEPROT70@@🔥 Análisis del Día@@EEPROT71@@
+    @@EEPROT72@@
+    @@EEPROT73@@El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu@@EEPROT74@@
+    @@EEPROT75@@Analisis largo: El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu@@EEPROT76@@
+    @@EEPROT77@@@@EEPROT78@@📅 2026-11-18@@EEPROT79@@@@EEPROT80@@
+  @@EEPROT81@@
+  @@EEPROT82@@
+    @@EEPROT83@@📁 Dossier Ejecutivo@@EEPROT84@@
+    @@EEPROT85@@
+    @@EEPROT86@@Dossier del día: El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu@@EEPROT87@@
+    @@EEPROT88@@Dossier ejecutivo: El Encuadre: Sánchez le hace los Presupuestos a Feijóo después de cuatro años si@@EEPROT89@@
+    @@EEPROT90@@@@EEPROT91@@📅 2026-11-18@@EEPROT92@@@@EEPROT93@@
+  @@EEPROT94@@
+  @@EEPROT95@@
+    @@EEPROT96@@📄 Ángulo del Día@@EEPROT97@@
+    @@EEPROT98@@
+    @@EEPROT99@@Radar de medios: El Encuadre: Sánchez le hace los Presupuestos a Fe@@EEPROT100@@
+    @@EEPROT101@@Analisis radar: Radar de medios: El Encuadre: Sánchez le hace los Presupuestos a Fe@@EEPROT102@@
+    @@EEPROT103@@@@EEPROT104@@📅 2026-11-18@@EEPROT105@@@@EEPROT106@@
+  @@EEPROT107@@
+  @@EEPROT108@@
+    @@EEPROT109@@🔥 Análisis del Día@@EEPROT110@@
+    @@EEPROT111@@
+    @@EEPROT112@@El Encuadre: El CNI informó al Gobierno del riesgo de desbor@@EEPROT113@@
+    @@EEPROT114@@Analisis largo: El Encuadre: El CNI informó al Gobierno del riesgo de desbor@@EEPROT115@@
+    @@EEPROT116@@@@EEPROT117@@📅 2026-11-17@@EEPROT118@@@@EEPROT119@@
+  @@EEPROT120@@
+  @@EEPROT121@@
+    @@EEPROT122@@📁 Dossier Ejecutivo@@EEPROT123@@
+    @@EEPROT124@@
+    @@EEPROT125@@Dossier del día: El Encuadre: El CNI informó al Gobierno del riesgo de desbor@@EEPROT126@@
+    @@EEPROT127@@Dossier ejecutivo: El Encuadre: El CNI informó al Gobierno del riesgo de desbordamiento en Canarias@@EEPROT128@@
+    @@EEPROT129@@@@EEPROT130@@📅 2026-11-17@@EEPROT131@@@@EEPROT132@@
+  @@EEPROT133@@
+    @@EEPROT134@@
+    @@EEPROT135@@@@EEPROT136@@
+    @@EEPROT137@@
+      @@EEPROT138@@Ver los 66 análisis →@@EEPROT139@@
+    @@EEPROT140@@
+  @@EEPROT141@@
+
+  @@EEPROT142@@
+    @@EEPROT143@@
+      @@EEPROT144@@📡 Síguenos@@EEPROT145@@
+      @@EEPROT146@@Análisis diario en Telegram sin filtros.@@EEPROT147@@
+      @@EEPROT148@@Unirse al canal@@EEPROT149@@
+    @@EEPROT150@@
+
+    @@EEPROT151@@
+      @@EEPROT152@@🔥 Últimos@@EEPROT153@@
+      @@EEPROT154@@
+@@EEPROT155@@@@EEPROT156@@Cantante iraní recibe 74 latigazos por actuar sin hijab@@EEPROT157@@ @@EEPROT158@@2026-11-24@@EEPROT159@@@@EEPROT160@@
+@@EEPROT161@@@@EEPROT162@@Felipe González tira de ironía para acusar a Bono de apoyar @@EEPROT163@@ @@EEPROT164@@2026-11-23@@EEPROT165@@@@EEPROT166@@
+@@EEPROT167@@@@EEPROT168@@Pedro Sánchez vuelve a Andalucía para activar el voto tras l@@EEPROT169@@ @@EEPROT170@@2026-11-22@@EEPROT171@@@@EEPROT172@@
+@@EEPROT173@@@@EEPROT174@@Análisis de la apertura emocional 'eufórico' en la retórica @@EEPROT175@@ @@EEPROT176@@2026-11-21@@EEPROT177@@@@EEPROT178@@
+@@EEPROT179@@@@EEPROT180@@El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:@@EEPROT181@@ @@EEPROT182@@2026-11-19@@EEPROT183@@@@EEPROT184@@
+      @@EEPROT185@@
+    @@EEPROT186@@
+
+    @@EEPROT187@@
+      @@EEPROT188@@📊 El Encuadre en cifras@@EEPROT189@@
+      @@EEPROT190@@@@EEPROT191@@66@@EEPROT192@@ análisis publicados@@EEPROT193@@
+      @@EEPROT194@@@@EEPROT195@@2026-11-24@@EEPROT196@@ último publicado@@EEPROT197@@
+    @@EEPROT198@@
+  @@EEPROT199@@
+
+@@EEPROT200@@
+
+@@EEPROT201@@

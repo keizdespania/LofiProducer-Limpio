@@ -5,7 +5,7 @@ source: "El País"
 author: "Redacción"
 ---
 
-> 🌐 [Lire l'original en espagnol](../../../fr/noticias/2026-11-21/007-ley-energia-renovable.md)
+> 🌐 [Lire l'original en espagnol](/noticias/2026-11-21/007-ley-energia-renovable/)
 
 Si estás leyendo esto, ya sabes que el Congreso ha aprobado la Ley de Energía Renovable, una medida que cambiará el panorama energético del país. Según El País, la norma obliga a que el 70 % de la electricidad provenga de fuentes limpias para 2030 y establece incentivos fiscales para instalaciones solares en viviendas. No hay rodeos: el objetivo es reducir las emisiones de CO₂ en 40 % respecto a 1990 y cumplir con los compromisos del Acuerdo de París.  
 

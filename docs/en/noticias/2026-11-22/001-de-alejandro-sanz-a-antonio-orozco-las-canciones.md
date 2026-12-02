@@ -5,7 +5,7 @@ medium: "Cadena Dial"
 ---
 
 
-> 🌐 [Read original in Spanish](../../../en/noticias/2026-11-22/001-de-alejandro-sanz-a-antonio-orozco-las-canciones.md)
+> 🌐 [Read original in Spanish](/noticias/2026-11-22/001-de-alejandro-sanz-a-antonio-orozco-las-canciones/)
 
 ¿Eres Sagitario y sientes que la música te define? En Cadena Dial hemos analizado los temas que mejor reflejan tu fuego interior y tu búsqueda de libertad. Si tu signo guía tu estado de ánimo, estas canciones resonarán como un espejo.
 

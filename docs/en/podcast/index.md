@@ -4,7 +4,7 @@ hide:
 ---
 
 
-> 🌐 [Read original in Spanish](../../en/podcast/index.md)
+> 🌐 [Read original in Spanish](/podcast/)
 
 @@EEPROT0@@
   @@EEPROT1@@El Podcast del Encuadre@@EEPROT2@@

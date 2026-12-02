@@ -11,42 +11,46 @@ tags:
 ---
 
 
-> 🌐 [Read original in Spanish](../../en/analisis/2026-11-19-mediano-cita.md)
+> 🌐 [Read original in Spanish](/analisis/2026-11-19-mediano-cita/)
 
-<!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Home</a><span>›</span><a href="/analisis/">Analysis</a><span>›</span>2026-11-19
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-guide">📄 Angle of the Day</span>
-<strong>Published:</strong> 2026-11-19 &nbsp;·&nbsp; <strong>Type:</strong> Angle of the Day
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
+@@EEPROT0@@
+@@EEPROT1@@
+@@EEPROT2@@
+@@EEPROT3@@Inicio@@EEPROT4@@@@EEPROT5@@›@@EEPROT6@@@@EEPROT7@@Análisis@@EEPROT8@@@@EEPROT9@@›@@EEPROT10@@2026-11-19
+@@EEPROT11@@
+@@EEPROT12@@
+@@EEPROT13@@📄 Ángulo del Día@@EEPROT14@@
+@@EEPROT15@@Publicado:@@EEPROT16@@ 2026-11-19 &nbsp;·&nbsp; @@EEPROT17@@Tipo:@@EEPROT18@@ Ángulo del Día
+@@EEPROT19@@
+@@EEPROT20@@
+@@EEPROT21@@
 
-<div class="ee-adsense-slot"></div>
-<figure style="margin:1.5em 0;"><img src="../../media/imagenes/post_2026-11-19_mediano_1.png" alt="La cita que lo cambia todo" width="832" height="480" style="width:100%;border-radius:8px;aspect-ratio:16/9;object-fit:cover;" loading="eager" fetchpriority="high" decoding="async"><figcaption style="font-size:0.85em;color:#888;text-align:center;margin-top:0.5em;font-style:italic;">The quote that changes everything</figcaption></figure>
-<h1>Bernays' shadow over public opinion</h1>
-<p>In the era of algorithms whispering in our ears, a fragmented sentence from half a century ago resonates once again as an echo of warning. Edward Bernays, the grandfather of <em>public relations</em>, left a mark that today is felt in every click that turns us into consumers. His message, though incomplete, distills the essence of a strategy that has moved from elite drawing rooms to Instagram feeds.</p>
-<blockquote>«{'autor': 'Edward Bernays', 'frase': 'The conscious and intelligent manipulation of the habits and opin»</blockquote>
-<h2>Who said it</h2>
-<figure style="margin:1.5em 0;"><img src="../../media/imagenes/post_2026-11-19_mediano_2.png" alt="Quién lo dijo" width="832" height="480" style="width:100%;border-radius:8px;aspect-ratio:16/9;object-fit:cover;" loading="lazy" decoding="async"><figcaption style="font-size:0.85em;color:#888;text-align:center;margin-top:0.5em;font-style:italic;">Who said it</figcaption></figure><p>Edward Bernays (1891–1995) was an American pioneer of the so-called "art of persuasion." Grandson of the famous psychoanalyst Sigmund Freud, he inherited the idea that human desires can be shaped with surgical precision. After working on the campaign for the <em>American Tobacco Company</em>, where he popularized cigarettes among women under the slogan "Torch of Freedom!", Bernays founded his own agency and became the architect of modern opinion. His books, such as <em>Propaganda</em> (1928) and <em>Crystallizing Public Opinion</em> (1945), remain mandatory reading in communication and marketing schools, although few admit that his legacy is also a recipe for social control.</p>
-<h2>Context</h2>
-<p>The phrase emerged at a time when advertising was beginning to move away from simple product announcements and into mass psychology. Following the First World War, governments and corporations discovered that persuasion could be as decisive as military force. Bernays, inspired by the experiments of his uncle Freud, applied techniques of suggestion and symbol creation to turn abstract ideas into everyday habits. In the 1930s, his campaigns for the United Fruit Company and the "Borden" food company showed how the manipulation of information could shape public perception without the need for direct coercion.</p>
-<h2>What it meant</h2>
-<p>The fragment "The conscious and intelligent manipulation of the habits and opin..." reveals a clear intention: the deliberate creation of behavioral patterns through selected information. Bernays was not talking about mere persuasion; he was talking about social engineering that starts from the observation of unconscious desires to design messages that satisfy them before the individual even recognizes them. In other words, people buy the illusion of freedom while their decisions are orchestrated from the shadows of the data and narratives presented to them. The "intelligence" of the process lies in the ability to anticipate reactions and adapt the narrative in real time, a principle that today materializes in the recommendation algorithms of platforms like YouTube or TikTok.</p>
-<figure style="margin:1.5em 0;"><img src="../../media/imagenes/post_2026-11-19_mediano_3.png" alt="Qué oculta" width="832" height="480" style="width:100%;border-radius:8px;aspect-ratio:16/9;object-fit:cover;" loading="lazy" decoding="async"><figcaption style="font-size:0.85em;color:#888;text-align:center;margin-top:0.5em;font-style:italic;">What it hides</figcaption></figure>
-<h2>What it hides</h2>
-<p>Behind the apparent clarity of the phrase lies an uncomfortable truth: the lack of transparency. By speaking of "conscious manipulation," Bernays acknowledges that the process is deliberate, but he never mentions who decides which habits are worthy of being promoted. The absence of a clear subject allows manipulation to unfold under the guise of neutrality. Furthermore, the fragment is truncated; the word following "opin" would likely be "opinions" or "collective opinions," suggesting an intention to shape not only actions, but also the way people interpret reality. What is left out of the discourse is the ethical responsibility of those who handle these techniques, an issue that remains unresolved in the digital age.</p>
-<p>In conclusion, Bernays's incomplete quote is not just a historical vestige, but a living warning. In a world where data is the new oil and influencers are the curators of opinion, "conscious and intelligent manipulation" continues to operate beneath the veneer of everyday life. The lesson we should draw is that vigilance belongs not only to state powers, but also to the marketing giants who, with the precision of a surgeon, sculpt our habits and ideas. Only by recognizing the existence of this invisible architecture can we reclaim a truly free public sphere.</p><div style="background:#1a1a24;padding:1em;border-radius:8px;margin:2em 0;font-size:0.9em;"><strong>Legal notice:</strong> This is not an accusation. It is an autopsy. The media outlets are cited and linked. The right of quotation (art. 32 LPI) protects us.</div>
-<hr>
-<div style="background:#0a0a0f;border-left:4px solid #e63946;padding:1em;border-radius:6px;margin:2em 0;">
-<strong>Follow us:</strong> <a href="https://youtube.com/@somoselencuadre.oficial">YouTube</a> · <a href="https://tiktok.com/@somoselencuadre">TikTok</a> · <a href="https://instagram.com/somoselencuadre">Instagram</a> · <a href="https://x.com/SomosElEncuadre">X</a> · <a href="https://threads.net/@somoselencuadre">Threads</a>
-</div>
+@@EEPROT22@@@@EEPROT23@@
+@@EEPROT24@@@@EEPROT25@@@@EEPROT26@@La cita que lo cambia todo@@EEPROT27@@@@EEPROT28@@
+@@EEPROT29@@La sombra de Bernays sobre la opinión pública@@EEPROT30@@
+@@EEPROT31@@En la era de los algoritmos que nos susurran al oído, una frase fragmentada de medio siglo atrás vuelve a resonar como un eco de advertencia. Edward Bernays, el abuelo del @@EEPROT32@@public relations@@EEPROT33@@, dejó una huella que hoy se siente en cada click que nos convierte en consumidores. Su mensaje, aunque incompleto, destila la esencia de una estrategia que ha pasado de los salones de la élite a los feeds de Instagram.@@EEPROT34@@
+@@EEPROT35@@«{'autor': 'Edward Bernays', 'frase': 'La manipulación consciente e inteligente de los hábitos y opin»@@EEPROT36@@
+@@EEPROT37@@Quién lo dijo@@EEPROT38@@
+@@EEPROT39@@@@EEPROT40@@@@EEPROT41@@Quién lo dijo@@EEPROT42@@@@EEPROT43@@
 
-</div>
+@@EEPROT44@@Edward Bernays (1891‑1995) fue un pionero estadounidense del llamado “arte de la persuasión”. Nieto del célebre psicoanalista Sigmund Freud, heredó la idea de que los deseos humanos pueden ser moldeados con precisión quirúrgica. Tras trabajar en la campaña de la @@EEPROT45@@American Tobacco Company@@EEPROT46@@, donde popularizó el cigarrillo entre las mujeres bajo el lema “¡Fuma si eres libre!”, Bernays fundó su propia agencia y se convirtió en el arquitecto de la opinión moderna. Sus libros, como @@EEPROT47@@Propaganda@@EEPROT48@@ (1928) y @@EEPROT49@@Crystallizing Public Opinion@@EEPROT50@@ (1945), siguen siendo lecturas obligatorias en escuelas de comunicación y marketing, aunque pocos admiten que su legado es también una receta para el control social.@@EEPROT51@@
+@@EEPROT52@@Contexto@@EEPROT53@@
+@@EEPROT54@@La frase surgió en una época en la que la publicidad empezaba a abandonar el simple anuncio de productos para adentrarse en la psicología de masas. Tras la Primera conflicto Mundial, los gobiernos y las corporaciones descubrieron que la persuasión podía ser tan decisiva como la fuerza militar. Bernays, inspirado por los experimentos de su tío Freud, aplicó técnicas de sugestión y de creación de símbolos para convertir ideas abstractas en hábitos cotidianos. En los años 30, sus campañas para la United Fruit Company y la compañía de alimentos “Borden” mostraron cómo la manipulación de la información podía moldear la percepción pública sin necesidad de coacción directa.@@EEPROT55@@
+@@EEPROT56@@Qué quería decir@@EEPROT57@@
+@@EEPROT58@@El fragmento “La manipulación consciente e inteligente de los hábitos y opin…” revela una intención clara: la creación deliberada de patrones de comportamiento a través de la información seleccionada. Bernays no hablaba de mera persuasión; hablaba de una ingeniería social que parte de la observación de los deseos inconscientes para diseñar mensajes que los satisfagan antes de que el individuo siquiera los reconozca. En otras palabras, la gente compra la ilusión de libertad mientras sus decisiones son orquestadas desde la sombra de los datos y los relatos que se le presentan. La “inteligencia” del proceso radica en la capacidad de anticipar reacciones y adaptar la narrativa en tiempo real, un principio que hoy se materializa en los algoritmos de recomendación de plataformas como YouTube o TikTok.@@EEPROT59@@
+@@EEPROT60@@@@EEPROT61@@@@EEPROT62@@Qué oculta@@EEPROT63@@@@EEPROT64@@
+@@EEPROT65@@Qué oculta@@EEPROT66@@
+@@EEPROT67@@Detrás de la aparente claridad de la frase se esconde una verdad incómoda: la falta de transparencia. Al hablar de “manipulación consciente”, Bernays reconoce que el proceso es deliberado, pero nunca menciona quién decide qué hábitos son dignos de ser fomentados. La ausencia de un sujeto claro permite que la manipulación se despliegue bajo la apariencia de neutralidad. Además, el fragmento está truncado; la palabra que sigue a “opin” probablemente sería “opiniones” o “opiniones colectivas”, lo que sugiere una intención de moldear no sólo acciones, sino también la forma en que la gente interpreta la realidad. Lo que queda fuera del discurso es la responsabilidad ética de quienes manejan esas técnicas, una cuestión que sigue sin resolverse en la era digital.@@EEPROT68@@
+@@EEPROT69@@En conclusión, la cita incompleta de Bernays no es sólo un vestigio histórico, sino una advertencia viva. En un mundo donde los datos son el nuevo petróleo y los influencers son los curadores de la opinión, la “manipulación consciente e inteligente” sigue operando bajo la capa de la cotidianidad. La lección que deberíamos extraer es que la vigilancia no sólo corresponde a los poderes del Estado, sino también a los gigantes del marketing que, con la misma precisión de un cirujano, esculpen nuestros hábitos y nuestras ideas. Sólo al reconocer la existencia de esa arquitectura invisible podremos reclamar una esfera pública verdaderamente libre.@@EEPROT70@@
 
-</div>
-</div>
-<!-- EE_ENRICHED_END -->
+@@EEPROT71@@@@EEPROT72@@Aviso legal:@@EEPROT73@@ Esto no es una acusacion. Es una autopsia. Los medios estan citados y enlazados. El derecho de cita (art. 32 LPI) nos ampara.@@EEPROT74@@
+@@EEPROT75@@
+@@EEPROT76@@
+@@EEPROT77@@Síguenos:@@EEPROT78@@ @@EEPROT79@@YouTube@@EEPROT80@@ · @@EEPROT81@@TikTok@@EEPROT82@@ · @@EEPROT83@@Instagram@@EEPROT84@@ · @@EEPROT85@@X@@EEPROT86@@ · @@EEPROT87@@Threads@@EEPROT88@@
+@@EEPROT89@@
+
+@@EEPROT90@@
+
+@@EEPROT91@@
+@@EEPROT92@@
+@@EEPROT93@@

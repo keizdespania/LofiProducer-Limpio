@@ -4,7 +4,7 @@ date: 2026-11-21
 source: "BBC World"
 ---
 
-> 🌐 [Ler original em espanhol](../../../pt/noticias/2026-11-21/008-informe-pobreza-clima-bbc.md)
+> 🌐 [Ler original em espanhol](/noticias/2026-11-21/008-informe-pobreza-clima-bbc/)
 
 ¿Crees que las cosas van mejor? Pues estás muy equivocado. Según BBC World, los índices de pobreza global han alcanzado su nivel más alto en una década, y la brecha entre ricos y pobres se ha disparado como nunca antes. Los datos muestran que más de 1.200 millones de personas viven con menos de 1,90 dólares al día, y esa cifra no para de crecer. Mientras tanto, la crisis climática avanza a paso de tortuga, pero los gobiernos siguen prometiendo “soluciones verdes” que nunca llegan. Los incendios forestales en Australia y Siberia han consumido millones de hectáreas, dejando a miles sin hogar y a la biodiversidad al borde del colapso.  
 

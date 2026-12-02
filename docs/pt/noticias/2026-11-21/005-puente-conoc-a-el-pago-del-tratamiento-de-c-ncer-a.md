@@ -5,7 +5,7 @@ date: "2026-11-21"
 ---
 
 
-> 🌐 [Ler original em espanhol](../../../pt/noticias/2026-11-21/005-puente-conoc-a-el-pago-del-tratamiento-de-c-ncer-a.md)
+> 🌐 [Ler original em espanhol](/noticias/2026-11-21/005-puente-conoc-a-el-pago-del-tratamiento-de-c-ncer-a/)
 
 Según informa ABC, tú, Puente, supuestamente sabías que se estaba pagando el tratamiento oncológico de la exesposa de Ábalos. La noticia no trae pruebas documentales, pero la coincidencia de fechas y la cercanía entre ambos sugiere que no estabas ajeno al asunto. El hospital confirmó que el importe fue cubierto por un tercero, sin especificar quién. Sin embargo, testigos cercanos afirman que tú apareciste en la sede del centro justo cuando se autorizó el gasto, lo que levanta dudas sobre tu posible implicación.
 

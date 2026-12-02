@@ -9,7 +9,7 @@ medio: El Espanol
 ---
 
 
-> 🌐 [Lire l'original en espagnol](../../../fr/noticias/2026-11-23/001-s-nchez-agita-el-populismo-econ-mico-y-carga-contra-las.md)
+> 🌐 [Lire l'original en espagnol](/noticias/2026-11-23/001-s-nchez-agita-el-populismo-econ-mico-y-carga-contra-las/)
 
 **Sánchez agita el populismo económico y carga contra las multinacionales, el Ibex y los ricos a una semana del 29‑N**
 

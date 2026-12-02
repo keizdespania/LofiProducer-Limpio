@@ -9,7 +9,7 @@ medio: Cadena Dial
 ---
 
 
-> 🌐 [Read original in Spanish](../../../en/noticias/2026-11-23/004-rulo-y-la-contrabanda-anuncia-su-disco-m-s-ntimo-nac.md)
+> 🌐 [Read original in Spanish](/noticias/2026-11-23/004-rulo-y-la-contrabanda-anuncia-su-disco-m-s-ntimo-nac/)
 
 **Rulo y la Contrabanda anuncian su disco más íntimo: “Nace de la máxima devastación” – Análisis del encuadre sensacionalista**
 

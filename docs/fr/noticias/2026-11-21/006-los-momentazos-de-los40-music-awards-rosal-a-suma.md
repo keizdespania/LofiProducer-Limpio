@@ -6,7 +6,7 @@ source: "HuffPost Spain"
 ---
 
 
-> 🌐 [Lire l'original en espagnol](../../../fr/noticias/2026-11-21/006-los-momentazos-de-los40-music-awards-rosal-a-suma.md)
+> 🌐 [Lire l'original en espagnol](/noticias/2026-11-21/006-los-momentazos-de-los40-music-awards-rosal-a-suma/)
 
 ¡Prepárate para revivir la noche más explosiva del año! Los40 Music Awards ha dejado la alfombra roja convertida en campo de batalla de glamour y drama, y tú no te lo puedes perder. Según HuffPost Spain, la reina del trap‑pop Rosalía se alzó con dos premios, pero lo que realmente encendió los flashes fue su atrevido vestido de lentejuelas que parecía una constelación en movimiento. “Rosalía sigue rompiendo esquemas y nosotros seguimos mirando”, exclama un testigo que pidió permanecer anónimo.
 

@@ -11,61 +11,65 @@ tags:
 ---
 
 
-> 🌐 [Ler original em espanhol](../../pt/analisis/2026-11-18-mediano-radar.md)
+> 🌐 [Ler original em espanhol](/analisis/2026-11-18-mediano-radar/)
 
-<!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Início</a><span>›</span><a href="/analisis/">Análise</a><span>›</span>18-11-2026
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-guide">📄 Ângulo do Dia</span>
-<strong>Publicado:</strong> 18-11-2026 &nbsp;·&nbsp; <strong>Tipo:</strong> Ângulo do Dia
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
+@@EEPROT0@@
+@@EEPROT1@@
+@@EEPROT2@@
+@@EEPROT3@@Inicio@@EEPROT4@@@@EEPROT5@@›@@EEPROT6@@@@EEPROT7@@Análisis@@EEPROT8@@@@EEPROT9@@›@@EEPROT10@@2026-11-18
+@@EEPROT11@@
+@@EEPROT12@@
+@@EEPROT13@@📄 Ángulo del Día@@EEPROT14@@
+@@EEPROT15@@Publicado:@@EEPROT16@@ 2026-11-18 &nbsp;·&nbsp; @@EEPROT17@@Tipo:@@EEPROT18@@ Ángulo del Día
+@@EEPROT19@@
+@@EEPROT20@@
+@@EEPROT21@@
 
-<div class="ee-adsense-slot"></div>
-<figure style="margin:1.5em 0;"><img src="../../media/imagenes/post_2026-11-18_mediano_1.png" alt="Radar de medios: El Encuadre: Sánchez le hace los Presupuest" width="832" height="480" style="width:100%;border-radius:8px;aspect-ratio:16/9;object-fit:cover;" loading="eager" fetchpriority="high" decoding="async"><figcaption style="font-size:0.85em;color:#888;text-align:center;margin-top:0.5em;font-style:italic;">Radar da mídia: O Enquadramento: Sánchez faz os Orçamentos para Feijó</figcaption></figure>
-<h1>Comparativa da cobertura midiática do enquadramento: “Sánchez faz os Orçamentos para Feijóo depois de quatro anos se”</h1>
+@@EEPROT22@@@@EEPROT23@@
+@@EEPROT24@@@@EEPROT25@@@@EEPROT26@@Radar de medios: El Encuadre: Sánchez le hace los Presupuest@@EEPROT27@@@@EEPROT28@@
+@@EEPROT29@@Comparativa de la cobertura mediática del encuadre: “Sánchez le hace los Presupuestos a Feijóo después de cuatro años si”@@EEPROT30@@
 
-<p>No turbilhão da política espanhola, a frase “Sánchez faz os Orçamentos para Feijóo depois de quatro anos se” gerou mais alvoroço do que uma coletiva de imprensa de madrugada. No entanto, a análise de três meios de referência revela que, longe de se concentrarem na disputa orçamentária entre Pedro Sánchez e Alberto Núñez Feijóo, cada um escolhe uma pista diferente, deixando na sombra o núcleo do debate. A seguir, detalha-se a estratégia editorial de <em>The Objective</em>, <em>ABC</em> e <em>elDiario.es</em>, apontando tanto o que destacam quanto o que omitem.</p>
+@@EEPROT31@@En el torbellino de la política española, la frase “Sánchez le hace los Presupuestos a Feijóo después de cuatro años si” ha generado más revuelo que una rueda de prensa en plena madrugada. Sin embargo, el análisis de tres medios de referencia revela que, lejos de centrarse en la pugna presupuestaria entre Pedro Sánchez y Alberto Núñez Feijóo, cada uno elige una pista distinta, dejando en la sombra el núcleo del debate. A continuación, se desmenuza la estrategia editorial de @@EEPROT32@@The Objective@@EEPROT33@@, @@EEPROT34@@ABC@@EEPROT35@@ y @@EEPROT36@@elDiario.es@@EEPROT37@@, señalando tanto lo que destacan como lo que omiten.@@EEPROT38@@
 
-<h2>The Objective – “Comprar Loteria de Natal 2026 em Lugo: números e décimos por administração para o sorteio” – Técnica: urgência implícita – Omitte o enquadramento político</h2>
-<figure style="margin:1.5em 0;"><img src="../../media/imagenes/post_2026-11-18_mediano_2.png" alt="The Objective – “Comprar Lotería de Navidad 2026 en Lugo: números y décimos por " width="832" height="480" style="width:100%;border-radius:8px;aspect-ratio:16/9;object-fit:cover;" loading="lazy" decoding="async"><figcaption style="font-size:0.85em;color:#888;text-align:center;margin-top:0.5em;font-style:italic;">The Objective – “Comprar Loteria de Natal 2026 em Lugo: números e décimos por </figcaption></figure>
+@@EEPROT39@@The Objective – “Comprar Lotería de Navidad 2026 en Lugo: números y décimos por administración para el sorteo” – Técnica: urgencia implícita – Omite el encuadre político@@EEPROT40@@
+@@EEPROT41@@@@EEPROT42@@@@EEPROT43@@The Objective – “Comprar Lotería de Navidad 2026 en Lugo: números y décimos por @@EEPROT44@@@@EEPROT45@@
 
 
-<p>O portal <em>The Objective</em> abre sua capa com uma manchete que, à primeira vista, parece um convite à tradição natalina mais esperada do ano: a compra de décimos da Loteria de Natal. A frase “números e décimos por administração para o sorteio” sugere que o leitor deve agir rapidamente para não ficar de fora do sorteio, uma técnica de urgência implícita que impulsiona o consumo imediato. Na prática, a matéria desdobra-se em uma série de blocos que enumeram pontos de venda, prazos de entrega e dicas para escolher os números “mais afortunados”.</p>
+@@EEPROT46@@El portal @@EEPROT47@@The Objective@@EEPROT48@@ abre su portada con un titular que, a primera vista, parece una invitación a la tradición navideña más esperada del año: la compra de décimos de la Lotería de Navidad. La frase “números y décimos por administración para el sorteo” sugiere que el lector debe actuar con rapidez para no quedarse fuera del sorteo, una técnica de urgencia implícita que empuja al consumo inmediato. En la práctica, la pieza se despliega en una serie de bloques que enumeran puntos de venta, plazos de entrega y consejos para elegir los números “más afortunados”.@@EEPROT49@@
 
-<p>Em nenhum momento o tema orçamentário é mencionado, tampouco a suposta manobra de Pedro Sánchez sobre Alberto Núñez Feijóo. A ausência é total: nem uma referência ao debate fiscal, nem uma alusão à cronologia de quatro anos, nem uma menção aos protagonistas políticos. O foco editorial mantém-se firme no calendário da loteria, relegando para segundo plano qualquer discussão de caráter político.</p>
+@@EEPROT50@@En ningún momento se menciona el tema presupuestario ni la supuesta maniobra de Pedro Sánchez sobre Alberto Núñez Feijóo. La ausencia es total: ni una referencia al debate fiscal, ni una alusión a la cronología de cuatro años, ni una mención a los protagonistas políticos. El foco editorial se mantiene firme en el calendario de la lotería, relegando a un segundo plano cualquier discusión de carácter político.@@EEPROT51@@
 
-<h2>ABC – “Quando o estresse e o cansaço afetam o seu desempenho sexual: suplementos que podem ajudá-lo” – Técnica: apelo ao medo e à insegurança sexual, sensacionalismo e venda indireta – Omite o enquadramento político</h2>
+@@EEPROT52@@ABC – “Cuando el estrés y el cansancio afectan a tu rendimiento sexual: suplementos que pueden ayudarte” – Técnica: apelación al miedo e inseguridad sexual, sensacionalismo y venta indirecta – Omite el encuadre político@@EEPROT53@@
 
-<p>O jornal <em>ABC</em> opta por uma abordagem que combina a preocupação pessoal com a promessa de uma solução comercial. A manchete, carregada com a palavra “estresse”, dirige-se diretamente à intimidade do leitor, insinuando que a vida sexual pode estar ameaçada por fatores cotidianos. Através de uma lista de suplementos, o artigo exibe uma narrativa de alarme que culmina na recomendação de produtos específicos, uma tática que combina sensacionalismo com venda indireta.</p><p>Assim como <em>The Objective</em>, este meio não aborda a questão dos orçamentos nem a suposta jogada de Pedro Sánchez sobre Alberto Núñez Feijóo. A cobertura limita-se a descrever sintomas, oferecer testemunhos de especialistas e terminar com links para lojas online. A dimensão política do enquadramento fica completamente fora do radar editorial.</p>
+@@EEPROT54@@El periódico @@EEPROT55@@ABC@@EEPROT56@@ opta por un enfoque que combina la preocupación personal con la promesa de una solución comercial. El titular, cargado de la palabra “estrés”, se dirige directamente a la intimidad del lector, insinuando que la vida sexual puede verse amenazada por factores cotidianos. A través de una lista de suplementos, el artículo despliega una narrativa de alarma que culmina en la recomendación de productos específicos, una táctica que combina sensacionalismo con una venta indirecta.@@EEPROT57@@
 
-<h2>elDiario.es – “El Deutsche Bank financió las operaciones de la lista negra de empresas españolas investigadas por corrupción” – Técnica: name calling (atribuição de rótulos pejorativos) – Omite o enquadramento político</h2>
+@@EEPROT58@@Al igual que @@EEPROT59@@The Objective@@EEPROT60@@, este medio no toca el asunto de los presupuestos ni la supuesta jugada de Pedro Sánchez sobre Alberto Núñez Feijóo. La cobertura se limita a describir síntomas, ofrecer testimonios de expertos y cerrar con enlaces a tiendas online. La dimensión política del encuadre queda completamente fuera del radar editorial.@@EEPROT61@@
 
-<p>Em <em>elDiario.es</em>, o título adota uma postura crítica e direta, apontando o Deutsche Bank como responsável por financiar operações vinculadas a uma “lista negra” de empresas espanholas sob investigação. A técnica de name calling manifesta-se na atribuição de um rótulo negativo ao banco, sem nuances ou ponderações, criando uma imagem de culpabilidade imediata.</p>
+@@EEPROT62@@elDiario.es – “El Deutsche Bank financió las operaciones de la lista negra de empresas españolas investigadas por corrupción” – Técnica: name calling – Omite el encuadre político@@EEPROT63@@
 
-<p>No entanto, o artigo não oferece nenhuma referência ao tema orçamentário nem à suposta ação de Pedro Sánchez em relação a Alberto Núñez Feijóo. O foco mantém-se na denúncia financeira e na possível implicação de entidades bancárias, deixando à margem qualquer discussão sobre a política fiscal espanhola ou a relação entre os dois líderes.</p>
+@@EEPROT64@@En @@EEPROT65@@elDiario.es@@EEPROT66@@ el titular adopta una postura crítica y directa, señalando a Deutsche Bank como responsable de financiar operaciones vinculadas a una “lista negra” de empresas españolas bajo investigación. La técnica de name calling se manifiesta en la asignación de una etiqueta negativa al banco, sin matices ni matizaciones, creando una imagen de culpabilidad inmediata.@@EEPROT67@@
 
-<h2>Síntese – O que os três meios partilham</h2>
+@@EEPROT68@@No obstante, el artículo no ofrece ninguna referencia al tema presupuestario ni a la supuesta acción de Pedro Sánchez respecto a Alberto Núñez Feijóo. El foco se mantiene en la denuncia financiera y la posible implicación de entidades bancarias, dejando al margen cualquier discusión sobre la política fiscal española o la relación entre los dos líderes.@@EEPROT69@@
 
-<p>Os três portais coincidem num ponto crucial: nenhum aborda o enquadramento político que coloca Pedro Sánchez como artífice dos Orçamentos face a Alberto Núñez Feijóo após quatro anos de espera. Cada um escolhe uma pista editorial distinta – a lotaria, a saúde sexual e a denúncia bancária – e emprega uma técnica persuasiva própria para captar a atenção do leitor. A urgência implícita de <em>The Objective</em>, o apelo ao medo do <em>ABC</em> e o name calling do <em>elDiario.es</em> são estratégias que, embora eficazes nos respetivos âmbitos, desviam o foco da questão orçamentária.</p>
+@@EEPROT70@@Síntesis – Lo que comparten los tres medios@@EEPROT71@@
 
-<p>Esta convergência na omissão revela uma tendência editorial que privilegia temáticas de maior imediato ou impacto sensorial sobre a análise profunda dos processos governativos. O leitor que procura compreender a dinâmica entre Pedro Sánchez e Alberto Núñez Feijóo depara-se, em contrapartida, com peças que persigam objetivos diferentes: impulsionar vendas, gerar ansiedade ou castigar uma entidade financeira. A falta de cobertura do tema orçamentário sugere, pelo menos nestes casos, uma preferência pela imediação e pelo sensacionalismo em detrimento do debate político substantivo.</p>
+@@EEPROT72@@Los tres portales coinciden en un punto crucial: ninguno aborda el encuadre político que coloca a Pedro Sánchez como artífice de los Presupuestos frente a Alberto Núñez Feijóo tras cuatro años de espera. Cada uno elige una pista editorial distinta – la lotería, la salud sexual y la denuncia bancaria – y emplea una técnica persuasiva propia para captar la atención del lector. La urgencia implícita de @@EEPROT73@@The Objective@@EEPROT74@@, la apelación al miedo de @@EEPROT75@@ABC@@EEPROT76@@ y el name calling de @@EEPROT77@@elDiario.es@@EEPROT78@@ son estrategias que, aunque eficaces en sus respectivos ámbitos, desvían el foco de la cuestión presupuestaria.@@EEPROT79@@
 
-<figure style="margin:1.5em 0;"><img src="../../media/imagenes/post_2026-11-18_mediano_3.png" alt="Cierre" width="832" height="480" style="width:100%;border-radius:8px;aspect-ratio:16/9;object-fit:cover;" loading="lazy" decoding="async"><figcaption style="font-size:0.85em;color:#888;text-align:center;margin-top:0.5em;font-style:italic;">Fecho</figcaption></figure>
-<h2>Fecho</h2>
+@@EEPROT80@@Esta convergencia en la omisión revela una tendencia editorial que privilegia temáticas de mayor inmediatez o impacto sensorial sobre el análisis profundo de los procesos de gobierno. El lector que busca comprender la dinámica entre Pedro Sánchez y Alberto Núñez Feijóo se encuentra, en cambio, con piezas que persiguen objetivos diferentes: impulsar ventas, generar ansiedad o castigar a una entidad financiera. La falta de cobertura del tema presupuestario sugiere, al menos en estos casos, una preferencia por la inmediatez y el sensacionalismo frente al debate político sustantivo.@@EEPROT81@@
 
-<p>Na era da informação fragmentada, a ausência de uma cobertura clara sobre “Sánchez le hace los Presupuestos a Feijóo después de cuatro años si” nos três meios analisados diz mais sobre as suas prioridades editoriais do que sobre a relevância do próprio tema. Enquanto <em>The Objective</em> incita os leitores a comprar décimos (frações de bilhetes de lotaria), o <em>ABC</em> sussurra-lhes que a sua vida íntima está em risco e o <em>elDiario.es</em> aponta com o dedo acusador a um banco internacional, a disputa orçamentária fica relegada para segundo plano. O leitor crítico deve, portanto, procurar fontes que não fujam da política para formar uma visão completa, porque a verdadeira notícia – o jogo de poderes entre Sánchez e Feijóo – tornou-se a peça ausente do quebra-cabeça midiático.<div style="background:#1a1a24;padding:1em;border-radius:8px;margin:2em 0;font-size:0.9em;"><strong>Aviso legal:</strong> Isto não é uma acusação. É uma autópsia. Os meios de comunicação estão citados e com hiperligação. O direito de citação ampara-nos.</div>
-<hr>
-<div style="background:#0a0a0f;border-left:4px solid #e63946;padding:1em;border-radius:6px;margin:2em 0;">
-<strong>Siga-nos:</strong> <a href="https://youtube.com/@somoselencuadre.oficial">YouTube</a> · <a href="https://tiktok.com/@somoselencuadre">TikTok</a> · <a href="https://instagram.com/somoselencuadre">Instagram</a> · <a href="https://x.com/SomosElEncuadre">X</a> · <a href="https://threads.net/@somoselencuadre">Threads</a>
-</div>
+@@EEPROT82@@@@EEPROT83@@@@EEPROT84@@Cierre@@EEPROT85@@@@EEPROT86@@
+@@EEPROT87@@Cierre@@EEPROT88@@
 
-</div>
+@@EEPROT89@@En la era de la información fragmentada, la ausencia de una cobertura clara sobre “Sánchez le hace los Presupuestos a Feijóo después de cuatro años si” en los tres medios analizados habla más de sus prioridades editoriales que de la relevancia del propio tema. Mientras @@EEPROT90@@The Objective@@EEPROT91@@ empuja a los lectores a comprar décimos, @@EEPROT92@@ABC@@EEPROT93@@ les susurra que su vida íntima está en riesgo y @@EEPROT94@@elDiario.es@@EEPROT95@@ señala con dedo acusador a un banco internacional, la pugna presupuestaria queda relegada a un segundo plano. El lector crítico debe, pues, buscar fuentes que no rehúyan la política para formarse una visión completa, porque la verdadera noticia –el juego de poderes entre Sánchez y Feijóo– se ha convertido en la pieza ausente del rompecabezas mediático.
 
-</div>
-</div>
-<!-- EE_ENRICHED_END -->
+@@EEPROT96@@@@EEPROT97@@Aviso legal:@@EEPROT98@@ Esto no es una acusacion. Es una autopsia. Los medios estan citados y enlazados. El derecho de cita (art. 32 LPI) nos ampara.@@EEPROT99@@
+@@EEPROT100@@
+@@EEPROT101@@
+@@EEPROT102@@Síguenos:@@EEPROT103@@ @@EEPROT104@@YouTube@@EEPROT105@@ · @@EEPROT106@@TikTok@@EEPROT107@@ · @@EEPROT108@@Instagram@@EEPROT109@@ · @@EEPROT110@@X@@EEPROT111@@ · @@EEPROT112@@Threads@@EEPROT113@@
+@@EEPROT114@@
+
+@@EEPROT115@@
+
+@@EEPROT116@@
+@@EEPROT117@@
+@@EEPROT118@@
