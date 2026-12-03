@@ -9,20 +9,20 @@ hide:
 <section class="ee-hero-dia">
   <div class="ee-hero-badge">📌 HOY EN EL ENCUADRE</div>
   
-  <h1 class="ee-hero-titulo"><a href="/analisis/2026-12-02/">El problema para comprar casa no es el sueldo mensual sino la entrada, según el primer…</a></h1>
-  <p class="ee-hero-desc">Claro, porque lo que realmente nos frena es la entrada, no el salario que recibimos cada mes, así que olvida el trabajo y ahorra para la entrada, ¡eso sí que es</p>
-  <a href="/analisis/2026-12-02/" class="btn-hero">Leer análisis completo →</a>
+  <h1 class="ee-hero-titulo"><a href="/analisis/2026-12-03/">Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”</a></h1>
+  <p class="ee-hero-desc">Parece que Feijóo y Abascal están apurándose a armar un gobierno, porque ¿qué sería de la democracia sin un sprint político?</p>
+  <a href="/analisis/2026-12-03/" class="btn-hero">Leer análisis completo →</a>
 </section>
 
 <div class="ee-adsense-slot" id="adsense-home-top" data-slot="home-top"></div>
 <section class="ee-ticker">
   <div class="ee-ticker-titulo">⚡ ÚLTIMA HORA</div>
   <ul class="ee-ticker-lista">
-<li><a href="/analisis/2026-11-24/"><span class="ee-ticker-num">01</span> Cantante iraní recibe 74 latigazos por actuar sin hijab</a></li>
-<li><a href="/analisis/2026-11-23/"><span class="ee-ticker-num">02</span> Felipe González tira de ironía para acusar a Bono de apoyar a Sánchez en benefic</a></li>
-<li><a href="/analisis/2026-11-22/"><span class="ee-ticker-num">03</span> Pedro Sánchez vuelve a Andalucía para activar el voto tras la polémica del baile</a></li>
-<li><a href="/analisis/2026-11-21/"><span class="ee-ticker-num">04</span> Análisis de la apertura emocional 'eufórico' en la retórica del PP y la defensa </a></li>
-<li><a href="/analisis/2026-11-19-largo/"><span class="ee-ticker-num">05</span> El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:</a></li>
+<li><a href="/analisis/2026-12-02/"><span class="ee-ticker-num">01</span> El problema para comprar casa no es el sueldo mensual sino la entrada, según el </a></li>
+<li><a href="/analisis/2026-11-24/"><span class="ee-ticker-num">02</span> Cantante iraní recibe 74 latigazos por actuar sin hijab</a></li>
+<li><a href="/analisis/2026-11-23/"><span class="ee-ticker-num">03</span> Felipe González tira de ironía para acusar a Bono de apoyar a Sánchez en benefic</a></li>
+<li><a href="/analisis/2026-11-22/"><span class="ee-ticker-num">04</span> Pedro Sánchez vuelve a Andalucía para activar el voto tras la polémica del baile</a></li>
+<li><a href="/analisis/2026-11-21/"><span class="ee-ticker-num">05</span> Análisis de la apertura emocional 'eufórico' en la retórica del PP y la defensa </a></li>
   </ul>
 </section>
 
@@ -31,6 +31,13 @@ hide:
   <div class="ee-main-col">
     <h2 class="ee-section-title">Más análisis</h2>
     <div class="holo-grid">
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-19-largo/'" data-category="diario">
+    <div class="holo-badge badge-new">🔥 Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-11-19_largo_1.png" alt="El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:" loading="lazy" style="width:100%;border-radius:6px;margin-bottom:0.5em;">
+    <h3>El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:</h3>
+    <p>Analisis largo: El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:</p>
+    <div class="holo-meta"><span>📅 2026-11-19</span></div>
+  </div>
   <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-19-dossier-v2/'" data-category="dossier">
     <div class="holo-badge badge-dossier">📁 Dossier Ejecutivo</div>
     <img src="/media/imagenes/post_2026-11-19_dossier_1.png" alt="Dossier del día: El Encuadre: Putin, ganador de la cumbre a " loading="lazy" style="width:100%;border-radius:6px;margin-bottom:0.5em;">
@@ -66,17 +73,10 @@ hide:
     <p>Analisis radar: Radar de medios: El Encuadre: Sánchez le hace los Presupuestos a Fe</p>
     <div class="holo-meta"><span>📅 2026-11-18</span></div>
   </div>
-  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-17-largo/'" data-category="diario">
-    <div class="holo-badge badge-new">🔥 Análisis del Día</div>
-    <img src="/media/imagenes/post_2026-11-17_largo_1.png" alt="El Encuadre: El CNI informó al Gobierno del riesgo de desbor" loading="lazy" style="width:100%;border-radius:6px;margin-bottom:0.5em;">
-    <h3>El Encuadre: El CNI informó al Gobierno del riesgo de desbor</h3>
-    <p>Analisis largo: El Encuadre: El CNI informó al Gobierno del riesgo de desbor</p>
-    <div class="holo-meta"><span>📅 2026-11-17</span></div>
-  </div>
     </div>
     <div class="ee-adsense-slot" id="adsense-home-bottom" data-slot="home-bottom"></div>
     <p style="text-align:center;margin-top:2em;">
-      <a href="/analisis/" class="btn-hero">Ver los 67 análisis →</a>
+      <a href="/analisis/" class="btn-hero">Ver los 68 análisis →</a>
     </p>
   </div>
 
@@ -90,18 +90,18 @@ hide:
     <div class="ee-side-card">
       <h3>🔥 Últimos</h3>
       <ul class="ee-side-list">
+<li><a href="/analisis/2026-12-03/">Feijóo i Abascal es reuneixen per formar govern “al més avia</a> <span class="ee-side-date">2026-12-03</span></li>
 <li><a href="/analisis/2026-12-02/">El problema para comprar casa no es el sueldo mensual sino l</a> <span class="ee-side-date">2026-12-02</span></li>
 <li><a href="/analisis/2026-11-24/">Cantante iraní recibe 74 latigazos por actuar sin hijab</a> <span class="ee-side-date">2026-11-24</span></li>
 <li><a href="/analisis/2026-11-23/">Felipe González tira de ironía para acusar a Bono de apoyar </a> <span class="ee-side-date">2026-11-23</span></li>
 <li><a href="/analisis/2026-11-22/">Pedro Sánchez vuelve a Andalucía para activar el voto tras l</a> <span class="ee-side-date">2026-11-22</span></li>
-<li><a href="/analisis/2026-11-21/">Análisis de la apertura emocional 'eufórico' en la retórica </a> <span class="ee-side-date">2026-11-21</span></li>
       </ul>
     </div>
 
     <div class="ee-side-card ee-side-stats">
       <h3>📊 El Encuadre en cifras</h3>
-      <p><strong>67</strong> análisis publicados</p>
-      <p><strong>2026-12-02</strong> último publicado</p>
+      <p><strong>68</strong> análisis publicados</p>
+      <p><strong>2026-12-03</strong> último publicado</p>
     </div>
   </aside>
 
