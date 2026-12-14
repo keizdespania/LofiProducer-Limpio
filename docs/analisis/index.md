@@ -19,28 +19,28 @@ hide:
 <div class="holo-grid" id="archivo-grid">
   <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-14/'" data-category="diario">
     <div class="holo-badge badge-new">🔥 Análisis del Día</div>
-    
+    <img src="/media/imagenes/post_2026-12-14_largo_1.png" alt="La catedral de España donde volverá a sonar el órgano de Bel" loading="lazy" style="width:100%;border-radius:6px;margin-bottom:0.5em;">
     <h3>La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica</h3>
     <p>¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
     <div class="holo-meta"><span>📅 2026-12-14</span></div>
   </div>
   <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-14/dossier/'" data-category="dossier">
     <div class="holo-badge badge-dossier">📁 Dossier Ejecutivo</div>
-    
+    <img src="/media/imagenes/post_2026-12-14_dossier_1.png" alt="Dossier: La catedral de España donde volverá a sonar el órga" loading="lazy" style="width:100%;border-radius:6px;margin-bottom:0.5em;">
     <h3>Dossier: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica</h3>
     <p>¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
     <div class="holo-meta"><span>📅 2026-12-14</span></div>
   </div>
   <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-14/angulo/'" data-category="angulo">
     <div class="holo-badge badge-guide">📄 Ángulo del Día</div>
-    
+    <img src="/media/imagenes/post_2026-12-14_mediano_1.png" alt="El ángulo: La catedral de España donde volverá a sonar el ór" loading="lazy" style="width:100%;border-radius:6px;margin-bottom:0.5em;">
     <h3>El ángulo: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica</h3>
     <p>¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
     <div class="holo-meta"><span>📅 2026-12-14</span></div>
   </div>
   <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-14/pildora/'" data-category="pildora">
     <div class="holo-badge badge-guide">💊 Píldora del Día</div>
-    
+    <img src="/media/imagenes/post_2026-12-14_pildora_1.png" alt="Píldora: La catedral de España donde volverá a sonar el órga" loading="lazy" style="width:100%;border-radius:6px;margin-bottom:0.5em;">
     <h3>Píldora: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica</h3>
     <p>¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
     <div class="holo-meta"><span>📅 2026-12-14</span></div>

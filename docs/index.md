@@ -8,7 +8,7 @@ hide:
 
 <section class="ee-hero-dia">
   <div class="ee-hero-badge">📌 HOY EN EL ENCUADRE</div>
-  
+  <img src="/media/imagenes/post_2026-12-14_largo_1.png" alt="La catedral de España donde volverá a sonar el órgano de Bel" style="width:100%;border-radius:8px;margin-bottom:1em;">
   <h1 class="ee-hero-titulo"><a href="/analisis/2026-12-14/">La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica</a></h1>
   <p class="ee-hero-desc">¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
   <a href="/analisis/2026-12-14/" class="btn-hero">Leer análisis completo →</a>
