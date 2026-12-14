@@ -44,13 +44,30 @@ theme:
 nav:
   - Analisis:
     - Indice: analisis/index.md
-    - "2026 12 14": analisis/2026-12-14/index.md
+    - "La catedral de España donde volverá a sonar el órgano de Bel": analisis/2026-12-14/index.md
+    - "Dossier: La catedral de España donde volverá a sonar el órga": analisis/2026-12-14/dossier.md
+    - "El ángulo: La catedral de España donde volverá a sonar el ór": analisis/2026-12-14/angulo.md
+    - "Píldora: La catedral de España donde volverá a sonar el órga": analisis/2026-12-14/pildora.md
     - "Feijóo i Abascal es reuneixen per formar govern “al més avia": analisis/2026-12-03/index.md
+    - "Dossier: Feijóo i Abascal es reuneixen per formar govern “al": analisis/2026-12-03/dossier.md
+    - "El ángulo: Feijóo i Abascal es reuneixen per formar govern “": analisis/2026-12-03/angulo.md
+    - "Píldora: Feijóo i Abascal es reuneixen per formar govern “al": analisis/2026-12-03/pildora.md
     - "El problema para comprar casa no es el sueldo mensual sino l": analisis/2026-12-02/index.md
+    - "Dossier: El problema para comprar casa no es el sueldo mensu": analisis/2026-12-02/dossier.md
+    - "El ángulo: El problema para comprar casa no es el sueldo men": analisis/2026-12-02/angulo.md
+    - "Píldora: El problema para comprar casa no es el sueldo mensu": analisis/2026-12-02/pildora.md
     - "Cantante iraní recibe 74 latigazos por actuar sin hijab": analisis/2026-11-24/index.md
+    - "Dossier: Cantante iraní recibe 74 latigazos por actuar sin h": analisis/2026-11-24/dossier.md
+    - "El ángulo: Cantante iraní recibe 74 latigazos por actuar sin": analisis/2026-11-24/angulo.md
+    - "Píldora: Cantante iraní recibe 74 latigazos por actuar sin h": analisis/2026-11-24/pildora.md
     - "Felipe González tira de ironía para acusar a Bono de apoyar ": analisis/2026-11-23/index.md
+    - "Dossier: Felipe González tira de ironía para acusar a Bono d": analisis/2026-11-23/dossier.md
+    - "El ángulo: Felipe González tira de ironía para acusar a Bono": analisis/2026-11-23/angulo.md
+    - "Píldora: Felipe González tira de ironía para acusar a Bono d": analisis/2026-11-23/pildora.md
     - "Pedro Sánchez vuelve a Andalucía para activar el voto tras l": analisis/2026-11-22/index.md
+    - "Pedro Sánchez vuelve a Andalucía: Estrategia de movilización": analisis/2026-11-22/angulo.md
     - "Análisis de la apertura emocional 'eufórico' en la retórica ": analisis/2026-11-21/index.md
+    - "Dossier Ejecutivo: Análisis de Expansión de Mercado": analisis/2026-11-21/angulo.md
     - "El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:": analisis/2026-11-19-largo.md
     - "Dossier del día: El Encuadre: Putin, ganador de la cumbre a ": analisis/2026-11-19-dossier-v2.md
     - "La cita que lo cambia todo": analisis/2026-11-19-mediano-cita.md

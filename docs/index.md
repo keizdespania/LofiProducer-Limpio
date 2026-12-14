@@ -9,7 +9,7 @@ hide:
 <section class="ee-hero-dia">
   <div class="ee-hero-badge">📌 HOY EN EL ENCUADRE</div>
   
-  <h1 class="ee-hero-titulo"><a href="/analisis/2026-12-14/">2026 12 14</a></h1>
+  <h1 class="ee-hero-titulo"><a href="/analisis/2026-12-14/">La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica</a></h1>
   <p class="ee-hero-desc">¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
   <a href="/analisis/2026-12-14/" class="btn-hero">Leer análisis completo →</a>
 </section>
@@ -18,11 +18,11 @@ hide:
 <section class="ee-ticker">
   <div class="ee-ticker-titulo">⚡ ÚLTIMA HORA</div>
   <ul class="ee-ticker-lista">
-<li><a href="/analisis/2026-12-03/"><span class="ee-ticker-num">01</span> Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”</a></li>
-<li><a href="/analisis/2026-12-02/"><span class="ee-ticker-num">02</span> El problema para comprar casa no es el sueldo mensual sino la entrada, según el </a></li>
-<li><a href="/analisis/2026-11-24/"><span class="ee-ticker-num">03</span> Cantante iraní recibe 74 latigazos por actuar sin hijab</a></li>
-<li><a href="/analisis/2026-11-23/"><span class="ee-ticker-num">04</span> Felipe González tira de ironía para acusar a Bono de apoyar a Sánchez en benefic</a></li>
-<li><a href="/analisis/2026-11-22/"><span class="ee-ticker-num">05</span> Pedro Sánchez vuelve a Andalucía para activar el voto tras la polémica del baile</a></li>
+<li><a href="/analisis/2026-12-14/dossier/"><span class="ee-ticker-num">01</span> Dossier: La catedral de España donde volverá a sonar el órgano de Belén enterrad</a></li>
+<li><a href="/analisis/2026-12-14/angulo/"><span class="ee-ticker-num">02</span> El ángulo: La catedral de España donde volverá a sonar el órgano de Belén enterr</a></li>
+<li><a href="/analisis/2026-12-14/pildora/"><span class="ee-ticker-num">03</span> Píldora: La catedral de España donde volverá a sonar el órgano de Belén enterrad</a></li>
+<li><a href="/analisis/2026-12-03/"><span class="ee-ticker-num">04</span> Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”</a></li>
+<li><a href="/analisis/2026-12-03/dossier/"><span class="ee-ticker-num">05</span> Dossier: Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”</a></li>
   </ul>
 </section>
 
@@ -31,52 +31,52 @@ hide:
   <div class="ee-main-col">
     <h2 class="ee-section-title">Más análisis</h2>
     <div class="holo-grid">
-  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-21/'" data-category="diario">
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-03/angulo/'" data-category="angulo">
+    <div class="holo-badge badge-guide">📄 Ángulo del Día</div>
+    
+    <h3>El ángulo: Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”</h3>
+    <p>Parece que Feijóo y Abascal están apurándose a armar un gobierno, porque ¿qué sería de la democracia sin un sprint político?</p>
+    <div class="holo-meta"><span>📅 2026-12-03</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-03/pildora/'" data-category="pildora">
+    <div class="holo-badge badge-guide">💊 Píldora del Día</div>
+    
+    <h3>Píldora: Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”</h3>
+    <p>Parece que Feijóo y Abascal están apurándose a armar un gobierno, porque ¿qué sería de la democracia sin un sprint político?</p>
+    <div class="holo-meta"><span>📅 2026-12-03</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-02/'" data-category="diario">
     <div class="holo-badge badge-new">🔥 Análisis del Día</div>
     
-    <h3>Análisis de la apertura emocional 'eufórico' en la retórica del PP y la defensa de la Moncloa</h3>
-    <p>Desglose de la técnica de apertura emocional con el adjetivo 'eufórico' en la narrativa política actual, basada en la cobertura de La Vanguardia. Se examinan datos concretos, el contexto de la disputa</p>
-    <div class="holo-meta"><span>📅 2026-11-21</span></div>
+    <h3>El problema para comprar casa no es el sueldo mensual sino la entrada, según el primer…</h3>
+    <p>Claro, porque lo que realmente nos frena es la entrada, no el salario que recibimos cada mes, así que olvida el trabajo y ahorra para la entrada, ¡eso sí que es</p>
+    <div class="holo-meta"><span>📅 2026-12-02</span></div>
   </div>
-  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-19-largo/'" data-category="diario">
-    <div class="holo-badge badge-new">🔥 Análisis del Día</div>
-    <img src="/media/imagenes/post_2026-11-19_largo_1.png" alt="El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:" loading="lazy" style="width:100%;border-radius:6px;margin-bottom:0.5em;">
-    <h3>El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:</h3>
-    <p>Analisis largo: El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:</p>
-    <div class="holo-meta"><span>📅 2026-11-19</span></div>
-  </div>
-  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-19-dossier-v2/'" data-category="dossier">
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-02/dossier/'" data-category="dossier">
     <div class="holo-badge badge-dossier">📁 Dossier Ejecutivo</div>
-    <img src="/media/imagenes/post_2026-11-19_dossier_1.png" alt="Dossier del día: El Encuadre: Putin, ganador de la cumbre a " loading="lazy" style="width:100%;border-radius:6px;margin-bottom:0.5em;">
-    <h3>Dossier del día: El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:</h3>
-    <p>Dossier ejecutivo: El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen: Trump y Xi desoyen </p>
-    <div class="holo-meta"><span>📅 2026-11-19</span></div>
+    
+    <h3>Dossier: El problema para comprar casa no es el sueldo mensual sino la entrada, según el…</h3>
+    <p>Claro, porque lo que realmente nos frena es la entrada, no el salario que recibimos cada mes, así que olvida el trabajo y ahorra para la entrada, ¡eso sí que es</p>
+    <div class="holo-meta"><span>📅 2026-12-02</span></div>
   </div>
-  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-19-mediano-cita/'" data-category="angulo">
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-02/angulo/'" data-category="angulo">
     <div class="holo-badge badge-guide">📄 Ángulo del Día</div>
-    <img src="/media/imagenes/post_2026-11-19_mediano_1.png" alt="La cita que lo cambia todo" loading="lazy" style="width:100%;border-radius:6px;margin-bottom:0.5em;">
-    <h3>La cita que lo cambia todo</h3>
-    <p>Analisis cita: La cita que lo cambia todo</p>
-    <div class="holo-meta"><span>📅 2026-11-19</span></div>
+    
+    <h3>El ángulo: El problema para comprar casa no es el sueldo mensual sino la entrada, según el…</h3>
+    <p>Claro, porque lo que realmente nos frena es la entrada, no el salario que recibimos cada mes, así que olvida el trabajo y ahorra para la entrada, ¡eso sí que es</p>
+    <div class="holo-meta"><span>📅 2026-12-02</span></div>
   </div>
-  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-18-largo/'" data-category="diario">
-    <div class="holo-badge badge-new">🔥 Análisis del Día</div>
-    <img src="/media/imagenes/post_2026-11-18_largo_1.png" alt="El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu" loading="lazy" style="width:100%;border-radius:6px;margin-bottom:0.5em;">
-    <h3>El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu</h3>
-    <p>Analisis largo: El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu</p>
-    <div class="holo-meta"><span>📅 2026-11-18</span></div>
-  </div>
-  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-18-dossier-v2/'" data-category="dossier">
-    <div class="holo-badge badge-dossier">📁 Dossier Ejecutivo</div>
-    <img src="/media/imagenes/post_2026-11-18_dossier_1.png" alt="Dossier del día: El Encuadre: Sánchez le hace los Presupuest" loading="lazy" style="width:100%;border-radius:6px;margin-bottom:0.5em;">
-    <h3>Dossier del día: El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu</h3>
-    <p>Dossier ejecutivo: El Encuadre: Sánchez le hace los Presupuestos a Feijóo después de cuatro años si</p>
-    <div class="holo-meta"><span>📅 2026-11-18</span></div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-02/pildora/'" data-category="pildora">
+    <div class="holo-badge badge-guide">💊 Píldora del Día</div>
+    
+    <h3>Píldora: El problema para comprar casa no es el sueldo mensual sino la entrada, según el…</h3>
+    <p>Claro, porque lo que realmente nos frena es la entrada, no el salario que recibimos cada mes, así que olvida el trabajo y ahorra para la entrada, ¡eso sí que es</p>
+    <div class="holo-meta"><span>📅 2026-12-02</span></div>
   </div>
     </div>
     <div class="ee-adsense-slot" id="adsense-home-bottom" data-slot="home-bottom"></div>
     <p style="text-align:center;margin-top:2em;">
-      <a href="/analisis/" class="btn-hero">Ver los 69 análisis →</a>
+      <a href="/analisis/" class="btn-hero">Ver los 86 análisis →</a>
     </p>
   </div>
 
@@ -90,17 +90,17 @@ hide:
     <div class="ee-side-card">
       <h3>🔥 Últimos</h3>
       <ul class="ee-side-list">
-<li><a href="/analisis/2026-12-14/">2026 12 14</a> <span class="ee-side-date">2026-12-14</span></li>
+<li><a href="/analisis/2026-12-14/">La catedral de España donde volverá a sonar el órgano de Bel</a> <span class="ee-side-date">2026-12-14</span></li>
+<li><a href="/analisis/2026-12-14/dossier/">Dossier: La catedral de España donde volverá a sonar el órga</a> <span class="ee-side-date">2026-12-14</span></li>
+<li><a href="/analisis/2026-12-14/angulo/">El ángulo: La catedral de España donde volverá a sonar el ór</a> <span class="ee-side-date">2026-12-14</span></li>
+<li><a href="/analisis/2026-12-14/pildora/">Píldora: La catedral de España donde volverá a sonar el órga</a> <span class="ee-side-date">2026-12-14</span></li>
 <li><a href="/analisis/2026-12-03/">Feijóo i Abascal es reuneixen per formar govern “al més avia</a> <span class="ee-side-date">2026-12-03</span></li>
-<li><a href="/analisis/2026-12-02/">El problema para comprar casa no es el sueldo mensual sino l</a> <span class="ee-side-date">2026-12-02</span></li>
-<li><a href="/analisis/2026-11-24/">Cantante iraní recibe 74 latigazos por actuar sin hijab</a> <span class="ee-side-date">2026-11-24</span></li>
-<li><a href="/analisis/2026-11-23/">Felipe González tira de ironía para acusar a Bono de apoyar </a> <span class="ee-side-date">2026-11-23</span></li>
       </ul>
     </div>
 
     <div class="ee-side-card ee-side-stats">
       <h3>📊 El Encuadre en cifras</h3>
-      <p><strong>69</strong> análisis publicados</p>
+      <p><strong>86</strong> análisis publicados</p>
       <p><strong>2026-12-14</strong> último publicado</p>
     </div>
   </aside>

@@ -1,10 +1,10 @@
 ---
-title: Dossier:
+title: Dossier: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica
 date: 2026-12-14
 description: ¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.
 tags: [encuadre, medios, dossier]
 tipo: dossier
-fuente_url: https://elencuadre.pages.dev/analisis/2026-12-14/
+fuente_url: https://www.elconfidencial.com/espana/2026-12-14/catedral-cuenca-organo-belen-replica-medieval_4483599/
 medio: El Confidencial
 ---
 

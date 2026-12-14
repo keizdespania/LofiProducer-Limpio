@@ -5,14 +5,14 @@ hide:
 
 <div class="holo-hero">
 <h1>El Archivo del Anti-Medio</h1>
-<p>Todo nuestro arsenal. 69 análisis publicados. Sin filtros, con enlaces verificables.</p>
+<p>Todo nuestro arsenal. 86 análisis publicados. Sin filtros, con enlaces verificables.</p>
 </div>
 
 <div class="holo-filters">
-  <button class="holo-filter-btn active" data-filter="all">Todos (69)</button>
+  <button class="holo-filter-btn active" data-filter="all">Todos (86)</button>
   <button class="holo-filter-btn" data-filter="diario">Diarios (28)</button>
-  <button class="holo-filter-btn" data-filter="dossier">Dossiers (21)</button>
-  <button class="holo-filter-btn" data-filter="angulo">Ángulos (20)</button>
+  <button class="holo-filter-btn" data-filter="dossier">Dossiers (26)</button>
+  <button class="holo-filter-btn" data-filter="angulo">Ángulos (27)</button>
 </div>
 
 <div class="ee-adsense-slot" id="adsense-index-top" data-slot="index-top"></div>
@@ -20,7 +20,28 @@ hide:
   <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-14/'" data-category="diario">
     <div class="holo-badge badge-new">🔥 Análisis del Día</div>
     
-    <h3>2026 12 14</h3>
+    <h3>La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica</h3>
+    <p>¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
+    <div class="holo-meta"><span>📅 2026-12-14</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-14/dossier/'" data-category="dossier">
+    <div class="holo-badge badge-dossier">📁 Dossier Ejecutivo</div>
+    
+    <h3>Dossier: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica</h3>
+    <p>¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
+    <div class="holo-meta"><span>📅 2026-12-14</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-14/angulo/'" data-category="angulo">
+    <div class="holo-badge badge-guide">📄 Ángulo del Día</div>
+    
+    <h3>El ángulo: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica</h3>
+    <p>¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
+    <div class="holo-meta"><span>📅 2026-12-14</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-14/pildora/'" data-category="pildora">
+    <div class="holo-badge badge-guide">💊 Píldora del Día</div>
+    
+    <h3>Píldora: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica</h3>
     <p>¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
     <div class="holo-meta"><span>📅 2026-12-14</span></div>
   </div>
@@ -31,10 +52,52 @@ hide:
     <p>Parece que Feijóo y Abascal están apurándose a armar un gobierno, porque ¿qué sería de la democracia sin un sprint político?</p>
     <div class="holo-meta"><span>📅 2026-12-03</span></div>
   </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-03/dossier/'" data-category="dossier">
+    <div class="holo-badge badge-dossier">📁 Dossier Ejecutivo</div>
+    
+    <h3>Dossier: Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”</h3>
+    <p>Parece que Feijóo y Abascal están apurándose a armar un gobierno, porque ¿qué sería de la democracia sin un sprint político?</p>
+    <div class="holo-meta"><span>📅 2026-12-03</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-03/angulo/'" data-category="angulo">
+    <div class="holo-badge badge-guide">📄 Ángulo del Día</div>
+    
+    <h3>El ángulo: Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”</h3>
+    <p>Parece que Feijóo y Abascal están apurándose a armar un gobierno, porque ¿qué sería de la democracia sin un sprint político?</p>
+    <div class="holo-meta"><span>📅 2026-12-03</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-03/pildora/'" data-category="pildora">
+    <div class="holo-badge badge-guide">💊 Píldora del Día</div>
+    
+    <h3>Píldora: Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”</h3>
+    <p>Parece que Feijóo y Abascal están apurándose a armar un gobierno, porque ¿qué sería de la democracia sin un sprint político?</p>
+    <div class="holo-meta"><span>📅 2026-12-03</span></div>
+  </div>
   <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-02/'" data-category="diario">
     <div class="holo-badge badge-new">🔥 Análisis del Día</div>
     
     <h3>El problema para comprar casa no es el sueldo mensual sino la entrada, según el primer…</h3>
+    <p>Claro, porque lo que realmente nos frena es la entrada, no el salario que recibimos cada mes, así que olvida el trabajo y ahorra para la entrada, ¡eso sí que es</p>
+    <div class="holo-meta"><span>📅 2026-12-02</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-02/dossier/'" data-category="dossier">
+    <div class="holo-badge badge-dossier">📁 Dossier Ejecutivo</div>
+    
+    <h3>Dossier: El problema para comprar casa no es el sueldo mensual sino la entrada, según el…</h3>
+    <p>Claro, porque lo que realmente nos frena es la entrada, no el salario que recibimos cada mes, así que olvida el trabajo y ahorra para la entrada, ¡eso sí que es</p>
+    <div class="holo-meta"><span>📅 2026-12-02</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-02/angulo/'" data-category="angulo">
+    <div class="holo-badge badge-guide">📄 Ángulo del Día</div>
+    
+    <h3>El ángulo: El problema para comprar casa no es el sueldo mensual sino la entrada, según el…</h3>
+    <p>Claro, porque lo que realmente nos frena es la entrada, no el salario que recibimos cada mes, así que olvida el trabajo y ahorra para la entrada, ¡eso sí que es</p>
+    <div class="holo-meta"><span>📅 2026-12-02</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-12-02/pildora/'" data-category="pildora">
+    <div class="holo-badge badge-guide">💊 Píldora del Día</div>
+    
+    <h3>Píldora: El problema para comprar casa no es el sueldo mensual sino la entrada, según el…</h3>
     <p>Claro, porque lo que realmente nos frena es la entrada, no el salario que recibimos cada mes, así que olvida el trabajo y ahorra para la entrada, ¡eso sí que es</p>
     <div class="holo-meta"><span>📅 2026-12-02</span></div>
   </div>
@@ -45,10 +108,52 @@ hide:
     <p>En realidad se trata de un episodio de censura extrema donde un artista es castigado brutalmente por su elección de vestimenta, reforzando la idea de que la lib</p>
     <div class="holo-meta"><span>📅 2026-11-24</span></div>
   </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-24/dossier/'" data-category="dossier">
+    <div class="holo-badge badge-dossier">📁 Dossier Ejecutivo</div>
+    
+    <h3>Dossier: Cantante iraní recibe 74 latigazos por actuar sin hijab</h3>
+    <p>En realidad se trata de un episodio de censura extrema donde un artista es castigado brutalmente por su elección de vestimenta, reforzando la idea de que la lib</p>
+    <div class="holo-meta"><span>📅 2026-11-24</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-24/angulo/'" data-category="angulo">
+    <div class="holo-badge badge-guide">📄 Ángulo del Día</div>
+    
+    <h3>El ángulo: Cantante iraní recibe 74 latigazos por actuar sin hijab</h3>
+    <p>En realidad se trata de un episodio de censura extrema donde un artista es castigado brutalmente por su elección de vestimenta, reforzando la idea de que la lib</p>
+    <div class="holo-meta"><span>📅 2026-11-24</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-24/pildora/'" data-category="pildora">
+    <div class="holo-badge badge-guide">💊 Píldora del Día</div>
+    
+    <h3>Píldora: Cantante iraní recibe 74 latigazos por actuar sin hijab</h3>
+    <p>En realidad se trata de un episodio de censura extrema donde un artista es castigado brutalmente por su elección de vestimenta, reforzando la idea de que la lib</p>
+    <div class="holo-meta"><span>📅 2026-11-24</span></div>
+  </div>
   <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-23/'" data-category="diario">
     <div class="holo-badge badge-new">🔥 Análisis del Día</div>
     
     <h3>Felipe González tira de ironía para acusar a Bono de apoyar a Sánchez en beneficio…</h3>
+    <p>El titular pretende hacer de la acusación una broma, sugiriendo que el acusado actúa sin costo alguno y sin seriedad</p>
+    <div class="holo-meta"><span>📅 2026-11-23</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-23/dossier/'" data-category="dossier">
+    <div class="holo-badge badge-dossier">📁 Dossier Ejecutivo</div>
+    <img src="/media/imagenes/post_2026-11-23_dossier_1.png" alt="Dossier: Felipe González tira de ironía para acusar a Bono d" loading="lazy" style="width:100%;border-radius:6px;margin-bottom:0.5em;">
+    <h3>Dossier: Felipe González tira de ironía para acusar a Bono de apoyar a Sánchez en…</h3>
+    <p>El titular pretende hacer de la acusación una broma, sugiriendo que el acusado actúa sin costo alguno y sin seriedad</p>
+    <div class="holo-meta"><span>📅 2026-11-23</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-23/angulo/'" data-category="angulo">
+    <div class="holo-badge badge-guide">📄 Ángulo del Día</div>
+    
+    <h3>El ángulo: Felipe González tira de ironía para acusar a Bono de apoyar a Sánchez en…</h3>
+    <p>El titular pretende hacer de la acusación una broma, sugiriendo que el acusado actúa sin costo alguno y sin seriedad</p>
+    <div class="holo-meta"><span>📅 2026-11-23</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-23/pildora/'" data-category="pildora">
+    <div class="holo-badge badge-guide">💊 Píldora del Día</div>
+    <img src="/media/imagenes/post_2026-11-23_pildora_1.png" alt="Píldora: Felipe González tira de ironía para acusar a Bono d" loading="lazy" style="width:100%;border-radius:6px;margin-bottom:0.5em;">
+    <h3>Píldora: Felipe González tira de ironía para acusar a Bono de apoyar a Sánchez en…</h3>
     <p>El titular pretende hacer de la acusación una broma, sugiriendo que el acusado actúa sin costo alguno y sin seriedad</p>
     <div class="holo-meta"><span>📅 2026-11-23</span></div>
   </div>
@@ -59,11 +164,25 @@ hide:
     <p>Análisis de 1800 palabras sobre la visita de Pedro Sánchez a Andalucía, la crítica mediática al baile en Sevilla y el uso de priming y framing negativo en la campaña electoral.</p>
     <div class="holo-meta"><span>📅 2026-11-22</span></div>
   </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-22/angulo/'" data-category="angulo">
+    <div class="holo-badge badge-guide">📄 Ángulo del Día</div>
+    
+    <h3>Pedro Sánchez vuelve a Andalucía: Estrategia de movilización tras la polémica del baile</h3>
+    <p>Análisis ejecutivo de la visita de Pedro Sánchez a Andalucía para reactivar el voto en su antiguo bastión, tras la controversia generada por su baile en Sevilla.</p>
+    <div class="holo-meta"><span>📅 2026-11-22</span></div>
+  </div>
   <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-21/'" data-category="diario">
     <div class="holo-badge badge-new">🔥 Análisis del Día</div>
     
     <h3>Análisis de la apertura emocional 'eufórico' en la retórica del PP y la defensa de la Moncloa</h3>
     <p>Desglose de la técnica de apertura emocional con el adjetivo 'eufórico' en la narrativa política actual, basada en la cobertura de La Vanguardia. Se examinan datos concretos, el contexto de la disputa</p>
+    <div class="holo-meta"><span>📅 2026-11-21</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-21/angulo/'" data-category="angulo">
+    <div class="holo-badge badge-guide">📄 Ángulo del Día</div>
+    
+    <h3>Dossier Ejecutivo: Análisis de Expansión de Mercado</h3>
+    <p>Resumen ejecutivo de 1000 palabras que presenta el análisis de oportunidades, riesgos y recomendaciones estratégicas para la expansión de la empresa en nuevos mercados.</p>
     <div class="holo-meta"><span>📅 2026-11-21</span></div>
   </div>
   <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-19-largo/'" data-category="diario">
