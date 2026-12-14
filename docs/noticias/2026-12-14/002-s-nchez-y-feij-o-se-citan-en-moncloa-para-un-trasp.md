@@ -8,6 +8,10 @@ fuente_url: https://www.eldiario.es/politica/sanchez-feijoo-citan-moncloa-traspa
 medio: eldiario.es
 ---
 
+<!-- ee-short:cozwoXQKBs4 -->
+<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/cozwoXQKBs4" title="Sánchez: te lo venden así… mira la letra pequeña #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p style="text-align:center"><a href="https://youtube.com/shorts/cozwoXQKBs4">Ver el Short en YouTube</a></p>
+
 **Pedro Sánchez y Alberto Feijóo se reunirán en Moncloa este viernes para concretar el traspaso de competencias entre el Gobierno y la comunidad autónoma, en medio de una campaña de ataques del Partido Popular que busca desestabilizar la negociación.**  
 
 La cita, programada para las 10 h en la residencia oficial, surge tras semanas de tensiones entre la coalición de izquierdas y la oposición nacionalista, que ha intensificado sus críticas al proceso de transferencia de poderes. Según *eldiario.es*, “el PP ha lanzado una serie de ataques mediáticos contra la iniciativa, acusando a Sánchez de ceder territorio sin garantías” y ha intentado presionar a Feijóo para que reconsidere los acuerdos alcanzados con el Ejecutivo. En palabras del medio, “la estrategia del PP parece orientada a debilitar la confianza entre ambas partes y a crear un clima de incertidumbre que pueda frenar la reforma institucional”.  

@@ -8,6 +8,10 @@ fuente_url: https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-apro
 medio: El Pais
 ---
 
+<!-- ee-short:oA4CdO0Z0gQ -->
+<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/oA4CdO0Z0gQ" title="El truco con las pensiones que usan contigo cada día #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p style="text-align:center"><a href="https://youtube.com/shorts/oA4CdO0Z0gQ">Ver el Short en YouTube</a></p>
+
 **El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027**  
 
 El Ejecutivo provisional, que lleva a cabo la transición tras la dimisión del presidente, anunciará este martes en el Congreso la decisión de elevar las pensiones para el año 2027, según informa *El País*. La medida, que se plantea como un ajuste de cara al próximo ciclo económico, será votada en una sesión plenaria que se celebrará en Madrid.

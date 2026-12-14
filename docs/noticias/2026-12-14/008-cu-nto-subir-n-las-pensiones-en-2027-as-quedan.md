@@ -8,6 +8,10 @@ fuente_url: https://www.elindependiente.com/economia/2026/12/14/cuanto-subiran-p
 medio: El Independiente
 ---
 
+<!-- ee-short:Kn1XaOLZTHU -->
+<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/Kn1XaOLZTHU" title="Pensiones: te lo venden así… mira la letra pequeña #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p style="text-align:center"><a href="https://youtube.com/shorts/Kn1XaOLZTHU">Ver el Short en YouTube</a></p>
+
 **¿Cuánto subirán las pensiones en 2027? Así quedan las cuantías de jubilación, las mínimas y el IMV**  
 
 El Gobierno ha anunciado hoy, 14 de diciembre de 2026, el ajuste de las pensiones para el año 2027, que incluye un incremento tanto en la cuantía general de la jubilación como en las pensiones mínimas y el Ingreso Mínimo Vital (IMV). La medida, que será publicada en el Boletín Oficial del Estado la próxima semana, pretende mantener el poder adquisitivo de los pensionistas frente a la inflación prevista para el próximo ejercicio.
