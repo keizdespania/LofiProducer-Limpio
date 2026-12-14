@@ -7,8 +7,8 @@ hide:
 <div class="ee-home">
 
 <section class="ee-hero-dia">
-  <div class="ee-hero-badge">📌 HOY EN EL ENCUADRE</div>
-  
+  <div class="ee-hero-badge">HOY EN EL ENCUADRE</div>
+  <img src="/media/imagenes/post_2026-12-14_largo_1.png" alt="La catedral de España donde volverá a sonar el órgano de Bel" class="ee-hero-img" loading="eager">
   <h1 class="ee-hero-titulo"><a href="/analisis/2026-12-14/">La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica</a></h1>
   <p class="ee-hero-desc">¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
   <a href="/analisis/2026-12-14/" class="btn-hero">Leer análisis completo →</a>
@@ -16,7 +16,7 @@ hide:
 
 <div class="ee-adsense-slot" id="adsense-home-top" data-slot="home-top"></div>
 <section class="ee-ticker">
-  <div class="ee-ticker-titulo">⚡ ÚLTIMA HORA</div>
+  <div class="ee-ticker-titulo">ÚLTIMA HORA</div>
   <ul class="ee-ticker-lista">
 <li><a href="/analisis/2026-12-03/"><span class="ee-ticker-num">01</span> Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”</a></li>
 <li><a href="/analisis/2026-12-02/"><span class="ee-ticker-num">02</span> El problema para comprar casa no es el sueldo mensual sino la entrada, según el </a></li>
@@ -33,46 +33,46 @@ hide:
     <h2 class="ee-section-title">Más análisis</h2>
     <div class="holo-grid">
   <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-21/'" data-category="diario">
-    <div class="holo-badge badge-new">🔥 Análisis del Día</div>
+    <div class="holo-badge badge-new">Análisis del Día</div>
     
     <h3>Análisis de la apertura emocional 'eufórico' en la retórica del PP y la defensa de la Moncloa</h3>
     <p>Desglose de la técnica de apertura emocional con el adjetivo 'eufórico' en la narrativa política actual, basada en la cobertura de La Vanguardia. Se examinan datos concretos, el contexto de la disputa</p>
-    <div class="holo-meta"><span>📅 2026-11-21</span></div>
+    <div class="holo-meta"><span>2026-11-21</span></div>
   </div>
   <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-19-largo/'" data-category="diario">
-    <div class="holo-badge badge-new">🔥 Análisis del Día</div>
-    <img src="/media/imagenes/post_2026-11-19_largo_1.png" alt="El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:" loading="lazy" style="width:100%;border-radius:6px;margin-bottom:0.5em;">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-11-19_largo_1.png" alt="El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:" loading="lazy" >
     <h3>El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:</h3>
     <p>Analisis largo: El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:</p>
-    <div class="holo-meta"><span>📅 2026-11-19</span></div>
+    <div class="holo-meta"><span>2026-11-19</span></div>
   </div>
   <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-18-largo/'" data-category="diario">
-    <div class="holo-badge badge-new">🔥 Análisis del Día</div>
-    <img src="/media/imagenes/post_2026-11-18_largo_1.png" alt="El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu" loading="lazy" style="width:100%;border-radius:6px;margin-bottom:0.5em;">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-11-18_largo_1.png" alt="El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu" loading="lazy" >
     <h3>El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu</h3>
     <p>Analisis largo: El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu</p>
-    <div class="holo-meta"><span>📅 2026-11-18</span></div>
+    <div class="holo-meta"><span>2026-11-18</span></div>
   </div>
   <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-17-largo/'" data-category="diario">
-    <div class="holo-badge badge-new">🔥 Análisis del Día</div>
-    <img src="/media/imagenes/post_2026-11-17_largo_1.png" alt="El Encuadre: El CNI informó al Gobierno del riesgo de desbor" loading="lazy" style="width:100%;border-radius:6px;margin-bottom:0.5em;">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-11-17_largo_1.png" alt="El Encuadre: El CNI informó al Gobierno del riesgo de desbor" loading="lazy" >
     <h3>El Encuadre: El CNI informó al Gobierno del riesgo de desbor</h3>
     <p>Analisis largo: El Encuadre: El CNI informó al Gobierno del riesgo de desbor</p>
-    <div class="holo-meta"><span>📅 2026-11-17</span></div>
+    <div class="holo-meta"><span>2026-11-17</span></div>
   </div>
   <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-16-largo/'" data-category="diario">
-    <div class="holo-badge badge-new">🔥 Análisis del Día</div>
+    <div class="holo-badge badge-new">Análisis del Día</div>
     
     <h3>El Encuadre: Vox roza un hito con dos escaños en Galicia y d</h3>
     <p>Analisis largo: El Encuadre: Vox roza un hito con dos escaños en Galicia y d</p>
-    <div class="holo-meta"><span>📅 2026-11-16</span></div>
+    <div class="holo-meta"><span>2026-11-16</span></div>
   </div>
   <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-15-largo/'" data-category="diario">
-    <div class="holo-badge badge-new">🔥 Análisis del Día</div>
-    <img src="/media/imagenes/post_2026-11-15_largo_1.png" alt="El Encuadre: SpaceX logra que Starship regrese a la platafor" loading="lazy" style="width:100%;border-radius:6px;margin-bottom:0.5em;">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-11-15_largo_1.png" alt="El Encuadre: SpaceX logra que Starship regrese a la platafor" loading="lazy" >
     <h3>El Encuadre: SpaceX logra que Starship regrese a la platafor</h3>
     <p>Analisis largo: El Encuadre: SpaceX logra que Starship regrese a la platafor</p>
-    <div class="holo-meta"><span>📅 2026-11-15</span></div>
+    <div class="holo-meta"><span>2026-11-15</span></div>
   </div>
     </div>
     <div class="ee-adsense-slot" id="adsense-home-bottom" data-slot="home-bottom"></div>
@@ -83,13 +83,13 @@ hide:
 
   <aside class="ee-sidebar">
     <div class="ee-side-card">
-      <h3>📡 Síguenos</h3>
+      <h3>Síguenos</h3>
       <p>Análisis diario en Telegram sin filtros.</p>
       <a href="https://t.me/somoselencuadre" class="btn-hero" style="display:block;text-align:center;">Unirse al canal</a>
     </div>
 
     <div class="ee-side-card">
-      <h3>🔥 Últimos</h3>
+      <h3>Últimos</h3>
       <ul class="ee-side-list">
 <li><a href="/analisis/2026-12-14/">La catedral de España donde volverá a sonar el órgano de Bel</a> <span class="ee-side-date">2026-12-14</span></li>
 <li><a href="/analisis/2026-12-14/dossier/">Dossier: La catedral de España donde volverá a sonar el órga</a> <span class="ee-side-date">2026-12-14</span></li>
@@ -100,7 +100,7 @@ hide:
     </div>
 
     <div class="ee-side-card ee-side-stats">
-      <h3>📊 El Encuadre en cifras</h3>
+      <h3>El Encuadre en cifras</h3>
       <p><strong>86</strong> análisis publicados</p>
       <p><strong>2026-12-14</strong> último publicado</p>
     </div>
