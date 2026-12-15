@@ -5,18 +5,46 @@ hide:
 
 <div class="holo-hero">
 <h1>El Archivo del Anti-Medio</h1>
-<p>Todo nuestro arsenal. 86 análisis publicados. Sin filtros, con enlaces verificables.</p>
+<p>Todo nuestro arsenal. 90 análisis publicados. Sin filtros, con enlaces verificables.</p>
 </div>
 
 <div class="holo-filters">
-  <button class="holo-filter-btn active" data-filter="all">Todos (86)</button>
-  <button class="holo-filter-btn" data-filter="diario">Diarios (28)</button>
-  <button class="holo-filter-btn" data-filter="dossier">Dossiers (26)</button>
-  <button class="holo-filter-btn" data-filter="angulo">Ángulos (27)</button>
+  <button class="holo-filter-btn active" data-filter="all">Todos (90)</button>
+  <button class="holo-filter-btn" data-filter="diario">Diarios (29)</button>
+  <button class="holo-filter-btn" data-filter="dossier">Dossiers (27)</button>
+  <button class="holo-filter-btn" data-filter="angulo">Ángulos (28)</button>
 </div>
 
 <div class="ee-adsense-slot" id="adsense-index-top" data-slot="index-top"></div>
 <div class="holo-grid" id="archivo-grid">
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='/analisis/2026-12-15/'" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-15_largo_1.png" alt="Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar" loading="lazy" >
+    <h3>Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, en el último…</h3>
+    <p>Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, en el último…</p>
+    <div class="holo-meta"><span>2026-12-15</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='/analisis/2026-12-15/dossier/'" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    <img src="/media/imagenes/post_2026-12-15_dossier_1.png" alt="Dossier: Sánchez actúa al revés de lo que pide Feijóo sobre " loading="lazy" >
+    <h3>Dossier: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, a último…</h3>
+    <p>Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, a último…</p>
+    <div class="holo-meta"><span>2026-12-15</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='/analisis/2026-12-15/angulo/'" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    <img src="/media/imagenes/post_2026-12-15_mediano_1.png" alt="El ángulo: Sánchez actúa al revés de lo que pide Feijóo sobr" loading="lazy" >
+    <h3>El ángulo: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, a último…</h3>
+    <p>Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, a último…</p>
+    <div class="holo-meta"><span>2026-12-15</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='/analisis/2026-12-15/pildora/'" data-category="pildora">
+    <div class="holo-badge badge-guide">Píldora del Día</div>
+    <img src="/media/imagenes/post_2026-12-15_pildora_1.png" alt="Píldora: Sánchez actúa al revés de lo que pide Feijóo sobre " loading="lazy" >
+    <h3>Píldora: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, en el…</h3>
+    <p>Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, en el último…</p>
+    <div class="holo-meta"><span>2026-12-15</span></div>
+  </div>
   <div class="holo-card" style="cursor:pointer" onclick="window.location.href='/analisis/2026-12-14/'" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
     <img src="/media/imagenes/post_2026-12-14_largo_1.png" alt="La catedral de España donde volverá a sonar el órgano de Bel" loading="lazy" >

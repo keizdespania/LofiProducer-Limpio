@@ -44,6 +44,10 @@ theme:
 nav:
   - Analisis:
     - Indice: analisis/index.md
+    - "Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar": analisis/2026-12-15/index.md
+    - "Dossier: Sánchez actúa al revés de lo que pide Feijóo sobre ": analisis/2026-12-15/dossier.md
+    - "El ángulo: Sánchez actúa al revés de lo que pide Feijóo sobr": analisis/2026-12-15/angulo.md
+    - "Píldora: Sánchez actúa al revés de lo que pide Feijóo sobre ": analisis/2026-12-15/pildora.md
     - "La catedral de España donde volverá a sonar el órgano de Bel": analisis/2026-12-14/index.md
     - "Dossier: La catedral de España donde volverá a sonar el órga": analisis/2026-12-14/dossier.md
     - "El ángulo: La catedral de España donde volverá a sonar el ór": analisis/2026-12-14/angulo.md
