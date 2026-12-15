@@ -1,5 +1,5 @@
 ---
-title: La autopsia: Sánchez hace lo contrario de lo que pide Feijóo sobre Gibraltar
+title: "La autopsia: Sánchez hace lo contrario de lo que pide Feijóo sobre Gibraltar"
 date: 2026-12-15
 description: El PPE bloqueó el intento de aprobar el tratado UE-Gibraltar en la Eurocámara. Qué pasó, qué omite el titular y quién gana.
 tags: [encuadre, medios, analisis]
@@ -8,6 +8,16 @@ fuente_url: https://www.elespanol.com/espana/politica/20261215/sanchez-hace-cont
 medio: El Español
 image: /media/imagenes/post_2026-12-15_largo_1.png
 ---
+
+<!-- EE_ENRICHED_START -->
+<div class="ee-breadcrumbs">
+<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-12-15
+</div>
+
+<div class="ee-post-meta">
+<span class="holo-badge badge-new">🔥 Análisis del Día</span>
+<strong>Publicado:</strong> 2026-12-15 &nbsp;·&nbsp; <strong>Tipo:</strong> Análisis del Día
+</div>
 
 <img src="/media/imagenes/post_2026-12-15_largo_1.png" alt="Gibraltar y la Eurocámara" loading="eager" style="width:100%;height:auto;border-radius:8px;margin:0 0 1em 0">
 
@@ -57,3 +67,11 @@ Contra el truco, no contra un partido: abre la fuente, busca la cita literal y p
 <!-- ee-short:hSjjkjer1ZY -->
 <div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/hSjjkjer1ZY" title="Gibraltar: la urgencia tapa el contenido" loading="lazy" allowfullscreen style="border:0;max-width:100%"></iframe></div>
 <p style="text-align:center"><a href="https://youtube.com/shorts/hSjjkjer1ZY">Ver el Short en YouTube</a></p>
+
+<div class="ee-share">
+<a href="https://twitter.com/intent/tweet?text=La%20autopsia%3A%20S%C3%A1nchez%20hace%20lo%20contrario%20de%20lo%20que%20pide%20Feij%C3%B3o%20sobre%20Gibraltar&url=https%3A//elencuadre.pages.dev/analisis/2026-12-15/" target="_blank" rel="noopener" class="ee-share-x">𝕏 Compartir</a>
+<a href="https://threads.net/intent/post?text=La autopsia: Sánchez hace lo contrario de lo que pide Feijóo sobre Gibraltar+https://elencuadre.pages.dev/analisis/2026-12-15/" target="_blank" rel="noopener" class="ee-share-threads">@ Threads</a>
+<a href="https://www.linkedin.com/sharing/share-offsite/?url=https://elencuadre.pages.dev/analisis/2026-12-15/" target="_blank" rel="noopener" class="ee-share-linkedin">in LinkedIn</a>
+<a href="https://t.me/share/url?url=https://elencuadre.pages.dev/analisis/2026-12-15/&text=La autopsia: Sánchez hace lo contrario de lo que pide Feijóo sobre Gibraltar" target="_blank" rel="noopener" class="ee-share-telegram">✈ Telegram</a>
+</div>
+<!-- EE_ENRICHED_END -->

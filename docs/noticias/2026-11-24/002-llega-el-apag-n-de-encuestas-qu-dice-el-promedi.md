@@ -1,5 +1,5 @@
 ---
-title: Llega el apagón de encuestas: ¿Qué dice el promedio con las últimas?
+title: "Llega el apagón de encuestas: ¿Qué dice el promedio con las últimas?"
 date: 2026-11-24
 description: Os vamos a mostrar solo el promedio de las encuestas que nos conviene para no espantar a nuestros lectores de izquierda, mientras simulamos objetividad con la p
 tags: [encuadre, medios, noticia]

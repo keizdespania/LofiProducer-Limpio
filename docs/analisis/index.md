@@ -47,28 +47,28 @@ hide:
   </a>
   <a class="holo-card" href="/analisis/2026-12-14/" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
-    <img src="/media/imagenes/post_2026-12-14_largo_1.png" alt="La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con" loading="lazy" >
+    <img src="/media/imagenes/post_2026-12-14_largo_1.png" alt="La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244" loading="lazy" >
     <h3>La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica</h3>
     <p>¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
     <div class="holo-meta"><span>2026-12-14</span></div>
   </a>
   <a class="holo-card" href="/analisis/2026-12-14/dossier/" data-category="dossier">
     <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
-    <img src="/media/imagenes/post_2026-12-14_dossier_1.png" alt="Dossier: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del" loading="lazy" >
+    <img src="/media/imagenes/post_2026-12-14_dossier_1.png" alt="Dossier: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244" loading="lazy" >
     <h3>Dossier: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica</h3>
     <p>¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
     <div class="holo-meta"><span>2026-12-14</span></div>
   </a>
   <a class="holo-card" href="/analisis/2026-12-14/angulo/" data-category="angulo">
     <div class="holo-badge badge-guide">Ángulo del Día</div>
-    <img src="/media/imagenes/post_2026-12-14_mediano_1.png" alt="El ángulo: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares" loading="lazy" >
-    <h3>El ángulo: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su</h3>
+    <img src="/media/imagenes/post_2026-12-14_mediano_1.png" alt="El ángulo: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244" loading="lazy" >
+    <h3>El ángulo: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244</h3>
     <p>¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
     <div class="holo-meta"><span>2026-12-14</span></div>
   </a>
   <a class="holo-card" href="/analisis/2026-12-14/pildora/" data-category="pildora">
     <div class="holo-badge badge-guide">Píldora del Día</div>
-    <img src="/media/imagenes/post_2026-12-14_pildora_1.png" alt="Píldora: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del" loading="lazy" >
+    <img src="/media/imagenes/post_2026-12-14_pildora_1.png" alt="Píldora: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244" loading="lazy" >
     <h3>Píldora: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica</h3>
     <p>¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
     <div class="holo-meta"><span>2026-12-14</span></div>
@@ -203,7 +203,7 @@ hide:
     <div class="holo-badge badge-new">Análisis del Día</div>
     
     <h3>Análisis de la apertura emocional 'eufórico' en la retórica del PP y la defensa de la Moncloa</h3>
-    <p>Desglose de la técnica de apertura emocional con el adjetivo 'eufórico' en la narrativa política actual, basada en la cobertura de La Vanguardia. Se examinan datos concretos, el contexto de la</p>
+    <p>Desglose de la técnica de apertura emocional con el adjetivo 'eufórico' en la narrativa política actual, basada en la cobertura de La Vanguardia.</p>
     <div class="holo-meta"><span>2026-11-21</span></div>
   </a>
   <a class="holo-card" href="/analisis/2026-11-21/angulo/" data-category="angulo">
@@ -623,7 +623,7 @@ hide:
     <div class="holo-badge badge-new">Análisis del Día</div>
     
     <h3>Resumen del Día: 2026-10-31</h3>
-    <p>tags:</p>
+    <p>Análisis del Día</p>
     <div class="holo-meta"><span>2026-10-31</span></div>
   </a>
   <a class="holo-card" href="/analisis/2026-10-31-dossier-v2/" data-category="dossier">

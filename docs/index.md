@@ -30,6 +30,13 @@ hide:
   <div class="ee-main-col">
     <h2 class="ee-section-title">Edición 2026-12-15 · análisis</h2>
     <div class="holo-grid">
+  <a class="holo-card" href="/analisis/2026-12-15/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-15_largo_1.png" alt="La autopsia: Sánchez hace lo contrario de lo que pide Feijóo sobre Gibraltar" loading="lazy" >
+    <h3>La autopsia: Sánchez hace lo contrario de lo que pide Feijóo sobre Gibraltar</h3>
+    <p>El PPE bloqueó el intento de aprobar el tratado UE-Gibraltar en la Eurocámara. Qué pasó, qué omite el titular y quién gana.</p>
+    <div class="holo-meta"><span>2026-12-15</span></div>
+  </a>
   <a class="holo-card" href="/analisis/2026-12-15/dossier/" data-category="dossier">
     <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
     <img src="/media/imagenes/post_2026-12-15_dossier_1.png" alt="Dossier Gibraltar: pruebas, cronología y cifras de la votación" loading="lazy" >
@@ -56,7 +63,7 @@ hide:
     <div class="holo-grid">
   <a class="holo-card" href="/analisis/2026-12-14/" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
-    <img src="/media/imagenes/post_2026-12-14_largo_1.png" alt="La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con" loading="lazy" >
+    <img src="/media/imagenes/post_2026-12-14_largo_1.png" alt="La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244" loading="lazy" >
     <h3>La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica</h3>
     <p>¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
     <div class="holo-meta"><span>2026-12-14</span></div>
@@ -117,7 +124,7 @@ hide:
 <li><a href="/analisis/2026-12-15/dossier/">Dossier Gibraltar: pruebas, cronología y cifras de la votación</a> <span class="ee-side-date">2026-12-15</span></li>
 <li><a href="/analisis/2026-12-15/angulo/">El ángulo Gibraltar: quién gana con el aplazamiento del tratado</a> <span class="ee-side-date">2026-12-15</span></li>
 <li><a href="/analisis/2026-12-15/pildora/">Píldora Gibraltar: el truco de la urgencia en 90 segundos</a> <span class="ee-side-date">2026-12-15</span></li>
-<li><a href="/analisis/2026-12-14/">La catedral de España donde volverá a sonar el órgano de Belén enterrado en</a> <span class="ee-side-date">2026-12-14</span></li>
+<li><a href="/analisis/2026-12-14/">La catedral de España donde volverá a sonar el órgano de Belén enterrado</a> <span class="ee-side-date">2026-12-14</span></li>
       </ul>
     </div>
 

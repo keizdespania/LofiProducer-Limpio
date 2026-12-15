@@ -1,5 +1,5 @@
 ---
-title: Píldora: El problema para comprar casa no es el sueldo mensual sino la entrada, según el…
+title: "Píldora: El problema para comprar casa no es el sueldo mensual sino la entrada, según el…"
 date: 2026-12-02
 description: Claro, porque lo que realmente nos frena es la entrada, no el salario que recibimos cada mes, así que olvida el trabajo y ahorra para la entrada, ¡eso sí que es
 tags: [encuadre, medios, pildora]

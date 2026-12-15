@@ -1,5 +1,5 @@
 ---
-title: El ángulo: Cantante iraní recibe 74 latigazos por actuar sin hijab
+title: "El ángulo: Cantante iraní recibe 74 latigazos por actuar sin hijab"
 date: 2026-11-24
 description: En realidad se trata de un episodio de censura extrema donde un artista es castigado brutalmente por su elección de vestimenta, reforzando la idea de que la lib
 tags: [encuadre, medios, angulo]

@@ -1,5 +1,5 @@
 ---
-title: Dossier: Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”
+title: "Dossier: Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”"
 date: 2026-12-03
 description: Parece que Feijóo y Abascal están apurándose a armar un gobierno, porque ¿qué sería de la democracia sin un sprint político?
 tags: [encuadre, medios, dossier]

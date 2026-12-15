@@ -1,5 +1,5 @@
 ---
-title: Electrification : RTE réaffirme le rôle central du nucléaire pour 2050… Macron ne peut…
+title: "Electrification : RTE réaffirme le rôle central du nucléaire pour 2050… Macron ne peut…"
 date: 2026-12-02
 description: RTE dice que el nuclear es esencial para 2050 y Macron, como siempre, aplaude, porque claro, la energía nuclear es la respuesta a todos los problemas energético
 tags: [encuadre, medios, noticia]

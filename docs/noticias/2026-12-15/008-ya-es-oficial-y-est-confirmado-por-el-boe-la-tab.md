@@ -1,7 +1,7 @@
 ---
-title: Ya es oficial y está confirmado por el BOE: la tabla de las subidas de las pensiones a partir del 1 de enero de 2027
+title: "Ya es oficial y está confirmado por el BOE: la tabla de las subidas de las pensiones a partir del 1 de enero de 2027"
 date: 2026-12-15
-description: Ya es oficial y está confirmado por el BOE: la tabla de las subidas de las pensiones a partir del 1 de enero de 2027
+description: "Ya es oficial y está confirmado por el BOE: la tabla de las subidas de las pensiones a partir del 1 de enero de 2027"
 tags: [encuadre, medios, noticia]
 tipo: noticia
 fuente_url: https://okdiario.com/economia/ya-oficial-esta-confirmado-boe-tabla-subidas-pensiones-partir-del-1-enero-2027-21401779
