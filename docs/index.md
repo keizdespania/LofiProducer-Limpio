@@ -30,44 +30,68 @@ hide:
 <div class="ee-main-layout">
 
   <div class="ee-main-col">
+    <h2 class="ee-section-title">Edición 2026-12-14 · análisis</h2>
+    <div class="holo-grid">
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='/analisis/2026-12-14/dossier/'" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    <img src="/media/imagenes/post_2026-12-14_dossier_1.png" alt="Dossier: La catedral de España donde volverá a sonar el órga" loading="lazy" >
+    <h3>Dossier: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica</h3>
+    <p>¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
+    <div class="holo-meta"><span>2026-12-14</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='/analisis/2026-12-14/angulo/'" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    <img src="/media/imagenes/post_2026-12-14_mediano_1.png" alt="El ángulo: La catedral de España donde volverá a sonar el ór" loading="lazy" >
+    <h3>El ángulo: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica</h3>
+    <p>¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
+    <div class="holo-meta"><span>2026-12-14</span></div>
+  </div>
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='/analisis/2026-12-14/pildora/'" data-category="pildora">
+    <div class="holo-badge badge-guide">Píldora del Día</div>
+    <img src="/media/imagenes/post_2026-12-14_pildora_1.png" alt="Píldora: La catedral de España donde volverá a sonar el órga" loading="lazy" >
+    <h3>Píldora: La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica</h3>
+    <p>¡Qué gran hallazgo! Otro templo español que se transforma en atracción de curiosidades medievales, como si fuera la novedad más impactante del siglo.</p>
+    <div class="holo-meta"><span>2026-12-14</span></div>
+  </div>
+    </div>
     <h2 class="ee-section-title">Más análisis</h2>
     <div class="holo-grid">
-  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-21/'" data-category="diario">
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='/analisis/2026-11-21/'" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
     
     <h3>Análisis de la apertura emocional 'eufórico' en la retórica del PP y la defensa de la Moncloa</h3>
     <p>Desglose de la técnica de apertura emocional con el adjetivo 'eufórico' en la narrativa política actual, basada en la cobertura de La Vanguardia. Se examinan datos concretos, el contexto de la disputa</p>
     <div class="holo-meta"><span>2026-11-21</span></div>
   </div>
-  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-19-largo/'" data-category="diario">
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='/analisis/2026-11-19-largo/'" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
     <img src="/media/imagenes/post_2026-11-19_largo_1.png" alt="El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:" loading="lazy" >
     <h3>El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:</h3>
     <p>Analisis largo: El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:</p>
     <div class="holo-meta"><span>2026-11-19</span></div>
   </div>
-  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-18-largo/'" data-category="diario">
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='/analisis/2026-11-18-largo/'" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
     <img src="/media/imagenes/post_2026-11-18_largo_1.png" alt="El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu" loading="lazy" >
     <h3>El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu</h3>
     <p>Analisis largo: El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu</p>
     <div class="holo-meta"><span>2026-11-18</span></div>
   </div>
-  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-17-largo/'" data-category="diario">
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='/analisis/2026-11-17-largo/'" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
     <img src="/media/imagenes/post_2026-11-17_largo_1.png" alt="El Encuadre: El CNI informó al Gobierno del riesgo de desbor" loading="lazy" >
     <h3>El Encuadre: El CNI informó al Gobierno del riesgo de desbor</h3>
     <p>Analisis largo: El Encuadre: El CNI informó al Gobierno del riesgo de desbor</p>
     <div class="holo-meta"><span>2026-11-17</span></div>
   </div>
-  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-16-largo/'" data-category="diario">
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='/analisis/2026-11-16-largo/'" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
     
     <h3>El Encuadre: Vox roza un hito con dos escaños en Galicia y d</h3>
     <p>Analisis largo: El Encuadre: Vox roza un hito con dos escaños en Galicia y d</p>
     <div class="holo-meta"><span>2026-11-16</span></div>
   </div>
-  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='2026-11-15-largo/'" data-category="diario">
+  <div class="holo-card" style="cursor:pointer" onclick="window.location.href='/analisis/2026-11-15-largo/'" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
     <img src="/media/imagenes/post_2026-11-15_largo_1.png" alt="El Encuadre: SpaceX logra que Starship regrese a la platafor" loading="lazy" >
     <h3>El Encuadre: SpaceX logra que Starship regrese a la platafor</h3>
