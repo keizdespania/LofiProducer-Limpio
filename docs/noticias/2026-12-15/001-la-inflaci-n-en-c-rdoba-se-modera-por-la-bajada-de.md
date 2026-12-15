@@ -8,6 +8,8 @@ fuente_url: https://cordopolis.eldiario.es/cordoba-hoy/sociedad/inflacion-cordob
 medio: Cordopolis
 ---
 
+<img src="/media/imagenes/noticia_2026-12-15_001.png" alt="La inflación en Córdoba se modera por la bajada de los combustibles pero sigue a" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin:0 0 1em 0">
+
 <!-- ee-short:Q6Gnfj0LYys -->
 <div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/Q6Gnfj0LYys" title="Precios: te lo venden así… mira la letra pequeña #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 <p style="text-align:center"><a href="https://youtube.com/shorts/Q6Gnfj0LYys">Ver el Short en YouTube</a></p>

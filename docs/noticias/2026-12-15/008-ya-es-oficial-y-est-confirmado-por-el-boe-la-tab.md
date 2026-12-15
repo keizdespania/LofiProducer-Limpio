@@ -8,6 +8,8 @@ fuente_url: https://okdiario.com/economia/ya-oficial-esta-confirmado-boe-tabla-s
 medio: OkDiario
 ---
 
+<img src="/media/imagenes/noticia_2026-12-15_008.png" alt="Ya es oficial y está confirmado por el BOE: la tabla de las subidas de las pensi" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin:0 0 1em 0">
+
 <!-- ee-short:SvGf2tIM-8U -->
 <div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/SvGf2tIM-8U" title="Pensiones: lo que el titular no te cuenta #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 <p style="text-align:center"><a href="https://youtube.com/shorts/SvGf2tIM-8U">Ver el Short en YouTube</a></p>

@@ -8,6 +8,8 @@ fuente_url: https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-
 medio: NYT World
 ---
 
+<img src="/media/imagenes/noticia_2026-12-15_005.png" alt="Cómo Gadi Eisenkot superó la intriga y el engaño para convertirse en primer mini" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin:0 0 1em 0">
+
 **Cómo Gadi Eisenkot sorteó intrigas y engaños para llegar a la primera silla del gobierno israelí**  
 
 En una madrugada de noviembre de 2026, Gadi Eisenkot fue investido como primer ministro de Israel tras una serie de negociaciones clandestinas y maniobras políticas que sorprendieron a analistas y a la ciudadanía. La ceremonia, celebrada en la Knesset de Jerusalén, marcó el fin de una crisis interna que había paralizado al país durante meses.

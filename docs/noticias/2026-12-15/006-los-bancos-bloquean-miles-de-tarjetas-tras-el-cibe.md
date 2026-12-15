@@ -8,6 +8,8 @@ fuente_url: https://elpais.com/economia/2026-12-15/los-bancos-bloquean-miles-de-
 medio: El Pais
 ---
 
+<img src="/media/imagenes/noticia_2026-12-15_006.png" alt="Los bancos bloquean miles de tarjetas tras el ciberataque del Black Friday para " loading="lazy" style="width:100%;height:auto;border-radius:8px;margin:0 0 1em 0">
+
 <!-- ee-short:oD7QMPFvkGI -->
 <div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/oD7QMPFvkGI" title="Los bancos bloquean miles de tarjetas tras el ciberataque del Black Fr… #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 <p style="text-align:center"><a href="https://youtube.com/shorts/oD7QMPFvkGI">Ver el Short en YouTube</a></p>

@@ -8,6 +8,8 @@ fuente_url: https://www.elespanol.com/reportajes/20261215/marta-varela-periodist
 medio: El Espanol
 ---
 
+<img src="/media/imagenes/noticia_2026-12-15_002.png" alt="Marta Varela, la periodista que cubría a Feijóo y ahora prepara su aterrizaje en" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin:0 0 1em 0">
+
 **Marta Varela, la periodista que cubría a Feijóo, se prepara para su aterrizaje en la Moncloa y asegura que será “quien tiene la última palabra”.** La noticia, publicada por *El Español* el 15 de diciembre de 2026, revela que la experimentada comunicadora está a punto de incorporarse al equipo de prensa del nuevo gobierno, tras años de seguimiento a la oposición gallega.
 
 Varela, que durante la última legislatura fue la voz principal de la prensa para el líder del PP gallego, ha sido descrita por *El Español* como una “figura clave” en la transición de la cobertura política. En declaraciones a la redacción, la periodista explicó: “Mi trabajo siempre ha sido ofrecer la información más precisa y, ahora, mi objetivo es garantizar que la comunicación del Ejecutivo sea clara y coherente”. Añadió que su experiencia en la cobertura de Feijóo le ha permitido comprender los entresijos del poder y que, en la Moncloa, “seré quien tiene la última palabra en la difusión de los mensajes oficiales”.

@@ -8,6 +8,8 @@ fuente_url: https://www.elespanol.com/espana/politica/20261215/sanchez-hace-cont
 medio: El Espanol
 ---
 
+<img src="/media/imagenes/post_2026-12-15_dossier_1.png" alt="Dossier: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intenta" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin:0 0 1em 0">
+
 <!-- EE_ENRICHED_START -->
 <div class="ee-post">
 <div class="ee-breadcrumbs">

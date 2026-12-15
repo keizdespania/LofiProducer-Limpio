@@ -8,6 +8,8 @@ fuente_url: https://theobjective.com/espana/tribunales/2026-12-15/constitucional
 medio: The Objective
 ---
 
+<img src="/media/imagenes/noticia_2026-12-15_003.png" alt="El Constitucional suspende las ayudas al cine de Castilla y León impugnadas por " loading="lazy" style="width:100%;height:auto;border-radius:8px;margin:0 0 1em 0">
+
 **El Tribunal Constitucional ha suspendido, a partir de hoy, las ayudas al cine concedidas por la Junta de Castilla y León tras la impugnación presentada por el Gobierno central.** La medida, dictada en sesión extraordinaria celebrada en Madrid, deja en vilo a productoras y distribuidores que dependían de esos recursos para financiar proyectos locales.
 
 Según informa *The Objective*, la decisión se basa en la alegación del Gobierno de que el programa de subvenciones vulnera la normativa de competencias y el principio de igualdad del Estado. “El recurso del Ejecutivo sostiene que la Junta ha distribuido fondos sin respetar los criterios establecidos a nivel estatal, lo que genera una distorsión del mercado audiovisual en la región”, señala el medio. La suspensión será provisional mientras se resuelve el recurso de amparo, y la Junta ha anunciado que mantendrá los proyectos ya iniciados, aunque sin garantía de nuevos recursos.

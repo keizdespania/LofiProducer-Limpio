@@ -8,6 +8,8 @@ fuente_url: https://www.abc.es/espana/galicia/rueda-asegura-construccion-4800-vi
 medio: ABC
 ---
 
+<img src="/media/imagenes/noticia_2026-12-15_004.png" alt="Rueda asegura que están «en construcción» las 4.800 viviendas públicas prometida" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin:0 0 1em 0">
+
 **Rueda asegura que están «en construcción» las 4.800 viviendas públicas prometidas**  
 
 El presidente de la Xunta, Alberto Rueda, ha confirmado este miércoles que los 4.800 hogares de vivienda pública anunciados en la última legislatura ya están en fase de obra, pese a las críticas que han señalado retrasos y falta de avances concretos.

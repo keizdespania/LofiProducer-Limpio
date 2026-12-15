@@ -8,6 +8,8 @@ fuente_url: https://cincodias.elpais.com/companias/2026-12-15/nuek-indra-sufre-u
 medio: El Pais
 ---
 
+<img src="/media/imagenes/noticia_2026-12-15_007.png" alt="Nuek (Indra) sufre un ciberataque en su plataforma de pagos que afecta a “varios" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin:0 0 1em 0">
+
 **Nuek (Indra) sufre un ciberataque en su plataforma de pagos que afecta a “varios” de sus clientes**  
 
 Madrid, 15 de diciembre de 2026 – La filial de pagos de Indra, Nuek, ha sido blanco de un ciberataque que ha comprometido el funcionamiento de su plataforma y ha impactado a varios usuarios, según informó *El País* a través de su sección de compañías. El incidente se detectó el mismo día y se activaron los protocolos de respuesta inmediata.

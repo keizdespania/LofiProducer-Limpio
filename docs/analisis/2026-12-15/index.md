@@ -8,6 +8,8 @@ fuente_url: https://www.elespanol.com/espana/politica/20261215/sanchez-hace-cont
 medio: El Espanol
 ---
 
+<img src="/media/imagenes/post_2026-12-15_largo_1.png" alt="Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, en el " loading="lazy" style="width:100%;height:auto;border-radius:8px;margin:0 0 1em 0">
+
 <!-- ee-short:m_1nvFmwLRs -->
 <div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/m_1nvFmwLRs" title="Sánchez: te lo venden así… mira la letra pequeña #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 <p style="text-align:center"><a href="https://youtube.com/shorts/m_1nvFmwLRs">Ver el Short en YouTube</a></p>
