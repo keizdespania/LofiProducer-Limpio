@@ -8,6 +8,10 @@ fuente_url: https://okdiario.com/economia/ya-oficial-esta-confirmado-boe-tabla-s
 medio: OkDiario
 ---
 
+<!-- ee-short:SvGf2tIM-8U -->
+<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/SvGf2tIM-8U" title="Pensiones: lo que el titular no te cuenta #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p style="text-align:center"><a href="https://youtube.com/shorts/SvGf2tIM-8U">Ver el Short en YouTube</a></p>
+
 **Ya es oficial la tabla de subidas de pensiones a partir del 1 de enero de 2027, según confirma el BOE.** La medida, publicada en el Boletín Oficial del Estado, establece los nuevos índices de incremento que afectarán a los pensionistas a partir del próximo año.
 
 El anuncio, recogido por **OkDiario**, detalla que la tabla contempla diferentes porcentajes de actualización según la categoría de pensión y el nivel de ingresos. El medio señala que “las subidas se han fijado de manera progresiva, con un mayor ajuste para las pensiones mínimas y un incremento más moderado para las cuantías superiores”. Asimismo, se indica que la normativa incluye una cláusula de revisión anual que permitirá adaptar los importes a la evolución de la inflación y al Índice de Precios al Consumo (IPC).

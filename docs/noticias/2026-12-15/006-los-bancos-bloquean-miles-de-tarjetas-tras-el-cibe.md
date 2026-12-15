@@ -8,6 +8,10 @@ fuente_url: https://elpais.com/economia/2026-12-15/los-bancos-bloquean-miles-de-
 medio: El Pais
 ---
 
+<!-- ee-short:oD7QMPFvkGI -->
+<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/oD7QMPFvkGI" title="Los bancos bloquean miles de tarjetas tras el ciberataque del Black Fr… #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p style="text-align:center"><a href="https://youtube.com/shorts/oD7QMPFvkGI">Ver el Short en YouTube</a></p>
+
 **Los bancos bloquean miles de tarjetas tras el ciberataque del Black Friday para evitar un “bum” del fraude** – Madrid, 15 de diciembre de 2026. Ante la oleada de intentos de clonación detectada durante la mayor jornada de compras del año, las principales entidades financieras han procedido al bloqueo preventivo de más de 12 000 tarjetas, según informó *El País*.
 
 El ataque, que se desencadenó en la madrugada del viernes negro, aprovechó vulnerabilidades en los sistemas de pago de varios comercios online. “Los ciberdelincuentes intentaron saturar nuestras redes con transacciones falsas; la reacción inmediata fue desactivar temporalmente los instrumentos comprometidos”, explicó el portavoz de la Asociación Bancaria Española citado por *El País*. La medida, aunque drástica, busca contener una posible cascada de fraudes que, de no controlarse, podría generar pérdidas millonarias y erosionar la confianza del consumidor en el sistema financiero.

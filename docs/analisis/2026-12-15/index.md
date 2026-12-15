@@ -8,6 +8,10 @@ fuente_url: https://www.elespanol.com/espana/politica/20261215/sanchez-hace-cont
 medio: El Espanol
 ---
 
+<!-- ee-short:m_1nvFmwLRs -->
+<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/m_1nvFmwLRs" title="Sánchez: te lo venden así… mira la letra pequeña #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p style="text-align:center"><a href="https://youtube.com/shorts/m_1nvFmwLRs">Ver el Short en YouTube</a></p>
+
 <!-- EE_ENRICHED_START -->
 <div class="ee-post">
 <div class="ee-breadcrumbs">

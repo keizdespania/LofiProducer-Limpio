@@ -8,6 +8,10 @@ fuente_url: https://cordopolis.eldiario.es/cordoba-hoy/sociedad/inflacion-cordob
 medio: Cordopolis
 ---
 
+<!-- ee-short:Q6Gnfj0LYys -->
+<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/Q6Gnfj0LYys" title="Precios: te lo venden así… mira la letra pequeña #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p style="text-align:center"><a href="https://youtube.com/shorts/Q6Gnfj0LYys">Ver el Short en YouTube</a></p>
+
 **Córdoba ve una ligera desaceleración de la inflación gracias a la caída del precio de los combustibles, aunque el costo de la vivienda sigue empujándola al alza**. El indicador general de precios se moderó en los últimos meses, pero los hogares cordobeses continúan sintiendo el peso de los alquileres y la compra de inmuebles.
 
 Según el análisis publicado por *Cordópolis*, la reducción del precio del carburante —resultado de la caída de los precios internacionales del petróleo y de la política de subsidios del Gobierno— ha sido el principal motor de la reciente moderación inflacionaria. “Los datos del Instituto Nacional de Estadística muestran que el componente energético ha bajado notablemente, lo que se refleja en una inflación mensual más contenida”, señaló el medio. No obstante, el mismo informe advierte que el segmento de la vivienda mantiene una tendencia alcista, impulsado por la escasez de oferta y el aumento de los costos de construcción.
