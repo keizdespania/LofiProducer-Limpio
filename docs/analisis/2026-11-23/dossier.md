@@ -9,18 +9,6 @@ medio: OkDiario
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-11-23
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-dossier">📁 Dossier Ejecutivo</span>
-<strong>Publicado:</strong> 2026-11-23 &nbsp;·&nbsp; <strong>Tipo:</strong> Dossier Ejecutivo
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 **Análisis de la manipulación mediática en el titular**
 
 | Elemento | Qué ocurre | Por qué es manipulador |

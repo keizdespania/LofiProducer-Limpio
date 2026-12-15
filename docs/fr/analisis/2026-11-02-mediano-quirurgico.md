@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "El ángulo que nadie cuenta: “Adif dejó ‘en visto’ las recomendaciones de la CI"
 date: 2026-11-02
 description: "Analisis quirurgico: El ángulo que nadie cuenta: “Adif dejó ‘en visto’ las recomendaciones de la CI"

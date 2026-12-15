@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "De Alejandro Sanz a Antonio Orozco: las canciones más propias del signo Sagitario"
 date: 2026-11-22
 medium: "Cadena Dial"

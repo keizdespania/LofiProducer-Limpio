@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Cómo detectar la técnica: Card Stacking"
 date: 2026-11-03
 description: "Analisis tutorial: Cómo detectar la técnica: Card Stacking"

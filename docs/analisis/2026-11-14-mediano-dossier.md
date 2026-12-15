@@ -11,18 +11,6 @@ tags:
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-11-14
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-guide">📄 Ángulo del Día</span>
-<strong>Publicado:</strong> 2026-11-14 &nbsp;·&nbsp; <strong>Tipo:</strong> Ángulo del Día
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 <figure style="margin:1.5em 0;"><img src="../../media/imagenes/post_2026-11-14_mediano_1.png" alt="Dossier completo deldía" width="832" height="480" style="width:100%;border-radius:8px;aspect-ratio:16/9;object-fit:cover;" loading="eager" fetchpriority="high" decoding="async"><figcaption style="font-size:0.85em;color:#888;text-align:center;margin-top:0.5em;font-style:italic;">Dossier completo deldía</figcaption></figure>
 <h1>El Encuadre: EE. UU. suspende el tráfico aéreo tras fallos en los sistemas</h1>
 <p>En una mañana que empezó con el típico zumbido de los radares y terminó con el silencio de los hangares, el gobierno de los Estados Unidos ha ordenado la paralización total del tráfico aéreo nacional. La causa, según los propios técnicos, son fallos críticos en los sistemas de control que, de no corregirse, podrían desencadenar situaciones de riesgo inaceptables. Lo que debería ser una noticia de carácter técnico se ha convertido en un espectáculo mediático donde la urgencia, el miedo y la desconfianza se reparten como tarjetas de visita.</p>

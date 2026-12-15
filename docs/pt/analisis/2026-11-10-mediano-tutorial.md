@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Cómo detectar la técnica: Sensacionalismo y polarización"
 date: 2026-11-10
 description: "Analisis tutorial: Cómo detectar la técnica: Sensacionalismo y polarización"

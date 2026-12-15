@@ -9,18 +9,6 @@ medio: OkDiario
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-12-02
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-new">🔥 Análisis del Día</span>
-<strong>Publicado:</strong> 2026-12-02 &nbsp;·&nbsp; <strong>Tipo:</strong> Análisis del Día
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 ## Introducción  
 En el último **Barómetro de Vivienda** de Libeen, publicado por **OkDiario**, el 78 % de los encuestados señala que **la falta de entrada** es el principal obstáculo para adquirir una vivienda, mientras que solo el 22 % culpa a la insuficiencia del sueldo mensual. Esa diferencia de percepción abre la puerta a una estrategia de comunicación basada en la técnica de contraste y anclaje, que sitúa la entrada como el factor decisivo y, con ello, dirige la atención del público lejos de la discusión sobre salarios.
 
@@ -90,24 +78,6 @@ Si la respuesta a tres o más de estas preguntas es afirmativa, probablemente es
 
 ## Cierre  
 ¿Te resulta más fácil ahorrar para una entrada que exigir una política de vivienda que haga la compra accesible para todos?
-</div>
-<aside class="ee-post-toc">
-<h4>En este análisis</h4>
-<ul>
-<li><a href="#introducción">Introducción</a></li>
-<li><a href="#la-técnica-exacta">La técnica exacta</a></li>
-<li><a href="#el-contexto-que-no-verás">El contexto que no verás</a></li>
-<li><a href="#por-qué-funciona">Por qué funciona</a></li>
-<li><a href="#cómo-detectarlo">Cómo detectarlo</a></li>
-<li><a href="#cierre">Cierre</a></li>
-</ul>
-</aside>
-</div>
-<div class="ee-share">
-<a href="https://twitter.com/intent/tweet?text=El problema para comprar casa no es el sueldo mensual sino la entrada, según el primer…&url=https://elencuadre.pages.dev/analisis/2026-12-02/" target="_blank" rel="noopener" class="ee-share-x">𝕏 Compartir</a>
-<a href="https://threads.net/intent/post?text=El problema para comprar casa no es el sueldo mensual sino la entrada, según el primer…+https://elencuadre.pages.dev/analisis/2026-12-02/" target="_blank" rel="noopener" class="ee-share-threads">@ Threads</a>
-<a href="https://www.linkedin.com/sharing/share-offsite/?url=https://elencuadre.pages.dev/analisis/2026-12-02/" target="_blank" rel="noopener" class="ee-share-linkedin">in LinkedIn</a>
-<a href="https://t.me/share/url?url=https://elencuadre.pages.dev/analisis/2026-12-02/&text=El problema para comprar casa no es el sueldo mensual sino la entrada, según el primer…" target="_blank" rel="noopener" class="ee-share-telegram">✈ Telegram</a>
-</div>
-</div>
 <!-- EE_ENRICHED_END -->
+
+**Fuente:** [La noticia completa en OkDiario](https://elencuadre.pages.dev/analisis/2026-12-02/)

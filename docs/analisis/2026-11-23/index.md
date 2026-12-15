@@ -9,18 +9,6 @@ medio: OkDiario
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-11-23
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-new">🔥 Análisis del Día</span>
-<strong>Publicado:</strong> 2026-11-23 &nbsp;·&nbsp; <strong>Tipo:</strong> Análisis del Día
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 **Desmontaje del encuadre**
 
 | Elemento del titular | Qué se da por hecho | Por qué es una falacia retórica | Cómo se usa la ironía para desviar |

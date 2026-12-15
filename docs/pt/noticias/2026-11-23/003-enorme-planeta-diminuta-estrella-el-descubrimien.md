@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Enorme planeta, diminuta estrella: el descubrimiento cuestiona la visión tradicional de cómo se forman los gigantes."
 date: 2026-11-23
 description: "Descubren un planeta enorme orbitando una estrella diminuta, pero el sensacionalismo encubre que el hallazgo no contradice la teoría de form"

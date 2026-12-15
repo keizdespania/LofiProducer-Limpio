@@ -5,18 +5,6 @@ description: "Resumen ejecutivo de 1000 palabras que presenta el análisis de op
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-11-21
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-guide">📄 Angulo</span>
-<strong>Publicado:</strong> 2026-11-21 &nbsp;·&nbsp; <strong>Tipo:</strong> Angulo
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 ### Resumen del análisis (bullets cortos)
 
 - **Objetivo principal:** Evaluar la viabilidad de entrar en tres mercados emergentes (Latinoamérica, Sudeste Asiático y África del Norte).  

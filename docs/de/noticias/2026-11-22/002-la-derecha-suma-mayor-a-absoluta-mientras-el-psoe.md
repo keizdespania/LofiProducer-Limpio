@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "La derecha suma mayoría absoluta mientras el PSOE se acerca al PP"
 date: 2026-11-22
 source: "La Vanguardia"

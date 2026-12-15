@@ -2,6 +2,10 @@
 User-agent: *
 Allow: /
 Disallow: /search/
+Disallow: /en/
+Disallow: /fr/
+Disallow: /de/
+Disallow: /pt/
 
 # Sitemap explícito
 Sitemap: https://elencuadre.pages.dev/sitemap.xml

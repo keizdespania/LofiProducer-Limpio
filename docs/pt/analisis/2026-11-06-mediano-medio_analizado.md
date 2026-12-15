@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Onda Cero: la tecnica del uso de la metáfora de 'resaca' para sugerir un golpe económico negativo"
 date: 2026-11-06
 description: "Analisis medio_analizado: Onda Cero: la tecnica del uso de la metáfora de 'resaca' para sugerir un golpe económico negativo"

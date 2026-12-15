@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 hide:
   - navigation
 ---

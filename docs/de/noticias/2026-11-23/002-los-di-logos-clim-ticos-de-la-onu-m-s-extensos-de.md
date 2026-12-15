@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Los diálogos climáticos de la ONU más extensos de la historia terminan sin acuerdo, revelando profundas divisiones"
 date: 2026-11-23
 description: "BBC enmarca la cumbre climática récord como un fracaso inevitable, destacando su duración y la falta de acuerdo por profundas divisiones."

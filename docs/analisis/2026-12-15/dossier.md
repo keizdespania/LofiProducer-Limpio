@@ -1,7 +1,7 @@
 ---
-title: Dossier: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, a último…
+title: Dossier Gibraltar: pruebas, cronología y cifras de la votación
 date: 2026-12-15
-description: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, a último…
+description: Cronología y datos verificables del bloqueo del tratado UE-Gibraltar en la Eurocámara.
 tags: [encuadre, medios, dossier]
 tipo: dossier
 fuente_url: https://www.elespanol.com/espana/politica/20261215/sanchez-hace-contrario-pide-feijoo-gibraltar-intentar-in-extremis-eurocamara-apruebe-tratado/1003744494318_0.html
@@ -11,18 +11,6 @@ medio: El Espanol
 <img src="/media/imagenes/post_2026-12-15_dossier_1.png" alt="Dossier: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intenta" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin:0 0 1em 0">
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-12-15
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-dossier">📁 Dossier Ejecutivo</span>
-<strong>Publicado:</strong> 2026-12-15 &nbsp;·&nbsp; <strong>Tipo:</strong> Dossier Ejecutivo
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 **Resumen ejecutivo (≈150 palabras)**  
 
 - **Contradicción de Sánchez**: El presidente Pedro Sánchez ha impulsado, “in extremis”, la aprobación en la Eurocámara del Tratado de Londres‑Madrid sobre Gibraltar, pese a la postura de Alberto Feijóo, que pide que el Reino Unido respete el proceso de soberanía español.  
@@ -94,22 +82,6 @@ En cuanto al **estilo**, la mayoría de los diarios utilizan un lenguaje informa
 **Cierre**  
 
 Mantente al día con el desarrollo de la polémica de Gibraltar y sus repercusiones en la política europea. Visita **El Encuadre** para análisis profundos, entrevistas exclusivas y la agenda completa de la cumbre UE‑Reino Unido.
-</div>
-<aside class="ee-post-toc">
-<h4>En este análisis</h4>
-<ul>
-<li><a href="#qué-ha-pasado">¿Qué ha pasado?</a></li>
-<li><a href="#quién-lo-cuenta-y-cómo">¿Quién lo cuenta y cómo?</a></li>
-<li><a href="#los-datos-que-importan">Los datos que importan</a></li>
-<li><a href="#qué-vigilar-los-próximos-días">Qué vigilar los próximos días</a></li>
-</ul>
-</aside>
-</div>
-<div class="ee-share">
-<a href="https://twitter.com/intent/tweet?text=Dossier: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, a último…&url=https://elencuadre.pages.dev/analisis/2026-12-15/dossier/" target="_blank" rel="noopener" class="ee-share-x">𝕏 Compartir</a>
-<a href="https://threads.net/intent/post?text=Dossier: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, a último…+https://elencuadre.pages.dev/analisis/2026-12-15/dossier/" target="_blank" rel="noopener" class="ee-share-threads">@ Threads</a>
-<a href="https://www.linkedin.com/sharing/share-offsite/?url=https://elencuadre.pages.dev/analisis/2026-12-15/dossier/" target="_blank" rel="noopener" class="ee-share-linkedin">in LinkedIn</a>
-<a href="https://t.me/share/url?url=https://elencuadre.pages.dev/analisis/2026-12-15/dossier/&text=Dossier: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, a último…" target="_blank" rel="noopener" class="ee-share-telegram">✈ Telegram</a>
-</div>
-</div>
 <!-- EE_ENRICHED_END -->
+
+**Fuente:** [La noticia completa en El Espanol](https://www.elespanol.com/espana/politica/20261215/sanchez-hace-contrario-pide-feijoo-gibraltar-intentar-in-extremis-eurocamara-apruebe-tratado/1003744494318_0.html)

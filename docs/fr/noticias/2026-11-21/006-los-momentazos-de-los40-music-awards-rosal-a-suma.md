@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Los momentazos de Los40 Music Awards: Rosalía suma y sigue, la superestrella Olivia Dean, la euforia por Quevedo o el mártir Guitarrica"
 date: 2026-11-21
 author: "Redacción"

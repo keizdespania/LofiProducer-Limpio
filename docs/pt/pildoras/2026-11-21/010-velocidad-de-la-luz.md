@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "La velocidad de la luz en el vacío: 299.792.458 m/s"
 ---
 

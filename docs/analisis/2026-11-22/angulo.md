@@ -5,18 +5,6 @@ description: "Análisis ejecutivo de la visita de Pedro Sánchez a Andalucía pa
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-11-22
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-guide">📄 Angulo</span>
-<strong>Publicado:</strong> 2026-11-22 &nbsp;·&nbsp; <strong>Tipo:</strong> Angulo
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 - **Objetivo principal:** Reconectar con el electorado andaluz y revertir la pérdida de impulso tras la polémica del baile.  
 - **Ámbito geográfico:** Provincias de Sevilla, Córdoba, Granada y Málaga, tradicionales focos del PSOE.  
 - **Mensaje central:** “Unidad y progreso para Andalucía”, con énfasis en la cultura y la modernidad.  

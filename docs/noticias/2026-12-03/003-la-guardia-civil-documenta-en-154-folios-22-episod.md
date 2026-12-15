@@ -17,3 +17,5 @@ El propio medio destaca que “la magnitud del expediente, con más de ciento ci
 Esto importa porque, de confirmarse las acusaciones, se produciría una crisis de legitimidad sin precedentes en la democracia española, poniendo en jaque la confianza de los ciudadanos en sus instituciones y obligando a la ciudadanía a exigir respuestas claras y transparentes. No dejes que el silencio te engañe: mantente informado y exige responsabilidad.  
 
 [Fuente: *El Español*]
+
+**Fuente:** [La noticia completa en El Espanol](https://elencuadre.pages.dev/noticias/2026-12-03/003/)

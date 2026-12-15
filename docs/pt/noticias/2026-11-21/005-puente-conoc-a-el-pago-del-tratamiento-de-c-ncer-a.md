@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Puente conocía el pago del tratamiento de cáncer a la exmujer de Ábalos"
 source: "ABC"
 date: "2026-11-21"

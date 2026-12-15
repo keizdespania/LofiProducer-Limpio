@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "La moviola del debate: Feijóo subraya \"la desgana y los silencios\" de Sánchez, y Sánchez \"la mala educación\" de Feijóo"
 date: 2026-11-21
 source: "El Español"

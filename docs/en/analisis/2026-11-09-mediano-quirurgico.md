@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "El ángulo que nadie cuenta: ¿Te cuesta encontrar casa?"
 date: 2026-11-09
 description: "Analisis quirurgico: El ángulo que nadie cuenta: ¿Te cuesta encontrar casa?"

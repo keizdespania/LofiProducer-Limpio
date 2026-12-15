@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Pedro Sánchez vuelve a Andalucía: Estrategia de movilización tras la polémica del baile"
 date: 2026-11-22
 description: "Análisis ejecutivo de la visita de Pedro Sánchez a Andalucía para reactivar el voto en su antiguo bastión, tras la controversia generada por su baile en Sevilla."

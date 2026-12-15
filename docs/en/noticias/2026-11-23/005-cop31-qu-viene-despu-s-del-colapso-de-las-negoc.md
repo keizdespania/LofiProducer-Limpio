@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "COP31: ¿Qué viene después del colapso de las negociaciones climáticas de la ONU?"
 date: 2026-11-23
 description: "Al Jazeera pinta la COP31 como un “colapso” climático, pero el mensaje real celebra avances pese al tono apocalíptico."

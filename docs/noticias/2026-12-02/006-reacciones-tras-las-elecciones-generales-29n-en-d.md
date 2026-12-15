@@ -17,3 +17,5 @@ Según **El País**, la dimisión de Tezanos se produjo “en medio de una sesi�
 El contexto electoral añade una capa de tensión: los resultados del 29N todavía no se han cerrado y los partidos compiten por consolidar mayorías en el Congreso y el Senado. La salida de Tezanos se percibe como un indicador de la presión que ejerce la coyuntura política sobre los organismos de investigación, y plantea interrogantes sobre la estabilidad del sistema de financiación y la independencia científica.
 
 Esto importa porque la dirección del CIS influye directamente en la capacidad de España para competir en innovación, atraer talento y responder a los retos globales. La dimisión de su presidente en plena campaña electoral podría afectar la confianza de la comunidad científica y de los inversores, y marcará el tono de los debates sobre la autonomía institucional en los próximos meses.
+
+**Fuente:** [La noticia completa en El Pais](https://elencuadre.pages.dev/noticias/2026-12-02/006/)

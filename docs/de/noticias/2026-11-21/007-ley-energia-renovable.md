@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "España aprueba la nueva Ley de Energía Renovable"
 date: 2026-11-21
 source: "El País"

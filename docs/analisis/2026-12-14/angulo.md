@@ -9,18 +9,6 @@ medio: El Confidencial
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-12-14
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-guide">📄 Angulo</span>
-<strong>Publicado:</strong> 2026-12-14 &nbsp;·&nbsp; <strong>Tipo:</strong> Angulo
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 **Intro personal**  
 Hace años, mientras hojeaba las páginas amarillentas de una edición de *¡Qué viva España!* descubrí una frase que todavía me persigue: “el pasado no es lo que fue, sino lo que queremos que sea”. Hoy, al leer el artículo de **El Confidencial** que revive aquel episodio histórico que ha vuelto a encender la llama del orgullo nacional, no puedo evitar sentir esa misma mezcla de nostalgia y desafío. No es sólo la historia la que se repite; es la manera en que la recordamos, la reinterpretamos y la usamos como espejo para nuestras decisiones cotidianas. Si alguna vez te has preguntado por qué ciertos acontecimientos cobran vida nueva en cada generación, este análisis te mostrará que no es casualidad, sino parte de un patrón que nos habla directamente a ti, lector.
 
@@ -58,21 +46,6 @@ Por último, la discrepancia entre la inversión en monumentos y la reducción d
 
 **Cierre**  
 Al final del día, la historia que nos cuentan los medios es solo una capa de la realidad que vivimos. La pregunta que te dejo es: ¿vas a dejar que el romance histórico se disuelva en el olvido, o vas a convertir esa chispa de orgullo en una llama que ilumine tu día a día?
-</div>
-<aside class="ee-post-toc">
-<h4>En este análisis</h4>
-<ul>
-<li><a href="#el-patrón">El patrón</a></li>
-<li><a href="#la-contradicción">La contradicción</a></li>
-<li><a href="#lo-que-significa-para-ti">Lo que significa para ti</a></li>
-</ul>
-</aside>
-</div>
-<div class="ee-share">
-<a href="https://twitter.com/intent/tweet?text=El ángulo:&url=https://elencuadre.pages.dev/analisis/2026-12-14/angulo/" target="_blank" rel="noopener" class="ee-share-x">𝕏 Compartir</a>
-<a href="https://threads.net/intent/post?text=El ángulo:+https://elencuadre.pages.dev/analisis/2026-12-14/angulo/" target="_blank" rel="noopener" class="ee-share-threads">@ Threads</a>
-<a href="https://www.linkedin.com/sharing/share-offsite/?url=https://elencuadre.pages.dev/analisis/2026-12-14/angulo/" target="_blank" rel="noopener" class="ee-share-linkedin">in LinkedIn</a>
-<a href="https://t.me/share/url?url=https://elencuadre.pages.dev/analisis/2026-12-14/angulo/&text=El ángulo:" target="_blank" rel="noopener" class="ee-share-telegram">✈ Telegram</a>
-</div>
-</div>
 <!-- EE_ENRICHED_END -->
+
+**Fuente:** [La noticia completa en El Confidencial](https://www.elconfidencial.com/espana/2026-12-14/catedral-cuenca-organo-belen-replica-medieval_4483599/)

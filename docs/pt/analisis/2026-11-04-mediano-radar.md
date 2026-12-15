@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Radar de medios: El Encuadre: Los demócratas sacuden el mapa electo"
 date: 2026-11-04
 description: "Analisis radar: Radar de medios: El Encuadre: Los demócratas sacuden el mapa electo"

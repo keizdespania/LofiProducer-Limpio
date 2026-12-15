@@ -1,3 +1,7 @@
+---
+robots: noindex, nofollow
+---
+
 # Próximamente en Somos El Encuadre
 
 Estamos construyendo el ecosistema de análisis mediático más grande de habla hispana. Esto es lo que viene:

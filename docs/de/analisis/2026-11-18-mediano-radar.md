@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Radar de medios: El Encuadre: Sánchez le hace los Presupuestos a Fe"
 date: 2026-11-18
 description: "Analisis radar: Radar de medios: El Encuadre: Sánchez le hace los Presupuestos a Fe"

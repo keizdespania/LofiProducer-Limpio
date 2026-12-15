@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: Método y Proyecto
 description: Cómo funciona Somos El Encuadre, criterios de verificación y transparencia editorial.
 ---

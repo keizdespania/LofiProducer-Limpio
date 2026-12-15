@@ -1,7 +1,7 @@
 ---
-title: El ángulo: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, a último…
+title: El ángulo Gibraltar: quién gana con el aplazamiento del tratado
 date: 2026-12-15
-description: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, a último…
+description: El aplazamiento conserva el debate en el Congreso y el veto español. A quién beneficia.
 tags: [encuadre, medios, angulo]
 tipo: angulo
 fuente_url: https://www.elespanol.com/espana/politica/20261215/sanchez-hace-contrario-pide-feijoo-gibraltar-intentar-in-extremis-eurocamara-apruebe-tratado/1003744494318_0.html
@@ -11,18 +11,6 @@ medio: El Espanol
 <img src="/media/imagenes/post_2026-12-15_mediano_1.png" alt="El ángulo: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al inten" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin:0 0 1em 0">
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-12-15
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-guide">📄 Angulo</span>
-<strong>Publicado:</strong> 2026-12-15 &nbsp;·&nbsp; <strong>Tipo:</strong> Angulo
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 ## Intro personal  
 
 ¿Alguna vez te has sentido atrapado entre lo que te dice la autoridad y lo que la propia autoridad hace? Esa sensación de “te lo dije” y “te lo estoy demostrando” a la vez es la que muchos españoles están viviendo ahora con la cuestión de Gibraltar. Mientras Alberto Feijóo, líder del PP, llama a Pedro Sánchez a “respetar la posición de España” y a no ceder en la disputa con el Reino Unido, el propio presidente está impulsando, “in extremis”, que la Eurocámara apruebe un tratado que, según él, sellará la salida de Gibraltar de la UE. La paradoja no solo alimenta la polémica parlamentaria, sino que también nos obliga a preguntarnos qué implica este juego de doble discurso para el ciudadano de a pie. En este artículo quiero alejarme del debate partidista y mirar el episodio bajo la lupa de la historia, la incoherencia y, sobre todo, de lo que eso significa para ti, que pagas impuestos, viajas y, en algún momento, has pensado en cruzar la frontera de la Roca.
@@ -100,23 +88,6 @@ En definitiva, la disputa entre Feijóo y Sánchez no es solo un choque de egos 
 Al final del día, la gran pregunta que queda es: ¿prefieres que tus representantes mantengan una postura firme y simbólica, aunque eso signifique demoras y tensiones internacionales, o que actúen con rapidez, aun cuando esa rapidez parezca contradecir sus propias palabras? La respuesta que des no solo definirá el futuro de Gibraltar, sino también la forma en que tú, como ciudadano, percibes la coherencia y la responsabilidad de quienes te gobiernan.  
 
 ---
-</div>
-<aside class="ee-post-toc">
-<h4>En este análisis</h4>
-<ul>
-<li><a href="#intro-personal">Intro personal</a></li>
-<li><a href="#el-patrón">El patrón</a></li>
-<li><a href="#la-contradicción">La contradicción</a></li>
-<li><a href="#lo-que-significa-para-ti">Lo que significa para ti</a></li>
-<li><a href="#cierre">Cierre</a></li>
-</ul>
-</aside>
-</div>
-<div class="ee-share">
-<a href="https://twitter.com/intent/tweet?text=El ángulo: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, a último…&url=https://elencuadre.pages.dev/analisis/2026-12-15/angulo/" target="_blank" rel="noopener" class="ee-share-x">𝕏 Compartir</a>
-<a href="https://threads.net/intent/post?text=El ángulo: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, a último…+https://elencuadre.pages.dev/analisis/2026-12-15/angulo/" target="_blank" rel="noopener" class="ee-share-threads">@ Threads</a>
-<a href="https://www.linkedin.com/sharing/share-offsite/?url=https://elencuadre.pages.dev/analisis/2026-12-15/angulo/" target="_blank" rel="noopener" class="ee-share-linkedin">in LinkedIn</a>
-<a href="https://t.me/share/url?url=https://elencuadre.pages.dev/analisis/2026-12-15/angulo/&text=El ángulo: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, a último…" target="_blank" rel="noopener" class="ee-share-telegram">✈ Telegram</a>
-</div>
-</div>
 <!-- EE_ENRICHED_END -->
+
+**Fuente:** [La noticia completa en El Espanol](https://www.elespanol.com/espana/politica/20261215/sanchez-hace-contrario-pide-feijoo-gibraltar-intentar-in-extremis-eurocamara-apruebe-tratado/1003744494318_0.html)

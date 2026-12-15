@@ -18,3 +18,5 @@ Según informó *The Objective*, López sostuvo que “las auditorías internas 
 El mismo medio citó a la portavoz de la CNE, Mariana Gómez, quien comentó que “la autoridad está revisando todas las actuaciones de Aldama Energy y Villafuel, pero no se ha encontrado evidencia que justifique una sanción”. Gómez subrayó que la transparencia y el cumplimiento de la normativa son esenciales para evitar que este tipo de sospechas perjudiquen la competitividad del sector.
 
 ¿Por qué importa? Porque la credibilidad de las licencias energéticas es clave para la inversión extranjera y la seguridad energética del país; cualquier duda sobre su legalidad puede frenar proyectos críticos y erosionar la confianza de los ciudadanos en las instituciones regulatorias. Tu vigilancia como lector y ciudadano informado es fundamental para exigir claridad y responsabilidad en estos casos.
+
+**Fuente:** [La noticia completa en The Objective](https://elencuadre.pages.dev/noticias/2026-12-03/002/)

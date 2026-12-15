@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Radar de medios: El Encuadre: Los sindicatos llaman a España a una "
 date: 2026-11-11
 description: "Analisis radar: Radar de medios: El Encuadre: Los sindicatos llaman a España a una "

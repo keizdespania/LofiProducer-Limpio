@@ -9,18 +9,6 @@ medio: Ara
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-12-03
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-dossier">📁 Dossier Ejecutivo</span>
-<strong>Publicado:</strong> 2026-12-03 &nbsp;·&nbsp; <strong>Tipo:</strong> Dossier Ejecutivo
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 ## Resumen ejecutivo (≈150 palabras)
 
 - **Encuentro decisivo**: El presidente de la Comunidad de Madrid, **Alberto Feijóo** (PP) y el líder de Vox, **Santiago Abascal**, se reunieron el 2 de diciembre para pactar la constitución de un gobierno de coalición a nivel nacional “lo antes posible”.  
@@ -107,24 +95,4 @@ Mantente alerta a los comunicados de los portavoces de PP y Vox, a los informes 
 ## Cierre  
 
 Si quieres seguir el desarrollo de la coalición PP‑Vox en tiempo real y acceder a análisis profundos, visita **[El Encuadre](https://elencuadre.pages.dev/)**. ¡Mantente informado y toma decisiones con datos fiables!
-</div>
-<aside class="ee-post-toc">
-<h4>En este análisis</h4>
-<ul>
-<li><a href="#resumen-ejecutivo-150 palabras">Resumen ejecutivo (≈150 palabras)</a></li>
-<li><a href="#qué-ha-pasado">¿Qué ha pasado?</a></li>
-<li><a href="#quién-lo-cuenta-y-cómo">¿Quién lo cuenta y cómo?</a></li>
-<li><a href="#los-datos-que-importan">Los datos que importan</a></li>
-<li><a href="#qué-vigilar-los-próximos-días">Qué vigilar los próximos días</a></li>
-<li><a href="#cierre">Cierre</a></li>
-</ul>
-</aside>
-</div>
-<div class="ee-share">
-<a href="https://twitter.com/intent/tweet?text=Dossier: Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”&url=https://elencuadre.pages.dev/analisis/2026-12-03/dossier/" target="_blank" rel="noopener" class="ee-share-x">𝕏 Compartir</a>
-<a href="https://threads.net/intent/post?text=Dossier: Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”+https://elencuadre.pages.dev/analisis/2026-12-03/dossier/" target="_blank" rel="noopener" class="ee-share-threads">@ Threads</a>
-<a href="https://www.linkedin.com/sharing/share-offsite/?url=https://elencuadre.pages.dev/analisis/2026-12-03/dossier/" target="_blank" rel="noopener" class="ee-share-linkedin">in LinkedIn</a>
-<a href="https://t.me/share/url?url=https://elencuadre.pages.dev/analisis/2026-12-03/dossier/&text=Dossier: Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”" target="_blank" rel="noopener" class="ee-share-telegram">✈ Telegram</a>
-</div>
-</div>
 <!-- EE_ENRICHED_END -->

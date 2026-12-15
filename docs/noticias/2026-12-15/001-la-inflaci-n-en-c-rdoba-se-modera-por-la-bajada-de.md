@@ -1,7 +1,7 @@
 ---
-title: La inflación en Córdoba se modera por la bajada de los combustibles pero sigue alta por…
+title: La inflación en Córdoba se modera por la bajada de los combustibles pero sigue alta por los precios de la vivienda
 date: 2026-12-15
-description: La inflación en Córdoba se modera por la bajada de los combustibles pero sigue alta por…
+description: La inflación en Córdoba se modera por la bajada de los combustibles pero sigue alta por los precios de la vivienda
 tags: [encuadre, medios, noticia]
 tipo: noticia
 fuente_url: https://cordopolis.eldiario.es/cordoba-hoy/sociedad/inflacion-cordoba-modera-bajada-combustibles-sigue-alta-precios-vivienda_1_13736687.html
@@ -21,3 +21,5 @@ Según el análisis publicado por *Cordópolis*, la reducción del precio del ca
 El encarecimiento de la vivienda afecta tanto a los inquilinos como a los compradores, y se traduce en una presión sostenida sobre el gasto de los hogares. Expertos citados por *Cordópolis* alertan que, si bien la caída de los combustibles brinda un respiro temporal, la inflación estructural vinculada a la vivienda podría volver a elevar el índice general en los próximos trimestres.
 
 Este escenario importa porque la inflación impacta directamente en el poder adquisitivo de la ciudadanía y en la planificación económica de las familias cordobesas. Una inflación que sigue alta en un sector tan esencial como la vivienda limita la capacidad de consumo y puede frenar la recuperación económica de la provincia, obligando a autoridades y agentes del mercado a buscar soluciones que estabilicen los precios de la vivienda sin sacrificar el alivio conseguido en el sector energético.
+
+**Fuente:** [La noticia completa en Cordopolis](https://cordopolis.eldiario.es/cordoba-hoy/sociedad/inflacion-cordoba-modera-bajada-combustibles-sigue-alta-precios-vivienda_1_13736687.html)

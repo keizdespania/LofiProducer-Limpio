@@ -9,18 +9,6 @@ medio: NYT World
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-11-24
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-guide">📄 Pildora</span>
-<strong>Publicado:</strong> 2026-11-24 &nbsp;·&nbsp; <strong>Tipo:</strong> Pildora
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 **Una cantante iraní recibió 74 latigazos por presentarse sin hijab, según informó el *New York Times* en su sección World.**  
 
 La técnica empleada en la cobertura se basa en la **apelación a la autoridad moral** del régimen iraní y a la **moralidad colectiva** de la sociedad conservadora. Al describir el castigo como “justo” y “necessario para preservar el orden”, el texto no solo legitima la violencia estatal, sino que la presenta como una respuesta inevitable a la transgresión de normas sagradas. El relato se apoya en la voz de funcionarios y líderes religiosos, quienes, sin ofrecer datos concretos, declaran que “cualquier acto que desafíe el código de modestia atenta contra los valores de la nación”. Así, la autoridad moral se convierte en el árbitro que valida el sufrimiento de la artista, mientras la moralidad colectiva se invoca para justificar que la comunidad entera aprueba la medida, aunque la mayoría de la población no haya expresado su opinión.  

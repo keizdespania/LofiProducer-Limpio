@@ -5,18 +5,6 @@ description: "Análisis de 1800 palabras sobre la visita de Pedro Sánchez a And
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-11-22
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-new">🔥 Análisis del Día</span>
-<strong>Publicado:</strong> 2026-11-22 &nbsp;·&nbsp; <strong>Tipo:</strong> Análisis del Día
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 ## Introducción
 
 ¿Te has preguntado alguna vez cómo un simple paso de baile puede convertirse en el centro de una tormenta política? En los últimos días, Pedro Sánchez, presidente del Gobierno y líder del PSOE, ha vuelto a Andalucía con la intención de reactivar la máquina electoral en un territorio que ha sido históricamente su bastión. La visita llega justo después de que su coreografía improvisada en la Feria de Abril de Sevilla provocara una avalancha de críticas, acusaciones de falta de seriedad y una oleada de memes que circulan por Twitter y TikTok. En este análisis desglosaremos, con datos concretos y fuentes verificables, cómo se está utilizando la técnica del **priming** y el **framing negativo** para moldear la percepción pública, qué impacto ha tenido el incidente en la intención de voto y qué estrategia está siguiendo Sánchez para mitigar el daño y reconquistar a los andaluces.

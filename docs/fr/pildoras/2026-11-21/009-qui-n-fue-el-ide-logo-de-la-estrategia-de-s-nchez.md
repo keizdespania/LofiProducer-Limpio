@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Ideólogo de la estrategia de Sánchez"
 date: 2026-11-21
 ---

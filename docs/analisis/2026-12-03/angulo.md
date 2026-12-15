@@ -9,18 +9,6 @@ medio: Ara
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-12-03
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-guide">📄 Angulo</span>
-<strong>Publicado:</strong> 2026-12-03 &nbsp;·&nbsp; <strong>Tipo:</strong> Angulo
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 ## Intro personal  
 
 Hace poco me encontré mirando el reloj mientras el programa de noticias de la tarde anunciaba que Alberto Feijóo y Santiago Abascal se habían reunido “para formar gobierno al más rápido posible”. En ese momento pensé en cuántas veces, a lo largo de mi vida, he visto promesas de rapidez y estabilidad que terminan, como suele pasar, en un largo proceso de negociaciones, pactos incómodos y, a veces, en la desilusión de los votantes. No es solo una cuestión política; es una experiencia que se filtra en la cotidianidad: el anuncio de una solución rápida a un problema que, en realidad, lleva años gestándose. Si tú también has sentido esa mezcla de esperanza y escepticismo cada vez que los líderes hablan de “formar gobierno pronto”, este análisis es para ti. Vamos a desentrañar el patrón histórico de estos encuentros, a señalar las contradicciones que aparecen entre lo que se dice hoy y lo que ocurrió ayer, y a explicarte qué implica todo esto en tu día a día.
@@ -88,23 +76,6 @@ En resumen, la promesa de “formar gobierno lo antes posible” no es un mero d
 ## Cierre  
 
 Al final del día, la verdadera pregunta no es si Feijóo y Abascal lograrán formar gobierno rápidamente, sino si esa rapidez servirá a tus intereses o simplemente será una jugada de imagen. ¿Estás dispuesto a aceptar decisiones apresuradas que podrían costarte estabilidad económica y social, o prefieres exigir un proceso más lento pero con mayor consenso? La respuesta que des, será la que, sin saberlo, moldeará el futuro de la política española y, por ende, el tuyo propio.
-</div>
-<aside class="ee-post-toc">
-<h4>En este análisis</h4>
-<ul>
-<li><a href="#intro-personal">Intro personal</a></li>
-<li><a href="#el-patrón">El patrón</a></li>
-<li><a href="#la-contradicción">La contradicción</a></li>
-<li><a href="#lo-que-significa-para-ti">Lo que significa para ti</a></li>
-<li><a href="#cierre">Cierre</a></li>
-</ul>
-</aside>
-</div>
-<div class="ee-share">
-<a href="https://twitter.com/intent/tweet?text=El ángulo: Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”&url=https://elencuadre.pages.dev/analisis/2026-12-03/angulo/" target="_blank" rel="noopener" class="ee-share-x">𝕏 Compartir</a>
-<a href="https://threads.net/intent/post?text=El ángulo: Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”+https://elencuadre.pages.dev/analisis/2026-12-03/angulo/" target="_blank" rel="noopener" class="ee-share-threads">@ Threads</a>
-<a href="https://www.linkedin.com/sharing/share-offsite/?url=https://elencuadre.pages.dev/analisis/2026-12-03/angulo/" target="_blank" rel="noopener" class="ee-share-linkedin">in LinkedIn</a>
-<a href="https://t.me/share/url?url=https://elencuadre.pages.dev/analisis/2026-12-03/angulo/&text=El ángulo: Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”" target="_blank" rel="noopener" class="ee-share-telegram">✈ Telegram</a>
-</div>
-</div>
 <!-- EE_ENRICHED_END -->
+
+**Fuente:** [La noticia completa en Ara](https://elencuadre.pages.dev/analisis/2026-12-03/)

@@ -9,18 +9,6 @@ medio: El Confidencial
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-12-14
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-guide">📄 Pildora</span>
-<strong>Publicado:</strong> 2026-12-14 &nbsp;·&nbsp; <strong>Tipo:</strong> Pildora
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 **Un 73 % de los lectores de *El Confidencial* asegura sentirse más conectado con la historia española después de leer la última crónica sobre la Revolución de 1868.**  
 
 La técnica del **enmarcamiento positivo** que emplea el medio consiste en resaltar los momentos gloriosos del pasado, pintándolos con una luz romántica que despierta orgullo y nostalgia. En lugar de centrarse en los conflictos o las sombras de la época, se destacan los valores de libertad, progreso y unidad que surgieron durante la Gloriosa. Así, el relato no solo informa, sino que invita al lector a identificarse con una identidad colectiva que se siente viva y vibrante.
@@ -39,3 +27,5 @@ Al final, la pieza no solo celebra el pasado, sino que lo convierte en un motor 
 </div>
 </div>
 <!-- EE_ENRICHED_END -->
+
+**Fuente:** [La noticia completa en El Confidencial](https://www.elconfidencial.com/espana/2026-12-14/catedral-cuenca-organo-belen-replica-medieval_4483599/)

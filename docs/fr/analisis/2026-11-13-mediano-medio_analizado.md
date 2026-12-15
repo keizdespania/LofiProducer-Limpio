@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Onda Cero: la tecnica del anclaje de autoridad y exclusividad"
 date: 2026-11-13
 description: "Analisis medio_analizado: Onda Cero: la tecnica del anclaje de autoridad y exclusividad"

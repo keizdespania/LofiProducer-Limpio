@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Le Monde: la tecnica del marco de agenda que enfatiza la movilización y la expansión para crear la ilusión de dinamismo y inevitabilidad"
 date: 2026-11-08
 description: "Analisis medio_crudo: Le Monde: la tecnica del marco de agenda que enfatiza la movilización y la expansión para crear la i"

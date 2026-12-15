@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Israeli settlers occupy eight Palestinian homes in Jericho under Army escort"
 date: 2026-11-21
 source: "Cadena SER"

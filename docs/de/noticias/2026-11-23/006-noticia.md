@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: ""
 date: 2026-11-23
 description: "Te venden la ansiedad de la última milla para que sientas que el destino de la nación depende de tu voto en un mapa de barras, mientras ellos ya saben quié"

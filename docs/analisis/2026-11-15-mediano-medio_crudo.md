@@ -11,18 +11,6 @@ tags:
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-11-15
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-guide">📄 Ángulo del Día</span>
-<strong>Publicado:</strong> 2026-11-15 &nbsp;·&nbsp; <strong>Tipo:</strong> Ángulo del Día
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 <figure style="margin:1.5em 0;"><img src="../../media/imagenes/post_2026-11-15_mediano_1.png" alt="Libertad Digital: la técnica del descalificación mediante et" width="832" height="480" style="width:100%;border-radius:8px;aspect-ratio:16/9;object-fit:cover;" loading="eager" fetchpriority="high" decoding="async"><figcaption style="font-size:0.85em;color:#888;text-align:center;margin-top:0.5em;font-style:italic;">Libertad Digital: la técnica del descalificación mediante et</figcaption></figure>
 <h1>Libertad Digital y la técnica de descalificación mediante etiquetado negativo y contraste polarizador</h1>
 

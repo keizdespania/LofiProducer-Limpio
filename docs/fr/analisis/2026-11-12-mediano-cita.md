@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "La cita que lo cambia todo"
 date: 2026-11-12
 description: "Analisis cita: La cita que lo cambia todo"

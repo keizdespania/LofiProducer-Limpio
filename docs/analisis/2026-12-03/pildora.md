@@ -9,18 +9,6 @@ medio: Ara
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-12-03
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-guide">📄 Pildora</span>
-<strong>Publicado:</strong> 2026-12-03 &nbsp;·&nbsp; <strong>Tipo:</strong> Pildora
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 El pasado jueves, Alberto Feijóo y Santiago Abascal se reunieron en Madrid con el objetivo de “formar gobierno al más pronto posible”, según informó *Ara*.
 
 Esta cita, que se produce a escasos días de la convocatoria de la nueva legislatura, revela la urgencia con la que la coalición entre el Partido Popular y Vox quiere evitar el vacío institucional que amenaza la estabilidad política. La técnica de la urgencia se manifiesta en la presión temporal que ambos líderes ejercen sobre sus bases y sobre el Parlamento, intentando capitalizar el impulso de la campaña electoral y evitar una fase prolongada de negociaciones que pueda favorecer a los partidos de la oposición. Al anunciar una alianza “tan pronto como sea viable”, buscan crear la percepción de inevitabilidad y movilizar a sus seguidores antes de que surjan dudas o críticas internas.

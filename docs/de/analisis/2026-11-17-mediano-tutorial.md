@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Cómo detectar la técnica: apelación al miedo (alarmismo)"
 date: 2026-11-17
 description: "Analisis tutorial: Cómo detectar la técnica: apelación al miedo (alarmismo)"

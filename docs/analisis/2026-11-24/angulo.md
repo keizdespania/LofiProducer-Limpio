@@ -9,18 +9,6 @@ medio: NYT World
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-11-24
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-guide">📄 Angulo</span>
-<strong>Publicado:</strong> 2026-11-24 &nbsp;·&nbsp; <strong>Tipo:</strong> Angulo
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 ## Introducción personal  
 
 Hace unos días, mientras revisaba la última edición digital del *New York Times* – esa hoja de ruta que muchos de nosotros usamos para orientarnos en los turbulentos mares de la política mundial – me topé con una noticia que, a simple vista, parece una historia aislada: una cantante iraní fue azotada 74 veces por presentarse en público sin velo. La imagen de los latigazos, el sonido seco de la cuerda contra la piel y la mirada de los espectadores que, en vez de protestar, permanecían inmóviles, me hizo detenerme. No es solo la crudeza del castigo lo que impacta; es la forma en que esa violencia se inscribe en una larga tradición de control sobre los cuerpos y las voces de las mujeres en Irán. Al leerlo, pensé en ti, que tal vez nunca has cruzado una frontera tan opresiva, pero que, como lector, también vives bajo normas invisibles que regulan tu apariencia, tu discurso y, en última instancia, tu libertad de expresión. Este análisis no pretende ser un repaso de los hechos, sino una mirada a los patrones que se repiten, a las contradicciones que emergen y a lo que todo esto implica para tu vida cotidiana.
@@ -98,23 +86,6 @@ En resumen, el castigo a la cantante no es solo una tragedia aislada; es una se�
 ## Cierre  
 
 La flagelación de una cantante por no llevar hijab nos recuerda que, en muchos lugares, la libertad no se mide solo en leyes escritas, sino en la capacidad del Estado de marcar nuestros cuerpos como territorio de su moralidad. ¿Qué estás dispuesto a hacer cuando la presión para encajar en un molde parece más cómoda que el riesgo de ser castigado? La respuesta está en tus actos cotidianos, en la forma en que decides vestir, hablar y apoyar a quienes desafían esas reglas. La pregunta que te dejo es: **¿serás parte del silencio que legitima la violencia o del ruido que la desmantela?**
-</div>
-<aside class="ee-post-toc">
-<h4>En este análisis</h4>
-<ul>
-<li><a href="#introducción-personal">Introducción personal</a></li>
-<li><a href="#el-patrón">El patrón</a></li>
-<li><a href="#la-contradicción">La contradicción</a></li>
-<li><a href="#lo-que-significa-para-ti">Lo que significa para ti</a></li>
-<li><a href="#cierre">Cierre</a></li>
-</ul>
-</aside>
-</div>
-<div class="ee-share">
-<a href="https://twitter.com/intent/tweet?text=El ángulo: Cantante iraní recibe 74 latigazos por actuar sin hijab&url=https://elencuadre.pages.dev/analisis/2026-11-24/angulo/" target="_blank" rel="noopener" class="ee-share-x">𝕏 Compartir</a>
-<a href="https://threads.net/intent/post?text=El ángulo: Cantante iraní recibe 74 latigazos por actuar sin hijab+https://elencuadre.pages.dev/analisis/2026-11-24/angulo/" target="_blank" rel="noopener" class="ee-share-threads">@ Threads</a>
-<a href="https://www.linkedin.com/sharing/share-offsite/?url=https://elencuadre.pages.dev/analisis/2026-11-24/angulo/" target="_blank" rel="noopener" class="ee-share-linkedin">in LinkedIn</a>
-<a href="https://t.me/share/url?url=https://elencuadre.pages.dev/analisis/2026-11-24/angulo/&text=El ángulo: Cantante iraní recibe 74 latigazos por actuar sin hijab" target="_blank" rel="noopener" class="ee-share-telegram">✈ Telegram</a>
-</div>
-</div>
 <!-- EE_ENRICHED_END -->
+
+**Fuente:** [La noticia completa en NYT World](https://elencuadre.pages.dev/analisis/2026-11-24/)

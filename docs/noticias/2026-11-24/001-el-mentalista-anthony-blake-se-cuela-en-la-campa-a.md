@@ -15,3 +15,5 @@ Según OkDiario, Blake, conocido por sus espectáculos de ilusionismo y “lectu
 El Partido Popular ha respondido con cautela, calificando el material de “una maniobra de desinformación” y prometiendo “investigar la procedencia del contenido”. Mientras tanto, expertos en comunicación política advierten que la estrategia de Blake podría influir en la percepción pública justo antes de las urnas, al mezclar espectáculo y crítica política.
 
 Esto importa porque, en una campaña donde la confianza en los líderes está al límite, la irrupción de un mentalista que se presenta como revelador de la “verdad” puede alterar la narrativa electoral y, potencialmente, decidir el voto de los indecisos. La frontera entre entretenimiento y propaganda se vuelve cada vez más difusa, y tú, lector, deberás estar alerta a quiénes intentan reescribir la historia política en tiempo real.
+
+**Fuente:** [La noticia completa en OkDiario](https://elencuadre.pages.dev/noticias/2026-11-24/001/)

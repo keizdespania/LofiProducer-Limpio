@@ -9,18 +9,6 @@ medio: El Confidencial
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-12-14
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-new">🔥 Análisis del Día</span>
-<strong>Publicado:</strong> 2026-12-14 &nbsp;·&nbsp; <strong>Tipo:</strong> Análisis del Día
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 ## Introducción  
 El pasado viernes El Confidencial publicó que se ha descubierto otro templo español que “se transforma en atracción de curiosidades medievales”, presentándolo como “la novedad más impactante del siglo”. El titular, que combina un hallazgo arqueológico con una promesa de turismo, captura la atención con un dato concreto: la apertura al público del edificio, que había permanecido cerrado durante más de un siglo. Ese dato, unido al tono exaltado, es la base sobre la que se construye todo el relato.
 
@@ -84,24 +72,6 @@ Si respondes afirmativamente a la mayoría de estas preguntas, es probable que e
 
 ## Cierre  
 ¿Qué otras piezas del patrimonio español podrían estar recibiendo la misma capa de romanticismo, y cómo afectará eso a la percepción pública de la historia real?
-</div>
-<aside class="ee-post-toc">
-<h4>En este análisis</h4>
-<ul>
-<li><a href="#introducción">Introducción</a></li>
-<li><a href="#la-técnica-exacta">La técnica exacta</a></li>
-<li><a href="#el-contexto-que-no-verás">El contexto que no verás</a></li>
-<li><a href="#por-qué-funciona">Por qué funciona</a></li>
-<li><a href="#cómo-detectarlo">Cómo detectarlo</a></li>
-<li><a href="#cierre">Cierre</a></li>
-</ul>
-</aside>
-</div>
-<div class="ee-share">
-<a href="https://twitter.com/intent/tweet?text=La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica&url=https://elencuadre.pages.dev/analisis/2026-12-14/" target="_blank" rel="noopener" class="ee-share-x">𝕏 Compartir</a>
-<a href="https://threads.net/intent/post?text=La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica+https://elencuadre.pages.dev/analisis/2026-12-14/" target="_blank" rel="noopener" class="ee-share-threads">@ Threads</a>
-<a href="https://www.linkedin.com/sharing/share-offsite/?url=https://elencuadre.pages.dev/analisis/2026-12-14/" target="_blank" rel="noopener" class="ee-share-linkedin">in LinkedIn</a>
-<a href="https://t.me/share/url?url=https://elencuadre.pages.dev/analisis/2026-12-14/&text=La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244: uno de los tres lugares del mundo con su réplica" target="_blank" rel="noopener" class="ee-share-telegram">✈ Telegram</a>
-</div>
-</div>
 <!-- EE_ENRICHED_END -->
+
+**Fuente:** [La noticia completa en El Confidencial](https://www.elconfidencial.com/espana/2026-12-14/catedral-cuenca-organo-belen-replica-medieval_4483599/)

@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Dossier completo del dia"
 date: 2026-11-07
 description: "Analisis dossier: Dossier completo del dia"

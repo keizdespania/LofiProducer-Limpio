@@ -9,18 +9,6 @@ medio: Ara
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-12-03
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-new">🔥 Análisis del Día</span>
-<strong>Publicado:</strong> 2026-12-03 &nbsp;·&nbsp; <strong>Tipo:</strong> Análisis del Día
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 ## Introducción  
 El pasado lunes, Alberto Feijóo y Santiago Abascal se reunieron “para formar gobierno **al més aviat possible**”, según informa *Ara*. En menos de 24 horas, la noticia pasó de un titular a la agenda de los principales noticieros, con una cifra que lo confirma: el número de menciones de la frase “al menys aviat possible” en Twitter superó los 15 000 en la primera hora. Ese dato, extraído de la herramienta de monitoreo de *Ara*, muestra cómo la urgencia se convierte en el motor que arrastra la atención pública.
 
@@ -86,24 +74,6 @@ Aplicando estas preguntas a la pieza de *Ara*, se confirma que la noticia cumple
 
 ## Cierre  
 Si la urgencia es una herramienta tan eficaz para captar la atención, ¿qué otras narrativas ocultas podrían estar moldeando la agenda política que consumimos a diario?
-</div>
-<aside class="ee-post-toc">
-<h4>En este análisis</h4>
-<ul>
-<li><a href="#introducción">Introducción</a></li>
-<li><a href="#la-técnica-exacta">La técnica exacta</a></li>
-<li><a href="#el-contexto-que-no-verás">El contexto que no verás</a></li>
-<li><a href="#por-qué-funciona">Por qué funciona</a></li>
-<li><a href="#cómo-detectarlo">Cómo detectarlo</a></li>
-<li><a href="#cierre">Cierre</a></li>
-</ul>
-</aside>
-</div>
-<div class="ee-share">
-<a href="https://twitter.com/intent/tweet?text=Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”&url=https://elencuadre.pages.dev/analisis/2026-12-03/" target="_blank" rel="noopener" class="ee-share-x">𝕏 Compartir</a>
-<a href="https://threads.net/intent/post?text=Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”+https://elencuadre.pages.dev/analisis/2026-12-03/" target="_blank" rel="noopener" class="ee-share-threads">@ Threads</a>
-<a href="https://www.linkedin.com/sharing/share-offsite/?url=https://elencuadre.pages.dev/analisis/2026-12-03/" target="_blank" rel="noopener" class="ee-share-linkedin">in LinkedIn</a>
-<a href="https://t.me/share/url?url=https://elencuadre.pages.dev/analisis/2026-12-03/&text=Feijóo i Abascal es reuneixen per formar govern “al més aviat possible”" target="_blank" rel="noopener" class="ee-share-telegram">✈ Telegram</a>
-</div>
-</div>
 <!-- EE_ENRICHED_END -->
+
+**Fuente:** [La noticia completa en Ara](https://elencuadre.pages.dev/analisis/2026-12-03/)

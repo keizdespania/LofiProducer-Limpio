@@ -17,3 +17,5 @@ El medio *eldiario.es* ha destacado que estas medidas llegan “cuando la poblac
 Estas decisiones no solo buscan aliviar la presión económica de los hogares, sino también reforzar el tejido social antes de la campaña electoral. Al ofrecer soluciones concretas y tangibles, el Gobierno pretende conectar con el sentir popular y demostrar que la política puede estar al servicio de la gente.  
 
 **¿Por qué importa?** Porque el impacto de estas políticas se traducirá en mayor bienestar, menor desigualdad y una sensación de pertenencia que puede influir en la decisión de voto. En un momento en que la ciudadanía clama por respuestas, este gesto de abundancia y solidaridad podría redefinir el panorama político y social del país.
+
+**Fuente:** [La noticia completa en eldiario.es](https://elencuadre.pages.dev/noticias/2026-11-24/003/)

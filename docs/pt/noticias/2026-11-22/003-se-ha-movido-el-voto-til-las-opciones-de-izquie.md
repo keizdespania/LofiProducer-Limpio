@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "¿Se ha movido el voto útil? Las opciones de izquierda y derecha en cada provincia con las últimas encuestas"
 date: 2026-11-22
 source: "El País"

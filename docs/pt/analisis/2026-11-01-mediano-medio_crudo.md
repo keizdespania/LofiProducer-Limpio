@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "HuffPost Spain: la tecnica del fear appeal"
 date: 2026-11-01
 description: "Analisis medio_crudo: HuffPost Spain: la tecnica del fear appeal"

@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Rulo y la Contrabanda anuncia su disco más íntimo: «Nace de la máxima devastación»"
 date: 2026-11-23
 description: "Rulo y la Contrabanda anuncia su disco más íntimo: «Nace de la máxima devastación»"

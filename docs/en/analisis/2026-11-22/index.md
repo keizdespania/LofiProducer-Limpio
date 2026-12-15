@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Pedro Sánchez vuelve a Andalucía para activar el voto tras la polémica del baile en Sevilla"
 date: 2026-11-22
 description: "Análisis de 1800 palabras sobre la visita de Pedro Sánchez a Andalucía, la crítica mediática al baile en Sevilla y el uso de priming y framing negativo en la campaña electoral."

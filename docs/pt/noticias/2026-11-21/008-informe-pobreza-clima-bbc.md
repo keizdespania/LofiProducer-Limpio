@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Claves del informe sobre pobreza global y crisis climática"
 date: 2026-11-21
 source: "BBC World"

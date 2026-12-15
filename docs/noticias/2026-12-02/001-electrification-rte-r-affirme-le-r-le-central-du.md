@@ -15,3 +15,5 @@ En una conferencia de prensa celebrada en la sede de RTE, el director ejecutivo,
 El anuncio llega en un momento de intenso debate en Europa sobre la transición verde. Mientras algunos países aceleran la expansión de renovables, Francia opta por combinar su potente parque eólico y fotovoltaico con la fiabilidad nuclear. *Libération* subraya que la estrategia de RTE busca “optimizar la integración de energías renovables sin sacrificar la seguridad del suministro”. Asimismo, la compañía ha anunciado planes de inversión en modernización de reactores y en tecnologías de almacenamiento para reforzar la resiliencia de la red.  
 
 Este pronunciamiento importa porque define el rumbo energético de una de las mayores economías de la UE y marca un referente para otras naciones que aún discuten si mantener o cerrar sus centrales nucleares. La postura de RTE, respaldada por Macron, sugiere que la nuclearidad seguirá siendo clave para alcanzar la neutralidad climática sin comprometer la estabilidad del suministro eléctrico.
+
+**Fuente:** [La noticia completa en Liberation](https://elencuadre.pages.dev/noticias/2026-12-02/001/)

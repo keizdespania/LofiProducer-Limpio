@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "El ángulo que nadie cuenta: ¡El PSOE lanza un programa de 114 páginas con 500 "
 date: 2026-11-16
 description: "Analisis quirurgico: El ángulo que nadie cuenta: ¡El PSOE lanza un programa de 114 páginas con 500 "

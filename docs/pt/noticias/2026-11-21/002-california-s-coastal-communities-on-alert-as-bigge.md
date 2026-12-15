@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "California’s coastal communities on alert as biggest waves in years hit state"
 date: 2026-11-21
 source: "The Guardian"

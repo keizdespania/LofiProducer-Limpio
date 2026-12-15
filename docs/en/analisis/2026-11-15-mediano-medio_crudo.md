@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Libertad Digital: la tecnica del descalificación mediante etiquetado negativo y contraste polarizador"
 date: 2026-11-15
 description: "Analisis medio_crudo: Libertad Digital: la tecnica del descalificación mediante etiquetado negativo y contraste polarizado"

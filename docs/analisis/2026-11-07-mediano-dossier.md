@@ -11,18 +11,6 @@ tags:
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-11-07
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-guide">📄 Ángulo del Día</span>
-<strong>Publicado:</strong> 2026-11-07 &nbsp;·&nbsp; <strong>Tipo:</strong> Ángulo del Día
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 <figure><img src="https://files.catbox.moe/ofpbyw.png" alt="Analisis deldía" style="width:100%;border-radius:8px;" loading="lazy"></figure>
 <h1>El Encuadre: la cúpula de Adif y la prensa con la violencia en las manos</h1>
 <p><strong>Una auditoría de 21 medios, un único mensaje y un adiós con la cabeza en la mesa.</strong><br />

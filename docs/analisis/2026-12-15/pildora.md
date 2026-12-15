@@ -1,7 +1,7 @@
 ---
-title: Píldora: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, en el…
+title: Píldora Gibraltar: el truco de la urgencia en 90 segundos
 date: 2026-12-15
-description: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intentar, en el último…
+description: Cómo la palabra «in extremis» convierte un trámite parlamentario en indignación inmediata.
 tags: [encuadre, medios, pildora]
 tipo: pildora
 fuente_url: https://www.elespanol.com/espana/politica/20261215/sanchez-hace-contrario-pide-feijoo-gibraltar-intentar-in-extremis-eurocamara-apruebe-tratado/1003744494318_0.html
@@ -11,18 +11,6 @@ medio: El Espanol
 <img src="/media/imagenes/post_2026-12-15_pildora_1.png" alt="Píldora: Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar al intenta" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin:0 0 1em 0">
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-12-15
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-guide">📄 Pildora</span>
-<strong>Publicado:</strong> 2026-12-15 &nbsp;·&nbsp; <strong>Tipo:</strong> Pildora
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 El pasado 15 de junio, el Gobierno de Pedro Sánchez intentó, “in extremis”, que la Eurocámara aprobara el tratado sobre Gibraltar, justo cuando Alberto Feijóo exigía que España mantuviera una postura firme y sin concesiones.
 
 Esta jugada se basa en la técnica del **“punto de ruptura”**, que consiste en forzar una decisión en el último momento para crear presión sobre los socios y limitar el margen de negociación. Sánchez aprovechó la proximidad del plazo de votación para presentar el tratado como una solución inevitable, obligando a los europarlamentarios a elegir entre aprobarlo rápidamente o quedar en el limbo de una disputa sin fin. Al actuar así, el Ejecutivo busca desviar la atención de las críticas internas y presentar al Gobierno como el único capaz de cerrar el conflicto con el Reino Unido, mientras que simultáneamente debilita la postura de Feijóo, que había pedido una línea más dura y sin negociaciones de último minuto.
@@ -41,3 +29,5 @@ La maniobra también recurre al **“efecto urgencia”**, que genera una sensac
 </div>
 </div>
 <!-- EE_ENRICHED_END -->
+
+**Fuente:** [La noticia completa en El Espanol](https://www.elespanol.com/espana/politica/20261215/sanchez-hace-contrario-pide-feijoo-gibraltar-intentar-in-extremis-eurocamara-apruebe-tratado/1003744494318_0.html)

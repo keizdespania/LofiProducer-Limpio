@@ -9,18 +9,6 @@ medio: OkDiario
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-12-02
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-guide">📄 Angulo</span>
-<strong>Publicado:</strong> 2026-12-02 &nbsp;·&nbsp; <strong>Tipo:</strong> Angulo
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 ## Intro personal  
 
 Hace unos años, cuando compré mi primer piso, la mayor preocupación que me rondaba la cabeza era el **sueldo**: ¿cabría la cuota en mi nómina? Pasé noches revisando simuladores, ajustando gastos y soñando con un aumento que nunca llegaba. Hoy, al leer el primer barómetro de vivienda de **Libeen**, publicado por *OkDiario*, me doy cuenta de que mi ansiedad estaba mal enfocada. El estudio revela que, para la gran mayoría de los españoles, el verdadero obstáculo no es el salario mensual sino la **entrada**: ese capital inicial que se necesita para cerrar el trato. Esta revelación cambia el juego y nos obliga a replantearnos la manera en que planificamos nuestro futuro inmobiliario. En este análisis secundario, sin rodeos y con la técnica de contraste y anclaje, exploraré qué patrones históricos se repiten, dónde aparecen contradicciones y, sobre todo, qué implica todo esto para ti, que todavía estás pensando en dar el salto a la propiedad.
@@ -68,23 +56,6 @@ En definitiva, deja de anclar tu decisión en la cuota mensual y pon el foco en 
 ## Cierre  
 
 La próxima vez que alguien te diga que el problema para comprar casa es tu sueldo, pregúntale: **¿y la entrada?**. Porque, como muestra el barómetro de Libeen, el verdadero obstáculo está en la primera pieza del rompecabezas financiero. ¿Estás listo para cambiar la estrategia y empezar a ahorrar para la entrada, o seguirás mirando la cuota mensual como si fuera la única puerta de entrada?
-</div>
-<aside class="ee-post-toc">
-<h4>En este análisis</h4>
-<ul>
-<li><a href="#intro-personal">Intro personal</a></li>
-<li><a href="#el-patrón">El patrón</a></li>
-<li><a href="#la-contradicción">La contradicción</a></li>
-<li><a href="#lo-que-significa-para-ti">Lo que significa para ti</a></li>
-<li><a href="#cierre">Cierre</a></li>
-</ul>
-</aside>
-</div>
-<div class="ee-share">
-<a href="https://twitter.com/intent/tweet?text=El ángulo: El problema para comprar casa no es el sueldo mensual sino la entrada, según el…&url=https://elencuadre.pages.dev/analisis/2026-12-02/angulo/" target="_blank" rel="noopener" class="ee-share-x">𝕏 Compartir</a>
-<a href="https://threads.net/intent/post?text=El ángulo: El problema para comprar casa no es el sueldo mensual sino la entrada, según el…+https://elencuadre.pages.dev/analisis/2026-12-02/angulo/" target="_blank" rel="noopener" class="ee-share-threads">@ Threads</a>
-<a href="https://www.linkedin.com/sharing/share-offsite/?url=https://elencuadre.pages.dev/analisis/2026-12-02/angulo/" target="_blank" rel="noopener" class="ee-share-linkedin">in LinkedIn</a>
-<a href="https://t.me/share/url?url=https://elencuadre.pages.dev/analisis/2026-12-02/angulo/&text=El ángulo: El problema para comprar casa no es el sueldo mensual sino la entrada, según el…" target="_blank" rel="noopener" class="ee-share-telegram">✈ Telegram</a>
-</div>
-</div>
 <!-- EE_ENRICHED_END -->
+
+**Fuente:** [La noticia completa en OkDiario](https://elencuadre.pages.dev/analisis/2026-12-02/)

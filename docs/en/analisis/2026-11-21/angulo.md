@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Dossier Ejecutivo: Análisis de Expansión de Mercado"
 date: 2026-11-21
 description: "Resumen ejecutivo de 1000 palabras que presenta el análisis de oportunidades, riesgos y recomendaciones estratégicas para la expansión de la empresa en nuevos mercados."

@@ -19,3 +19,5 @@ La cita, programada para las 10 h en la residencia oficial, surge tras semanas
 El contexto político es complejo: el Gobierno de Sánchez necesita consolidar su apoyo en las regiones para avanzar en su agenda de reformas, mientras que Feijóo, que lidera la coalición de la oposición en la comunidad, busca asegurar recursos y competencias que permitan una mayor autonomía. La reunión en Moncloa, por tanto, no solo representa un paso formal en el proceso de traspaso, sino también una prueba de la capacidad de diálogo entre los principales actores frente a la presión del PP.  
 
 Este encuentro importa porque definirá el ritmo y la forma en que se descentralizan competencias clave, lo que repercutirá directamente en la gestión de servicios públicos, la financiación autonómica y la estabilidad política del país. Un acuerdo exitoso podría reforzar la confianza ciudadana en las instituciones, mientras que un estancamiento alimentará la polarización y la incertidumbre en la agenda legislativa.
+
+**Fuente:** [La noticia completa en eldiario.es](https://www.eldiario.es/politica/sanchez-feijoo-citan-moncloa-traspaso-poderes-marcado-ataques-pp_1_13730042.html)

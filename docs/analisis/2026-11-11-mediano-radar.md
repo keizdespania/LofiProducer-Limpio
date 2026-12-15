@@ -11,18 +11,6 @@ tags:
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-11-11
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-guide">📄 Ángulo del Día</span>
-<strong>Publicado:</strong> 2026-11-11 &nbsp;·&nbsp; <strong>Tipo:</strong> Ángulo del Día
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 <figure style="margin:1.5em 0;"><img src="../../media/imagenes/post_2026-11-11_mediano_1.png" alt="Radar de medios: El Encuadre: Los sindicatos llaman a España" width="832" height="480" style="width:100%;border-radius:8px;aspect-ratio:16/9;object-fit:cover;" loading="eager" fetchpriority="high" decoding="async"><figcaption style="font-size:0.85em;color:#888;text-align:center;margin-top:0.5em;font-style:italic;">Radar de medios: El Encuadre: Los sindicatos llaman a España</figcaption></figure>
 <h1>El Encuadre: Los sindicatos llaman a España a una huelga general por primera vez</h1>
 <p>En un día que parecía una rutina política, la voz de los sindicatos se alzó con un eco que recorrió las calles y los parlamentos. La convocatoria a una huelga general, la primera en catorce años, se presentó como un punto de inflexión, una señal de que la tensión social ya no se puede contener sin un gesto contundente. El Gobierno, encabezado por Pedro Sánchez, se ve ante la presión de un sector que exige más que simples concesiones: exige un cambio de rumbo. Óscar Puente, figura destacada en la escena sindical, se convirtió en la personificación de esa demanda colectiva. El debate se abre, las agendas se llenan, y el escenario se prepara para un enfrentamiento que, aunque sin violencia, promete alterar el tejido social y político del país.</p>

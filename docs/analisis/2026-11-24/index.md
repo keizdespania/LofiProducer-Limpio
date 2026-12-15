@@ -9,18 +9,6 @@ medio: NYT World
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-11-24
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-new">🔥 Análisis del Día</span>
-<strong>Publicado:</strong> 2026-11-24 &nbsp;·&nbsp; <strong>Tipo:</strong> Análisis del Día
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 ## Introducción  
 El 23 de noviembre de 2026, el cantante iraní Mona Karimi fue condenada a **74 latigazos** tras presentarse en un concierto sin el hijab exigido por la ley islámica. Según *NYT World*, la sanción se describió como “un castigo ejemplar para quien desafía los valores morales de la República”. Este caso no solo revela la brutalidad de la represión cultural en Irán, sino que también muestra cómo los medios internacionales reproducen una narrativa que legitima la violencia mediante la apelación a una supuesta autoridad moral. A continuación desglosamos la técnica retórica empleada, el contexto que se oculta, por qué funciona en la audiencia y cómo reconocerla.
 
@@ -59,24 +47,6 @@ Responder afirmativamente a al menos tres de estas preguntas indica que el texto
 
 ## Cierre  
 Si la violencia contra una artista puede presentarse como “defensa de la moral”, ¿qué otras formas de represión quedan invisibilizadas bajo el mismo velo de legitimidad?
-</div>
-<aside class="ee-post-toc">
-<h4>En este análisis</h4>
-<ul>
-<li><a href="#introducción">Introducción</a></li>
-<li><a href="#la-técnica-exacta">La técnica exacta</a></li>
-<li><a href="#el-contexto-que-no-verás">El contexto que no verás</a></li>
-<li><a href="#por-qué-funciona">Por qué funciona</a></li>
-<li><a href="#cómo-detectarlo">Cómo detectarlo</a></li>
-<li><a href="#cierre">Cierre</a></li>
-</ul>
-</aside>
-</div>
-<div class="ee-share">
-<a href="https://twitter.com/intent/tweet?text=Cantante iraní recibe 74 latigazos por actuar sin hijab&url=https://elencuadre.pages.dev/analisis/2026-11-24/" target="_blank" rel="noopener" class="ee-share-x">𝕏 Compartir</a>
-<a href="https://threads.net/intent/post?text=Cantante iraní recibe 74 latigazos por actuar sin hijab+https://elencuadre.pages.dev/analisis/2026-11-24/" target="_blank" rel="noopener" class="ee-share-threads">@ Threads</a>
-<a href="https://www.linkedin.com/sharing/share-offsite/?url=https://elencuadre.pages.dev/analisis/2026-11-24/" target="_blank" rel="noopener" class="ee-share-linkedin">in LinkedIn</a>
-<a href="https://t.me/share/url?url=https://elencuadre.pages.dev/analisis/2026-11-24/&text=Cantante iraní recibe 74 latigazos por actuar sin hijab" target="_blank" rel="noopener" class="ee-share-telegram">✈ Telegram</a>
-</div>
-</div>
 <!-- EE_ENRICHED_END -->
+
+**Fuente:** [La noticia completa en NYT World](https://elencuadre.pages.dev/analisis/2026-11-24/)

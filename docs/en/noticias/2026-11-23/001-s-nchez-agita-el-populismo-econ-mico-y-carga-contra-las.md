@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Sánchez agita el populismo económico y carga contra las multinacionales, el Ibex y los…"
 date: 2026-11-23
 description: "Sánchez agita el populismo económico y carga contra las multinacionales, el Ibex y los…"

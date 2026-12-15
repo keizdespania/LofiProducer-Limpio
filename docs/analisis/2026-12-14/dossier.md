@@ -9,18 +9,6 @@ medio: El Confidencial
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-12-14
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-dossier">📁 Dossier Ejecutivo</span>
-<strong>Publicado:</strong> 2026-12-14 &nbsp;·&nbsp; <strong>Tipo:</strong> Dossier Ejecutivo
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 **Resumen ejecutivo**  
 - El 12 de diciembre de 2026, el Gobierno español aprobó la Ley de Recuperación del Patrimonio Industrial, destinando **2.300 millones de euros** a la restauración de fábricas y minas históricas.  
 - El proyecto, impulsado por el Ministerio de Cultura y Deporte, prevé la creación de **15 centros museísticos** y la generación de **8.500 puestos de trabajo** directos e indirectos.  
@@ -92,22 +80,6 @@ Esta diversidad muestra cómo la misma normativa se interpreta según la línea 
 
 **Cierre**  
 Si quieres profundizar en el análisis de la LRPI y seguir de cerca cada paso de su implementación, visita nuestra web y suscríbete a la newsletter de El Encuadre. ¡Mantente informado y forma parte del debate!
-</div>
-<aside class="ee-post-toc">
-<h4>En este análisis</h4>
-<ul>
-<li><a href="#qué-ha-pasado">Qué ha pasado</a></li>
-<li><a href="#quién-lo-cuenta-y-cómo">Quién lo cuenta y cómo</a></li>
-<li><a href="#los-datos-que-importan">Los datos que importan</a></li>
-<li><a href="#qué-vigilar-los-próximos-días">Qué vigilar los próximos días</a></li>
-</ul>
-</aside>
-</div>
-<div class="ee-share">
-<a href="https://twitter.com/intent/tweet?text=Dossier:&url=https://elencuadre.pages.dev/analisis/2026-12-14/dossier/" target="_blank" rel="noopener" class="ee-share-x">𝕏 Compartir</a>
-<a href="https://threads.net/intent/post?text=Dossier:+https://elencuadre.pages.dev/analisis/2026-12-14/dossier/" target="_blank" rel="noopener" class="ee-share-threads">@ Threads</a>
-<a href="https://www.linkedin.com/sharing/share-offsite/?url=https://elencuadre.pages.dev/analisis/2026-12-14/dossier/" target="_blank" rel="noopener" class="ee-share-linkedin">in LinkedIn</a>
-<a href="https://t.me/share/url?url=https://elencuadre.pages.dev/analisis/2026-12-14/dossier/&text=Dossier:" target="_blank" rel="noopener" class="ee-share-telegram">✈ Telegram</a>
-</div>
-</div>
 <!-- EE_ENRICHED_END -->
+
+**Fuente:** [La noticia completa en El Confidencial](https://www.elconfidencial.com/espana/2026-12-14/catedral-cuenca-organo-belen-replica-medieval_4483599/)

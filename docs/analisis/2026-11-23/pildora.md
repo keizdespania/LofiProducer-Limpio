@@ -9,18 +9,6 @@ medio: OkDiario
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-11-23
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-guide">📄 Pildora</span>
-<strong>Publicado:</strong> 2026-11-23 &nbsp;·&nbsp; <strong>Tipo:</strong> Pildora
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 **Desmontando el truco del titular**
 
 El encabezado de OkDiario combina dos armas clásicas del sensacionalismo: la *ironía* y la *provocación*. Al presentar la frase «Sé que lo hace **pro bono**» como una cita de Felipe González, el medio transforma una acusación política en una broma, pero lo hace con un objetivo muy concreto: desviar la atención del contenido real del debate y convertirlo en un espectáculo.

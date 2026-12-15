@@ -19,3 +19,5 @@ Según informa *OkDiario*, la Confederación Nacional del Transporte (CNT) y la 
 El Gobierno, por su parte, ha manifestado que está “abierto al diálogo” pero que cualquier cambio requiere un estudio exhaustivo del impacto fiscal. *OkDiario* señala que la medida podría suponer un coste adicional de varios cientos de millones de euros al presupuesto, un dato que complica la decisión en un contexto de déficit público. Además, la posible paralización de la cadena de suministro justo antes de la Navidad podría generar escasez de productos básicos y elevar los precios al consumidor.
 
 Este conflicto importa porque la movilidad de mercancías es esencial para la economía española, y una huelga en la temporada más crítica del año podría desestabilizar tanto a empresas como a consumidores, poniendo a prueba la capacidad del Gobierno para mediar entre los derechos laborales y la necesidad de garantizar el abastecimiento durante las fiestas.
+
+**Fuente:** [La noticia completa en OkDiario](https://okdiario.com/economia/sindicatos-amenazan-dos-huelgas-navidad-si-gobierno-no-anticipa-jubilacion-transportistas-21396086)

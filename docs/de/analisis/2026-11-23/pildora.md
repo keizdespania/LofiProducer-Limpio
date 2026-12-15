@@ -1,4 +1,5 @@
 ---
+robots: noindex, nofollow
 title: "Píldora: Felipe González tira de ironía para acusar a Bono de apoyar a Sánchez en…"
 date: 2026-11-23
 description: "El titular pretende hacer de la acusación una broma, sugiriendo que el acusado actúa sin costo alguno y sin seriedad"

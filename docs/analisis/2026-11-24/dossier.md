@@ -9,18 +9,6 @@ medio: NYT World
 ---
 
 <!-- EE_ENRICHED_START -->
-<div class="ee-post">
-<div class="ee-breadcrumbs">
-<a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-11-24
-</div>
-<div class="ee-post-meta">
-<span class="holo-badge badge-dossier">📁 Dossier Ejecutivo</span>
-<strong>Publicado:</strong> 2026-11-24 &nbsp;·&nbsp; <strong>Tipo:</strong> Dossier Ejecutivo
-</div>
-<div class="ee-post-layout">
-<div class="ee-post-content">
-
-<div class="ee-adsense-slot"></div>
 **Resumen ejecutivo** *(≈150 palabras)*  
 
 - **Hecho central:** La cantante iraní **Mahsa Amini Jafari** fue azotada con **74 latigazos** por autoridades religiosas el 22 de noviembre de 2026, tras presentarse en el escenario sin hijab durante un concierto clandestino en Teherán.  
@@ -116,22 +104,6 @@ Mantente alerta a estos indicadores; su evolución definirá si el caso se convi
 **Cierre** *(≈100 palabras)*  
 
 Este dossier te brinda una visión completa y contrastada del caso Mahsa Amini Jafari, desde los hechos verificables hasta los indicadores que marcarán el futuro inmediato. Para seguir profundizando, accede a nuestro análisis completo y a la línea de tiempo interactiva en **[El Encuadre – Análisis](/analisis/2026-11-24/)**. Mantente informado y comparte la información con tu red; la presión colectiva es la mejor herramienta contra la impunidad.
-</div>
-<aside class="ee-post-toc">
-<h4>En este análisis</h4>
-<ul>
-<li><a href="#qué-ha-pasado">¿Qué ha pasado?</a></li>
-<li><a href="#quién-lo-cuenta-y-cómo">¿Quién lo cuenta y cómo?</a></li>
-<li><a href="#los-datos-que-importan">Los datos que importan</a></li>
-<li><a href="#qué-vigilar-los-próximos-días">Qué vigilar los próximos días</a></li>
-</ul>
-</aside>
-</div>
-<div class="ee-share">
-<a href="https://twitter.com/intent/tweet?text=Dossier: Cantante iraní recibe 74 latigazos por actuar sin hijab&url=https://elencuadre.pages.dev/analisis/2026-11-24/dossier/" target="_blank" rel="noopener" class="ee-share-x">𝕏 Compartir</a>
-<a href="https://threads.net/intent/post?text=Dossier: Cantante iraní recibe 74 latigazos por actuar sin hijab+https://elencuadre.pages.dev/analisis/2026-11-24/dossier/" target="_blank" rel="noopener" class="ee-share-threads">@ Threads</a>
-<a href="https://www.linkedin.com/sharing/share-offsite/?url=https://elencuadre.pages.dev/analisis/2026-11-24/dossier/" target="_blank" rel="noopener" class="ee-share-linkedin">in LinkedIn</a>
-<a href="https://t.me/share/url?url=https://elencuadre.pages.dev/analisis/2026-11-24/dossier/&text=Dossier: Cantante iraní recibe 74 latigazos por actuar sin hijab" target="_blank" rel="noopener" class="ee-share-telegram">✈ Telegram</a>
-</div>
-</div>
 <!-- EE_ENRICHED_END -->
+
+**Fuente:** [La noticia completa en NYT World](https://elencuadre.pages.dev/analisis/2026-11-24/)
