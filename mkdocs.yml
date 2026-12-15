@@ -42,8 +42,8 @@ theme:
     - announce.dismiss
 
 nav:
-  - Analisis:
-    - Indice: analisis/index.md
+  - Análisis:
+    - Índice: analisis/index.md
     - "Sánchez actúa al revés de lo que pide Feijóo sobre Gibraltar": analisis/2026-12-15/index.md
     - "Dossier: Sánchez actúa al revés de lo que pide Feijóo sobre ": analisis/2026-12-15/dossier.md
     - "El ángulo: Sánchez actúa al revés de lo que pide Feijóo sobr": analisis/2026-12-15/angulo.md
@@ -136,14 +136,7 @@ nav:
     - "Dossier completo del dia": analisis/2026-10-31-mediano-dossier.md
 
   - Inicio: index.md
-  - Análisis:
-    - Índice completo: analisis/index.md
-    - Edición 2026-11-23: analisis/2026-11-23/index.md
-    - Dossier 2026-11-23: analisis/2026-11-23/dossier.md
-    - Ángulo 2026-11-23: analisis/2026-11-23/angulo.md
-    - Píldora 2026-11-23: analisis/2026-11-23/pildora.md
-    - Edición 2026-11-22: analisis/2026-11-22/index.md
-    - Edición 2026-11-21: analisis/2026-11-21/index.md
+
   - Podcast: podcast/index.md
   - Glosario: glosario.md
   - Método: sobre.md
@@ -151,6 +144,7 @@ nav:
 
 hooks:
   - hooks/copy_media.py
+  - hooks/og_image.py
 
 plugins:
   - search:
