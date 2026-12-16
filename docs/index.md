@@ -8,27 +8,58 @@ hide:
 
 <section class="ee-hero-dia">
   <div class="ee-hero-badge">HOY EN EL ENCUADRE</div>
-  <img src="/media/imagenes/post_2026-12-15_largo_1.png" alt="La autopsia: Sánchez hace lo contrario de lo que pide Feijóo sobre Gibraltar" class="ee-hero-img" loading="eager">
-  <h1 class="ee-hero-titulo"><a href="/analisis/2026-12-15/">La autopsia: Sánchez hace lo contrario de lo que pide Feijóo sobre Gibraltar</a></h1>
-  <p class="ee-hero-desc">El PPE bloqueó el intento de aprobar el tratado UE-Gibraltar en la Eurocámara. Qué pasó, qué omite el titular y quién gana.</p>
-  <a href="/analisis/2026-12-15/" class="btn-hero">Leer análisis completo →</a>
+  <img src="/media/imagenes/post_2026-12-16_largo_1.png" alt="La autopsia: El BOE publica el decreto de subida de las pensiones" class="ee-hero-img" loading="eager">
+  <h1 class="ee-hero-titulo"><a href="/analisis/2026-12-16/">La autopsia: El BOE publica el decreto de subida de las pensiones</a></h1>
+  <p class="ee-hero-desc">Las pensiones contributivas y de clases pasivas suben un 3,5% para 2027, y las no contributivas y las...</p>
+  <a href="/analisis/2026-12-16/" class="btn-hero">Leer análisis completo →</a>
 </section>
 
 <div class="ee-adsense-slot" id="adsense-home-top" data-slot="home-top"></div>
 <section class="ee-ticker">
   <div class="ee-ticker-titulo">ÚLTIMA HORA</div>
   <ul class="ee-ticker-lista">
-<li><a href="/analisis/2026-12-15/dossier/"><span class="ee-ticker-num">01</span> Dossier Gibraltar: pruebas, cronología y cifras de la votación</a></li>
-<li><a href="/analisis/2026-12-15/angulo/"><span class="ee-ticker-num">02</span> El ángulo Gibraltar: quién gana con el aplazamiento del tratado</a></li>
-<li><a href="/analisis/2026-12-15/pildora/"><span class="ee-ticker-num">03</span> Píldora Gibraltar: el truco de la urgencia en 90 segundos</a></li>
+<li><a href="/analisis/2026-12-16/dossier/"><span class="ee-ticker-num">01</span> Pruebas y cronología: El BOE publica el decreto de subida</a></li>
+<li><a href="/analisis/2026-12-16/angulo/"><span class="ee-ticker-num">02</span> Quién gana: La Fiscalía Europea pide levantar la inmunidad de Buxadé</a></li>
+<li><a href="/analisis/2026-12-16/pildora/"><span class="ee-ticker-num">03</span> Detector de trucos: emoción antes que dato</a></li>
   </ul>
 </section>
-<section class=ee-ticker><div class=ee-ticker-titulo>NOTICIAS DE HOY</div><ul class=ee-ticker-lista><li><a href="/noticias/2026-12-15/001-la-inflaci-n-en-c-rdoba-se-modera-por-la-bajada-de/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-15_001.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>La inflación en Córdoba se modera por la bajada de los combustibles pero sigue alta por los precios de la vivienda</span></a></li><li><a href="/noticias/2026-12-15/002-marta-varela-la-periodista-que-cubr-a-a-feij-o-y/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-15_002.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>Marta Varela, la periodista que cubría a Feijóo y ahora prepara su aterrizaje en la Moncloa</span></a></li><li><a href="/noticias/2026-12-15/003-el-constitucional-suspende-las-ayudas-al-cine-de-c/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-15_003.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>El Constitucional suspende las ayudas al cine de Castilla y León impugnadas por el Gobierno</span></a></li><li><a href="/noticias/2026-12-15/004-rueda-asegura-que-est-n-en-construcci-n-las-4-80/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-15_004.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>Rueda asegura que están «en construcción» las 4.800 viviendas públicas prometidas</span></a></li><li><a href="/noticias/2026-12-15/005-how-gadi-eisenkot-navigated-intrigue-and-deception/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-15_005.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>Cómo Gadi Eisenkot superó la intriga y el engaño para convertirse en primer ministro de Israel</span></a></li><li><a href="/noticias/2026-12-15/006-los-bancos-bloquean-miles-de-tarjetas-tras-el-cibe/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-15_006.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>Los bancos bloquean miles de tarjetas tras el ciberataque del Black Friday para evitar un bum del fraude</span></a></li><li><a href="/noticias/2026-12-15/007-nuek-indra-sufre-un-ciberataque-en-su-plataforma/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-15_007.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>Nuek (Indra) sufre un ciberataque en su plataforma de pagos que afecta a varios de sus clientes</span></a></li><li><a href="/noticias/2026-12-15/008-ya-es-oficial-y-est-confirmado-por-el-boe-la-tab/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-15_008.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>Ya es oficial y está confirmado por el BOE: la tabla de las subidas de las pensiones a partir del 1 de enero de 2027</span></a></li></ul></section>
+<section class=ee-ticker><div class=ee-ticker-titulo>NOTICIAS DE HOY</div><ul class=ee-ticker-lista><li><a href="/noticias/2026-12-16/001-la-justicia-sentencia-la-guerra-sucia-del-pp-para-sabotear-l/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-16_001.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>La Justicia sentencia la guerra sucia del PP para sabotear la investigación de su mayor</span></a></li><li><a href="/noticias/2026-12-16/002-eisenkot-to-finalize-israel-s-position-on-gaza-stabilization/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-16_002.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>Eisenkot to finalize Israel’s position on Gaza stabilization force ahead of Trump</span></a></li><li><a href="/noticias/2026-12-16/003-vox-califica-de-paripe-la-reunion-con-el-pp-sobre-los-presup/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-16_003.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>Vox califica de \&quot;paripé\&quot; la reunión con el PP sobre los Presupuestos después</span></a></li><li><a href="/noticias/2026-12-16/004-frenazo-en-la-compraventa-de-viviendas-en-canarias-que-regis/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-16_004.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>Frenazo en la compraventa de viviendas en Canarias, que registra una caída de un 20,8%</span></a></li><li><a href="/noticias/2026-12-16/005-espana-se-suma-a-la-compra-conjunta-de-la-otan-de-misiles-pa/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-16_005.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>España se suma a la compra conjunta de la OTAN de misiles Patriot junto a Alemania</span></a></li><li><a href="/noticias/2026-12-16/006-el-mayor-intercambio-de-prisioneros-entre-rusia-y-ucrania-te/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-16_006.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>El mayor intercambio de prisioneros entre Rusia y Ucrania termina con una reunión</span></a></li><li><a href="/noticias/2026-12-16/007-rajoy-asegura-respetar-la-sentencia-de-la-operacion-kitchen/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-16_007.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>Rajoy asegura \&quot;respetar\&quot; la sentencia de la 'operación Kitchen'</span></a></li><li><a href="/noticias/2026-12-16/008-senador-saavedra-ps-por-renuncia-de-juan-luis-castro-creo-qu/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-16_008.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>Senador Saavedra (PS) por renuncia de Juan Luis Castro: “Creo que se estiró demasiado”</span></a></li></ul></section>
 
 <div class="ee-main-layout">
 
   <div class="ee-main-col">
-    <h2 class="ee-section-title">Edición 2026-12-15 · análisis</h2>
+    <h2 class="ee-section-title">Edición 2026-12-16 · análisis</h2>
+    <div class="holo-grid">
+  <a class="holo-card" href="/analisis/2026-12-16/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-16_largo_1.png" alt="La autopsia: El BOE publica el decreto de subida de las pensiones" loading="lazy" >
+    <h3>La autopsia: El BOE publica el decreto de subida de las pensiones</h3>
+    <p>Las pensiones contributivas y de clases pasivas suben un 3,5% para 2027, y las no contributivas y las...</p>
+    <div class="holo-meta"><span>2026-12-16</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-16/dossier/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    <img src="/media/imagenes/post_2026-12-16_dossier_1.png" alt="Pruebas y cronología: El BOE publica el decreto de subida" loading="lazy" >
+    <h3>Pruebas y cronología: El BOE publica el decreto de subida</h3>
+    <p>Lo que dicen y lo que consta en el tema del día, con fuente enlazada y lo que aún no sabemos.</p>
+    <div class="holo-meta"><span>2026-12-16</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-16/angulo/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    <img src="/media/imagenes/post_2026-12-16_mediano_1.png" alt="Quién gana: La Fiscalía Europea pide levantar la inmunidad de Buxadé" loading="lazy" >
+    <h3>Quién gana: La Fiscalía Europea pide levantar la inmunidad de Buxadé</h3>
+    <p>El segundo tema del día mirado por incentivos: quién gana si te lo crees y qué dato falta.</p>
+    <div class="holo-meta"><span>2026-12-16</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-16/pildora/" data-category="pildora">
+    <div class="holo-badge badge-guide">Píldora del Día</div>
+    <img src="/media/imagenes/post_2026-12-16_pildora_1.png" alt="Detector de trucos: emoción antes que dato" loading="lazy" >
+    <h3>Detector de trucos: emoción antes que dato</h3>
+    <p>Una técnica de manipulación en menos de un minuto: cómo funciona y cómo detectarla mañana.</p>
+    <div class="holo-meta"><span>2026-12-16</span></div>
+  </a>
+    </div>
+    <h2 class="ee-section-title">Más análisis</h2>
     <div class="holo-grid">
   <a class="holo-card" href="/analisis/2026-12-15/" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
@@ -37,30 +68,6 @@ hide:
     <p>El PPE bloqueó el intento de aprobar el tratado UE-Gibraltar en la Eurocámara. Qué pasó, qué omite el titular y quién gana.</p>
     <div class="holo-meta"><span>2026-12-15</span></div>
   </a>
-  <a class="holo-card" href="/analisis/2026-12-15/dossier/" data-category="dossier">
-    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
-    <img src="/media/imagenes/post_2026-12-15_dossier_1.png" alt="Dossier Gibraltar: pruebas, cronología y cifras de la votación" loading="lazy" >
-    <h3>Dossier Gibraltar: pruebas, cronología y cifras de la votación</h3>
-    <p>Cronología y datos verificables del bloqueo del tratado UE-Gibraltar en la Eurocámara.</p>
-    <div class="holo-meta"><span>2026-12-15</span></div>
-  </a>
-  <a class="holo-card" href="/analisis/2026-12-15/angulo/" data-category="angulo">
-    <div class="holo-badge badge-guide">Ángulo del Día</div>
-    <img src="/media/imagenes/post_2026-12-15_mediano_1.png" alt="El ángulo Gibraltar: quién gana con el aplazamiento del tratado" loading="lazy" >
-    <h3>El ángulo Gibraltar: quién gana con el aplazamiento del tratado</h3>
-    <p>El aplazamiento conserva el debate en el Congreso y el veto español. A quién beneficia.</p>
-    <div class="holo-meta"><span>2026-12-15</span></div>
-  </a>
-  <a class="holo-card" href="/analisis/2026-12-15/pildora/" data-category="pildora">
-    <div class="holo-badge badge-guide">Píldora del Día</div>
-    <img src="/media/imagenes/post_2026-12-15_pildora_1.png" alt="Píldora Gibraltar: el truco de la urgencia en 90 segundos" loading="lazy" >
-    <h3>Píldora Gibraltar: el truco de la urgencia en 90 segundos</h3>
-    <p>Cómo la palabra «in extremis» convierte un trámite parlamentario en indignación inmediata.</p>
-    <div class="holo-meta"><span>2026-12-15</span></div>
-  </a>
-    </div>
-    <h2 class="ee-section-title">Más análisis</h2>
-    <div class="holo-grid">
   <a class="holo-card" href="/analisis/2026-12-14/" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
     <img src="/media/imagenes/post_2026-12-14_largo_1.png" alt="La catedral de España donde volverá a sonar el órgano de Belén enterrado en 1244" loading="lazy" >
@@ -96,17 +103,10 @@ hide:
     <p>El titular pretende hacer de la acusación una broma, sugiriendo que el acusado actúa sin costo alguno y sin seriedad</p>
     <div class="holo-meta"><span>2026-11-23</span></div>
   </a>
-  <a class="holo-card" href="/analisis/2026-11-22/" data-category="diario">
-    <div class="holo-badge badge-new">Análisis del Día</div>
-    
-    <h3>Pedro Sánchez vuelve a Andalucía para activar el voto tras la polémica del baile en Sevilla</h3>
-    <p>Análisis de 1800 palabras sobre la visita de Pedro Sánchez a Andalucía, la crítica mediática al baile en Sevilla y el uso de priming y framing negativo en la campaña electoral.</p>
-    <div class="holo-meta"><span>2026-11-22</span></div>
-  </a>
     </div>
     <div class="ee-adsense-slot" id="adsense-home-bottom" data-slot="home-bottom"></div>
     <p style="text-align:center;margin-top:2em;">
-      <a href="/analisis/" class="btn-hero">Ver los 90 análisis →</a>
+      <a href="/analisis/" class="btn-hero">Ver los 94 análisis →</a>
     </p>
   </div>
 
@@ -120,18 +120,18 @@ hide:
     <div class="ee-side-card">
       <h3>Últimos</h3>
       <ul class="ee-side-list">
+<li><a href="/analisis/2026-12-16/">La autopsia: El BOE publica el decreto de subida de las pensiones</a> <span class="ee-side-date">2026-12-16</span></li>
+<li><a href="/analisis/2026-12-16/dossier/">Pruebas y cronología: El BOE publica el decreto de subida</a> <span class="ee-side-date">2026-12-16</span></li>
+<li><a href="/analisis/2026-12-16/angulo/">Quién gana: La Fiscalía Europea pide levantar la inmunidad de Buxadé</a> <span class="ee-side-date">2026-12-16</span></li>
+<li><a href="/analisis/2026-12-16/pildora/">Detector de trucos: emoción antes que dato</a> <span class="ee-side-date">2026-12-16</span></li>
 <li><a href="/analisis/2026-12-15/">La autopsia: Sánchez hace lo contrario de lo que pide Feijóo sobre Gibraltar</a> <span class="ee-side-date">2026-12-15</span></li>
-<li><a href="/analisis/2026-12-15/dossier/">Dossier Gibraltar: pruebas, cronología y cifras de la votación</a> <span class="ee-side-date">2026-12-15</span></li>
-<li><a href="/analisis/2026-12-15/angulo/">El ángulo Gibraltar: quién gana con el aplazamiento del tratado</a> <span class="ee-side-date">2026-12-15</span></li>
-<li><a href="/analisis/2026-12-15/pildora/">Píldora Gibraltar: el truco de la urgencia en 90 segundos</a> <span class="ee-side-date">2026-12-15</span></li>
-<li><a href="/analisis/2026-12-14/">La catedral de España donde volverá a sonar el órgano de Belén enterrado</a> <span class="ee-side-date">2026-12-14</span></li>
       </ul>
     </div>
 
     <div class="ee-side-card ee-side-stats">
       <h3>El Encuadre en cifras</h3>
-      <p><strong>90</strong> análisis publicados</p>
-      <p><strong>2026-12-15</strong> último publicado</p>
+      <p><strong>94</strong> análisis publicados</p>
+      <p><strong>2026-12-16</strong> último publicado</p>
     </div>
   </aside>
 

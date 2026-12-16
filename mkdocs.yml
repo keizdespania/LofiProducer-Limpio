@@ -44,8 +44,13 @@ theme:
 nav:
 
 
+
   - Análisis:
     - Índice: analisis/index.md
+    - "La autopsia: El BOE publica el decreto de subida de las pensiones": analisis/2026-12-16/index.md
+    - "Pruebas y cronología: El BOE publica el decreto de subida": analisis/2026-12-16/dossier.md
+    - "Quién gana: La Fiscalía Europea pide levantar la inmunidad de Buxadé": analisis/2026-12-16/angulo.md
+    - "Detector de trucos: emoción antes que dato": analisis/2026-12-16/pildora.md
     - "La autopsia: Sánchez hace lo contrario de lo que pide Feijóo": analisis/2026-12-15/index.md
     - "Dossier Gibraltar: pruebas, cronología y cifras de la votación": analisis/2026-12-15/dossier.md
     - "El ángulo Gibraltar: quién gana con el aplazamiento del tratado": analisis/2026-12-15/angulo.md

@@ -5,19 +5,47 @@ hide:
 
 <div class="holo-hero">
 <h1>El Archivo del Anti-Medio</h1>
-<p>Todo nuestro arsenal. 90 análisis publicados. Sin filtros, con enlaces verificables.</p>
+<p>Todo nuestro arsenal. 94 análisis publicados. Sin filtros, con enlaces verificables.</p>
 </div>
 
 <div class="holo-filters">
-  <button class="holo-filter-btn active" data-filter="all">Todos (90)</button>
-  <button class="holo-filter-btn" data-filter="diario">Diarios (29)</button>
-  <button class="holo-filter-btn" data-filter="dossier">Dossiers (27)</button>
-  <button class="holo-filter-btn" data-filter="angulo">Ángulos (28)</button>
-  <button class="holo-filter-btn" data-filter="pildora">Píldoras (6)</button>
+  <button class="holo-filter-btn active" data-filter="all">Todos (94)</button>
+  <button class="holo-filter-btn" data-filter="diario">Diarios (30)</button>
+  <button class="holo-filter-btn" data-filter="dossier">Dossiers (28)</button>
+  <button class="holo-filter-btn" data-filter="angulo">Ángulos (29)</button>
+  <button class="holo-filter-btn" data-filter="pildora">Píldoras (7)</button>
 </div>
 
 <div class="ee-adsense-slot" id="adsense-index-top" data-slot="index-top"></div>
 <div class="holo-grid" id="archivo-grid">
+  <a class="holo-card" href="/analisis/2026-12-16/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-16_largo_1.png" alt="La autopsia: El BOE publica el decreto de subida de las pensiones" loading="lazy" >
+    <h3>La autopsia: El BOE publica el decreto de subida de las pensiones</h3>
+    <p>Las pensiones contributivas y de clases pasivas suben un 3,5% para 2027, y las no contributivas y las...</p>
+    <div class="holo-meta"><span>2026-12-16</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-16/dossier/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    <img src="/media/imagenes/post_2026-12-16_dossier_1.png" alt="Pruebas y cronología: El BOE publica el decreto de subida" loading="lazy" >
+    <h3>Pruebas y cronología: El BOE publica el decreto de subida</h3>
+    <p>Lo que dicen y lo que consta en el tema del día, con fuente enlazada y lo que aún no sabemos.</p>
+    <div class="holo-meta"><span>2026-12-16</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-16/angulo/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    <img src="/media/imagenes/post_2026-12-16_mediano_1.png" alt="Quién gana: La Fiscalía Europea pide levantar la inmunidad de Buxadé" loading="lazy" >
+    <h3>Quién gana: La Fiscalía Europea pide levantar la inmunidad de Buxadé</h3>
+    <p>El segundo tema del día mirado por incentivos: quién gana si te lo crees y qué dato falta.</p>
+    <div class="holo-meta"><span>2026-12-16</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-16/pildora/" data-category="pildora">
+    <div class="holo-badge badge-guide">Píldora del Día</div>
+    <img src="/media/imagenes/post_2026-12-16_pildora_1.png" alt="Detector de trucos: emoción antes que dato" loading="lazy" >
+    <h3>Detector de trucos: emoción antes que dato</h3>
+    <p>Una técnica de manipulación en menos de un minuto: cómo funciona y cómo detectarla mañana.</p>
+    <div class="holo-meta"><span>2026-12-16</span></div>
+  </a>
   <a class="holo-card" href="/analisis/2026-12-15/" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
     <img src="/media/imagenes/post_2026-12-15_largo_1.png" alt="La autopsia: Sánchez hace lo contrario de lo que pide Feijóo sobre Gibraltar" loading="lazy" >
