@@ -13,7 +13,7 @@ fuente_url: https://www.elmundo.es/espana/2026/12/16/6b227712e9cf4aaf198b45a6.ht
 medio: "El Mundo"
 ---
 
-![Rajoy asegura \](/media/imagenes/noticia_2026-12-16_007.png)
+![Rajoy operación Kitchen](/media/imagenes/noticia_2026-12-16_007.png)
 <!-- ee-short:8dLUDZUcgFw -->
 <div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/8dLUDZUcgFw" title="Rajoy: te lo venden así… mira la letra pequeña #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 <p style="text-align:center"><a href="https://youtube.com/shorts/8dLUDZUcgFw">Ver el Short en YouTube</a></p>

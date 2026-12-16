@@ -13,7 +13,7 @@ fuente_url: https://eldiariocantabria.publico.es/cantabria/politica/vox-califica
 medio: "El Diario de Cantabria"
 ---
 
-![Vox califica de \](/media/imagenes/noticia_2026-12-16_003.png)
+![Vox y PP Presupuestos](/media/imagenes/noticia_2026-12-16_003.png)
 Según El Diario de Cantabria, La portavoz del partido de extrema derecha, Leticia Díaz, critica la falta de disponibilidad de los 'populares', que.
 
 La noticia añade que 'Entiendo que no esperan sorpresas de aquí al día 22 por parte del PP', ha manifestado Díaz este.
