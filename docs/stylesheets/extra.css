@@ -149,3 +149,7 @@ article .md-typeset p, .md-content__inner>p{font-size:1.06rem;line-height:1.75}
 .ee-footer-cookies{background:none;border:none;padding:0;font:inherit;color:#f4f1e8;cursor:pointer;text-decoration:underline}
 .ee-footer-cookies:hover{color:var(--ee-yellow)}
 @media (max-width:40rem){.ee-cookie-btn{flex:1 1 100%}.ee-cookie-save{flex:1 1 100%}}
+
+/* Redes footer (parte Mala 2026-12-16) */
+.ee-soc-ico{display:inline-block;min-width:1.5em;text-align:center;color:var(--ee-yellow);font-weight:900}
+.ee-footer-col li{margin:.35rem 0}

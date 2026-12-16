@@ -42,7 +42,7 @@ hide:
     <div style="background: rgba(0,0,0,0.5); padding: 10px; border-radius: 6px; font-family: monospace; color: var(--holo-cyan); font-size: 0.85em; margin-bottom: 1rem; text-align: center; border: 1px solid rgba(0, 240, 255, 0.2);">
       @SomosElEncuadre
     </div>
-    <a href="https://youtube.com/@somoselencuadre.oficial" target="_blank" rel="noopener" class="md-button md-button--primary" style="width: 100%; text-align: center; display: block;">Abrir Canal</a>
+    <a href="https://www.youtube.com/@SomosElEncuadre" target="_blank" rel="noopener" class="md-button md-button--primary" style="width: 100%; text-align: center; display: block;">Abrir Canal</a>
   </div>
 
   <!-- TikTok -->
@@ -51,9 +51,9 @@ hide:
     <h3>TikTok</h3>
     <p style="margin-bottom: 1rem;">El resumen definitivo. En menos de 60 segundos destapamos la técnica que usaron los medios hoy.</p>
     <div style="background: rgba(0,0,0,0.5); padding: 10px; border-radius: 6px; font-family: monospace; color: var(--holo-cyan); font-size: 0.85em; margin-bottom: 1rem; text-align: center; border: 1px solid rgba(0, 240, 255, 0.2);">
-      @somoselencuadre
+      @somos.el.encuadre
     </div>
-    <a href="https://tiktok.com/@somoselencuadre" target="_blank" rel="noopener" class="md-button md-button--primary" style="width: 100%; text-align: center; display: block;">Abrir TikTok</a>
+    <a href="https://www.tiktok.com/@somos.el.encuadre" target="_blank" rel="noopener" class="md-button md-button--primary" style="width: 100%; text-align: center; display: block;">Abrir TikTok</a>
   </div>
 
   <!-- X / Twitter -->
