@@ -1,5 +1,5 @@
 ---
-title: "España se suma a la compra conjunta de la OTAN de misiles Patriot junto a Alemania"
+title: "España se suma a la compra conjunta de la OTAN de misiles Patriot junto a Alemania, Países Bajos y Suecia"
 date: 2026-12-16
 description: "Participa en un contrato de 2.420 millones de euros para adquirir interceptores de defensa aérea"
 tags: [encuadre, medios, noticia]

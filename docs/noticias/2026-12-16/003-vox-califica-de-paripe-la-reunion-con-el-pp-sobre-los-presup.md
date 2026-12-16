@@ -1,5 +1,5 @@
 ---
-title: "Vox califica de \"paripé\" la reunión con el PP sobre los Presupuestos después"
+title: "Vox califica de \"paripé\" la reunión con el PP sobre los Presupuestos después de que el Gobierno rechace retirar dinero a sindicatos, patronal y partidos"
 date: 2026-12-16
 description: "La portavoz del partido de extrema derecha, Leticia Díaz, critica la falta de disponibilidad de los 'populares'."
 tags: [encuadre, medios, noticia]

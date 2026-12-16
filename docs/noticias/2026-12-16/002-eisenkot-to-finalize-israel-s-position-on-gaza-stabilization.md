@@ -1,5 +1,5 @@
 ---
-title: "Eisenkot to finalize Israel’s position on Gaza stabilization force ahead of Trump"
+title: "Eisenkot to finalize Israel’s position on Gaza stabilization force ahead of Trump meeting"
 date: 2026-12-16
 description: "Israel's most-read English news website and best-selling English newspaper bringing breaking news, world news & middle east news."
 tags: [encuadre, medios, noticia]

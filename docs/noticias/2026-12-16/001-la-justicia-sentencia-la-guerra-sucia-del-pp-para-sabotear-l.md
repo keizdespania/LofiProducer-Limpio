@@ -1,5 +1,5 @@
 ---
-title: "La Justicia sentencia la guerra sucia del PP para sabotear la investigación de su mayor"
+title: "La Justicia sentencia la guerra sucia del PP para sabotear la investigación de su mayor caso de corrupción"
 date: 2026-12-16
 description: "El fallo que condena a Jorge Fernández Díaz por dirigir la operación Kitchen constituye un epílogo para el Gobierno de su amigo, Mariano Rajoy."
 tags: [encuadre, medios, noticia]

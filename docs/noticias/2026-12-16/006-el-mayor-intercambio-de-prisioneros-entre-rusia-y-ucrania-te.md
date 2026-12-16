@@ -1,5 +1,5 @@
 ---
-title: "El mayor intercambio de prisioneros entre Rusia y Ucrania termina con una reunión"
+title: "El mayor intercambio de prisioneros entre Rusia y Ucrania termina con una reunión trilateral con Estados Unidos en Bielorrusia"
 date: 2026-12-16
 description: "Moscú y Kiev canjean 3.400 soldados con la mediación de Washington, que ha enviado a una delegación a supervisar la operación | Cadena SER"
 tags: [encuadre, medios, noticia]

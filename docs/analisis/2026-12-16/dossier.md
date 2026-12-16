@@ -1,5 +1,5 @@
 ---
-title: "Pruebas y cronología: El BOE publica el decreto de subida"
+title: "Pruebas y cronología: El BOE publica el decreto de subida de las pensiones"
 date: 2026-12-16
 description: "Lo que dicen y lo que consta en el tema del día, con fuente enlazada y lo que aún no sabemos."
 tags: [encuadre, medios, dossier]
@@ -25,24 +25,24 @@ medio: "Europa Press"
 
 ## La noticia en corto
 
-Según Europa Press, Las pensiones contributivas y de clases pasivas suben un 3,5% para 2027, y las no contributivas y las.
+Según Europa Press, las pensiones contributivas y de clases pasivas suben un 3,5% para 2027, y las mínimas y no contributivas, entre un 8,8% y un 14,2%.
 
 La noticia añade que no obstante, al ser un Real Decreto-ley, debe pasar por la Diputación Permanente del Congreso para su convalidación.
 
 También consta que en principio, está previsto que se vote el próximo día 22.
 
-Y además esta subida del 3,5% es fruto de la fórmula de revalorización recogida en la Ley de reforma de.
+Y además, esta subida del 3,5% es fruto de la fórmula de revalorización recogida en la Ley de reforma de las pensiones, que toma como referencia el IPC interanual promedio de doce meses.
 
 Fuente completa: [la noticia completa en Europa Press](https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html).
 
 ## Hechos que constan
 
-- Según Europa Press: Las pensiones contributivas y de clases pasivas suben un 3,5% para 2027, y las no contributivas y las...
+- Según Europa Press: las pensiones contributivas y de clases pasivas suben un 3,5% para 2027, y las mínimas y no contributivas, entre un 8,8% y un 14,2%.
 - Según Europa Press: No obstante, al ser un Real Decreto-ley, debe pasar por la Diputación Permanente del Congreso para su convalidación.
 - Según Europa Press: En principio, está previsto que se vote el próximo día 22.
-- Según Europa Press: Esta subida del 3,5% es fruto de la fórmula de revalorización recogida en la Ley de reforma de
-- Según Europa Press: La revalorización de las pensiones, aprobada ayer por el Gobierno en funciones en Consejo de Ministros, beneficiará a
-- Según Europa Press: El incremento de las pensiones contributivas beneficiará a casi 9,6 millones de personas -4,82 millones de ellos, hombres
+- Según Europa Press: esta subida del 3,5% es fruto de la fórmula de revalorización recogida en la Ley de reforma de las pensiones, con el IPC interanual promedio de doce meses como referencia.
+- Según Europa Press: la revalorización beneficiará a cerca de 12,8 millones de pensiones y prestaciones.
+- Según Europa Press: el incremento de las pensiones contributivas beneficiará a casi 9,6 millones de personas.
 
 ## Lo que dicen
 
@@ -72,8 +72,8 @@ Fuente completa: [la noticia completa en Europa Press](https://www.europapress.e
 
 <div class="ee-share">
 <a href="https://twitter.com/intent/tweet?text=Pruebas%20y%20cronolog%C3%ADa%3A%20El%20BOE%20publica%20el%20decreto%20de%20subida&url=https%3A//elencuadre.pages.dev/analisis/2026-12-16/dossier/" target="_blank" rel="noopener" class="ee-share-x">𝕏 Compartir</a>
-<a href="https://threads.net/intent/post?text=Pruebas y cronología: El BOE publica el decreto de subida+https://elencuadre.pages.dev/analisis/2026-12-16/dossier/" target="_blank" rel="noopener" class="ee-share-threads">@ Threads</a>
+<a href="https://threads.net/intent/post?text=Pruebas y cronología: El BOE publica el decreto de subida de las pensiones+https://elencuadre.pages.dev/analisis/2026-12-16/dossier/" target="_blank" rel="noopener" class="ee-share-threads">@ Threads</a>
 <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://elencuadre.pages.dev/analisis/2026-12-16/dossier/" target="_blank" rel="noopener" class="ee-share-linkedin">in LinkedIn</a>
-<a href="https://t.me/share/url?url=https://elencuadre.pages.dev/analisis/2026-12-16/dossier/&text=Pruebas y cronología: El BOE publica el decreto de subida" target="_blank" rel="noopener" class="ee-share-telegram">✈ Telegram</a>
+<a href="https://t.me/share/url?url=https://elencuadre.pages.dev/analisis/2026-12-16/dossier/&text=Pruebas y cronología: El BOE publica el decreto de subida de las pensiones" target="_blank" rel="noopener" class="ee-share-telegram">✈ Telegram</a>
 </div>
 <!-- EE_ENRICHED_END -->

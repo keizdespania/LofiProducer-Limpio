@@ -1,7 +1,7 @@
 ---
 title: "La autopsia: El BOE publica el decreto de subida de las pensiones"
 date: 2026-12-16
-description: "Las pensiones contributivas y de clases pasivas suben un 3,5% para 2027, y las no contributivas y las..."
+description: "Las pensiones contributivas y de clases pasivas suben un 3,5% para 2027; las mínimas y no contributivas, entre un 8,8% y un 14,2%."
 tags: [encuadre, medios, analisis]
 tipo: analisis
 formato: "historia completa con veredicto: que consta, metodo con nomb"
@@ -25,13 +25,13 @@ medio: "Europa Press"
 
 ## Lo que ha pasado
 
-Según Europa Press, Las pensiones contributivas y de clases pasivas suben un 3,5% para 2027, y las no contributivas y las.
+Según Europa Press, las pensiones contributivas y de clases pasivas suben un 3,5% para 2027, y las mínimas y no contributivas, entre un 8,8% y un 14,2%.
 
 La noticia añade que no obstante, al ser un Real Decreto-ley, debe pasar por la Diputación Permanente del Congreso para su convalidación.
 
 También consta que en principio, está previsto que se vote el próximo día 22.
 
-Y además esta subida del 3,5% es fruto de la fórmula de revalorización recogida en la Ley de reforma de.
+Y además, esta subida del 3,5% es fruto de la fórmula de revalorización recogida en la Ley de reforma de las pensiones, que toma como referencia el IPC interanual promedio de doce meses.
 
 La frase que lo resume, en cita breve atribuida: «niños de la guerra» (declaración recogida por la fuente, según Europa Press).
 
