@@ -1,12 +1,20 @@
-/* GA4 Somos El Encuadre G-ZJ0FN2SWBL — solo tras consentimiento (ee-cookies=all).
-   Eventos: post_read, source_click, telegram_click, video_click, cross_click,
-   share_click, social_click. Dimensiones: post_format, content_section,
-   source_name, destination. Ver docs: GUIA_MAESTRA_DOC.md / ANALYTICS. */
+/* GA4 Somos El Encuadre G-ZJ0FN2SWBL — Consent Mode v2.
+   consent-elencuadre.js carga antes: consent default todo denied y,
+   si hay decisión guardada, consent update. Este fichero solo carga
+   gtag.js si la analítica está concedida; si se revoca, consent update
+   denied (vía consent-elencuadre.js) + ga-disable + deja de enviar.
+   Eventos: post_read, source_click, telegram_click, video_click,
+   cross_click, share_click, social_click. Dimensiones: post_format,
+   content_section, source_name, destination. */
 (function () {
   'use strict';
   var MID = 'G-ZJ0FN2SWBL';
   var loaded = false, readSent = false;
 
+  function analyticsGranted() {
+    var p = window.eeConsent && window.eeConsent.get();
+    return !!(p && p.analytics);
+  }
   function section() {
     var p = location.pathname;
     if (p === '/' || p === '/index.html') return 'home';
@@ -28,17 +36,21 @@
              page_path: location.pathname };
   }
   function send(name, params) {
-    if (!loaded || typeof window.gtag !== 'function') return;
+    if (!loaded || !analyticsGranted() || typeof window.gtag !== 'function') return;
     var p = base(); if (params) for (var k in params) p[k] = params[k];
     window.gtag('event', name, p);
   }
   function load() {
-    if (loaded) return; loaded = true;
+    if (loaded || !analyticsGranted()) return;
+    loaded = true;
+    window['ga-disable-' + MID] = false;
     window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { window.dataLayer.push(arguments); };
-    window.gtag('consent', 'default', {
-      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
-      analytics_storage: 'granted' });
+    if (typeof window.gtag !== 'function') {
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('consent', 'default', {
+        ad_storage: 'denied', ad_user_data: 'denied',
+        ad_personalization: 'denied', analytics_storage: 'denied' });
+    }
     window.gtag('js', new Date());
     window.gtag('config', MID, { anonymize_ip: true, send_page_view: true });
     var s = document.createElement('script'); s.async = true;
@@ -61,10 +73,12 @@
       }
     }, 30000);
   }
+  document.addEventListener('ee-consent-change', function (e) {
+    if (e.detail && e.detail.analytics) load();
+    else window['ga-disable-' + MID] = true;
+  });
   document.addEventListener('click', function (e) {
-    var accept = e.target.closest && e.target.closest('#ee-cookie-accept');
-    if (accept) { setTimeout(load, 0); return; }
-    if (!loaded) return;
+    if (!loaded || !analyticsGranted()) return;
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
     var href = a.href || '', host = '';
@@ -84,7 +98,5 @@
                                     link_text: (a.textContent || '').trim().slice(0, 80) });
   }, true);
 
-  try {
-    if (localStorage.getItem('ee-cookies') === 'all') load();
-  } catch (_) {}
+  if (analyticsGranted()) load();
 })();
