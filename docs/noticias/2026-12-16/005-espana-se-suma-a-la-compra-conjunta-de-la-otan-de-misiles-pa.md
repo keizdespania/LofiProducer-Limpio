@@ -13,6 +13,7 @@ fuente_url: https://www.abc.es/espana/espana-suma-compra-conjunta-otan-misiles-p
 medio: "ABC"
 ---
 
+![España se suma a la compra conjunta de la OTAN de misiles Patriot junto a Alemania, Países Bajos y Suecia](/media/imagenes/noticia_2026-12-16_005.png)
 Según ABC, Participa en un contrato de 2.420 millones de euros para adquirir interceptores de defensa aérea.
 
 La noticia añade que la OTAN anunció este martes un contrato de 2.420 millones de euros para la adquisición de misiles Patriot.

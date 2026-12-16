@@ -13,6 +13,7 @@ fuente_url: https://www.latercera.com/politica/noticia/senador-saavedra-ps-por-r
 medio: "La Tercera"
 ---
 
+![Senador Saavedra (PS) por renuncia de Juan Luis Castro: “Creo que se estiró demasiado”](/media/imagenes/noticia_2026-12-16_008.png)
 Según La Tercera, El senador además añadió que 'hay tragos amargos que se tienen que tomar rapidito.
 
 La noticia añade que el senador del Partido Socialista, Gastón Saavedra, se refirió a la renuncia de Juan Luis Castro a la.

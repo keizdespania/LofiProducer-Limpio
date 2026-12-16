@@ -13,6 +13,7 @@ fuente_url: https://www.europapress.es/economia/laboral-00346/noticia-boe-public
 medio: "Europa Press"
 ---
 
+![La autopsia: El BOE publica el decreto de subida de las pensiones](/media/imagenes/post_2026-12-16_largo_1.png)
 <!-- EE_ENRICHED_START -->
 <div class="ee-breadcrumbs">
 <a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-12-16

@@ -13,6 +13,7 @@ fuente_url: https://www.abc.es/espana/canarias/frenazo-compraventa-viviendas-can
 medio: "ABC"
 ---
 
+![Frenazo en la compraventa de viviendas en Canarias, que registra una caída de un 20,8%](/media/imagenes/noticia_2026-12-16_004.png)
 <!-- ee-short:hK_dr_-YVus -->
 <div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/hK_dr_-YVus" title="Vivienda: te lo venden así… mira la letra pequeña #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 <p style="text-align:center"><a href="https://youtube.com/shorts/hK_dr_-YVus">Ver el Short en YouTube</a></p>

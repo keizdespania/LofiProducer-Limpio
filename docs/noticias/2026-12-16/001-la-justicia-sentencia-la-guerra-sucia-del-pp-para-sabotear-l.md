@@ -13,6 +13,7 @@ fuente_url: https://www.eldiario.es/politica/justicia-sentencia-guerra-sucia-pp-
 medio: "eldiario.es"
 ---
 
+![La Justicia sentencia la guerra sucia del PP para sabotear la investigación de su mayor caso de corrupción](/media/imagenes/noticia_2026-12-16_001.png)
 <!-- ee-short:Uw_tzS3r7BU -->
 <div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/Uw_tzS3r7BU" title="Lo que el titular de Rajoy no te cuenta #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 <p style="text-align:center"><a href="https://youtube.com/shorts/Uw_tzS3r7BU">Ver el Short en YouTube</a></p>

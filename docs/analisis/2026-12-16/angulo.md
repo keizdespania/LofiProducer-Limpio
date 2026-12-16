@@ -13,6 +13,7 @@ fuente_url: https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.ht
 medio: "El Mundo"
 ---
 
+![Quién gana: La Fiscalía Europea pide levantar la inmunidad de Buxadé](/media/imagenes/post_2026-12-16_mediano_1.png)
 <!-- EE_ENRICHED_START -->
 <div class="ee-breadcrumbs">
 <a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-12-16

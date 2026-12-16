@@ -13,6 +13,7 @@ fuente_url: https://www.jpost.com/israel-news/politics-and-diplomacy/article-918
 medio: "Jerusalem Post"
 ---
 
+![Eisenkot to finalize Israel’s position on Gaza stabilization force ahead of Trump meeting](/media/imagenes/noticia_2026-12-16_002.png)
 Según Jerusalem Post, Israel's most-read English news website and best-selling English newspaper bringing breaking news, world news & middle east news.
 
 La noticia añade que prime Minister Gadi Eisenkot is expected to finalize Israel’s position on the deployment of the International Stabilization Force.

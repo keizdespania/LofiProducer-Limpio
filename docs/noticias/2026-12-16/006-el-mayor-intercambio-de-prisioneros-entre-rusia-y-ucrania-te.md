@@ -13,6 +13,7 @@ fuente_url: https://cadenaser.com/nacional/2026/12/16/el-mayor-intercambio-de-pr
 medio: "Cadena SER"
 ---
 
+![El mayor intercambio de prisioneros entre Rusia y Ucrania termina con una reunión trilateral con Estados Unidos en Bielorrusia](/media/imagenes/noticia_2026-12-16_006.png)
 Según Cadena SER, Moscú y Kiev canjean 3.400 soldados con la mediación de Washington, que ha enviado a una delegación a.
 
 La noticia añade que según la agencia de noticias RBC-Ucrania, los estadounidenses se reunirán con una delegación rusa y otra ucraniana cerca.
