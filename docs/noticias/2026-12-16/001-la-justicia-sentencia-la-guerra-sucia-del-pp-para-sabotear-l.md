@@ -13,6 +13,10 @@ fuente_url: https://www.eldiario.es/politica/justicia-sentencia-guerra-sucia-pp-
 medio: "eldiario.es"
 ---
 
+<!-- ee-short:Uw_tzS3r7BU -->
+<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/Uw_tzS3r7BU" title="Lo que el titular de Rajoy no te cuenta #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p style="text-align:center"><a href="https://youtube.com/shorts/Uw_tzS3r7BU">Ver el Short en YouTube</a></p>
+
 Según eldiario.es, El fallo que condena a Jorge Fernández Díaz por dirigir la operación Kitchen constituye un epílogo para el.
 
 La noticia añade que la Audiencia Nacional acaba de declarar probado que hubo una operación parapolicial para sabotear el caso de la.

@@ -13,6 +13,10 @@ fuente_url: https://www.elconfidencial.com/espana/aragon/2026-12-11/aragon-inver
 medio: "El Confidencial"
 ---
 
+<!-- ee-short:1RpP9vMllYc -->
+<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/1RpP9vMllYc" title="Detector de trucos: emoción antes que dato #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p style="text-align:center"><a href="https://youtube.com/shorts/1RpP9vMllYc">Ver el Short en YouTube</a></p>
+
 <!-- EE_ENRICHED_START -->
 <div class="ee-breadcrumbs">
 <a href="/">Inicio</a><span>›</span><a href="/analisis/">Análisis</a><span>›</span>2026-12-16

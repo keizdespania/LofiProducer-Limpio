@@ -13,6 +13,10 @@ fuente_url: https://www.elmundo.es/espana/2026/12/16/6b227712e9cf4aaf198b45a6.ht
 medio: "El Mundo"
 ---
 
+<!-- ee-short:8dLUDZUcgFw -->
+<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/8dLUDZUcgFw" title="Rajoy: te lo venden así… mira la letra pequeña #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p style="text-align:center"><a href="https://youtube.com/shorts/8dLUDZUcgFw">Ver el Short en YouTube</a></p>
+
 Según El Mundo, El ex presidente del PP Mariano Rajoy ha asegurado &quot;respetar&quot; la sentencia que condena a 70 años de.
 
 La noticia añade que subraya que el procedimiento 'no ha terminado' porque la Justicia aún debe dirimir los recursos que presentarán los.

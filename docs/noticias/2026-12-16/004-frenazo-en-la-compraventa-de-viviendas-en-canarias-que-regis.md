@@ -13,6 +13,10 @@ fuente_url: https://www.abc.es/espana/canarias/frenazo-compraventa-viviendas-can
 medio: "ABC"
 ---
 
+<!-- ee-short:hK_dr_-YVus -->
+<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/hK_dr_-YVus" title="Vivienda: te lo venden así… mira la letra pequeña #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p style="text-align:center"><a href="https://youtube.com/shorts/hK_dr_-YVus">Ver el Short en YouTube</a></p>
+
 Según ABC, El descenso en el archipiélago mantiene las cifras a nivel nacional, con una caída de un 22%, incluso.
 
 La noticia añade que la evolución de la compraventa de viviendas en Canarias en octubre ha empeorado al descender un 20,8% respecto.
