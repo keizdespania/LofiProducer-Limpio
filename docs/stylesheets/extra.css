@@ -219,3 +219,39 @@ article .md-typeset p, .md-content__inner>p{font-size:1.06rem;line-height:1.75}
 .holo-filter-btn[data-filter="angulo"].active{background:#16a34a;border-color:#16a34a;color:#fff}
 .holo-filter-btn[data-filter="dossier"].active{background:#38bdf8;border-color:#38bdf8;color:#082f49}
 .holo-filter-btn[data-filter="pildora"].active{background:#e10600;border-color:#e10600;color:#fff}
+
+/* Modo oscuro legible (2026-12-16, pedido Keiz): letras y enlaces
+   blancos. Antes redes/configurar cookies heredaban negro o amarillo
+   de Material y no se veían sobre el fondo oscuro. */
+[data-md-color-scheme="slate"] body,
+[data-md-color-scheme="slate"] .md-typeset,
+[data-md-color-scheme="slate"] .md-typeset h1,
+[data-md-color-scheme="slate"] .md-typeset h2,
+[data-md-color-scheme="slate"] .md-typeset h3,
+[data-md-color-scheme="slate"] .md-typeset a,
+[data-md-color-scheme="slate"] .ee-redes-cross,
+[data-md-color-scheme="slate"] .ee-redes-cross a,
+[data-md-color-scheme="slate"] .ee-share a,
+[data-md-color-scheme="slate"] .ee-share button{color:#fff!important}
+[data-md-color-scheme="slate"] .md-typeset a,
+[data-md-color-scheme="slate"] .ee-redes-cross a{text-decoration:underline;text-underline-offset:3px}
+[data-md-color-scheme="slate"] .md-typeset a:hover,
+[data-md-color-scheme="slate"] .ee-redes-cross a:hover{color:#fff!important;text-decoration-thickness:2px}
+/* Footer siempre negro: todo blanco en claro y oscuro. */
+.ee-footer,.ee-footer p,.ee-footer li,.ee-footer h4,
+.ee-footer a,.ee-footer .ee-soc-ico,
+.ee-footer button.ee-footer-cookies{color:#fff!important}
+.ee-footer a:hover,.ee-footer button.ee-footer-cookies:hover{color:#fff!important;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+/* Excepciones: fondo amarillo/color = letra oscura legible. */
+[data-md-color-scheme="slate"] .btn-hero,
+[data-md-color-scheme="slate"] .ee-hero-badge,
+[data-md-color-scheme="slate"] .holo-badge{color:#0a0a0b!important}
+[data-md-color-scheme="slate"] .holo-card[data-category="angulo"] .holo-badge,
+[data-md-color-scheme="slate"] .holo-card[data-category="pildora"] .holo-badge{color:#fff!important}
+[data-md-color-scheme="slate"] .holo-card[data-category="dossier"] .holo-badge{color:#082f49!important}
+[data-md-color-scheme="slate"] .holo-filter-btn.active{color:#0a0a0b!important}
+[data-md-color-scheme="slate"] .holo-filter-btn[data-filter="angulo"].active,
+[data-md-color-scheme="slate"] .holo-filter-btn[data-filter="pildora"].active{color:#fff!important}
+[data-md-color-scheme="slate"] .holo-filter-btn[data-filter="dossier"].active{color:#082f49!important}
+.ee-footer a.btn-hero{color:#0a0a0b!important}
+.ee-footer a.btn-hero:hover{color:#fff!important;background:transparent}
