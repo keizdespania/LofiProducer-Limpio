@@ -153,3 +153,54 @@ article .md-typeset p, .md-content__inner>p{font-size:1.06rem;line-height:1.75}
 /* Redes footer (parte Mala 2026-12-16) */
 .ee-soc-ico{display:inline-block;min-width:1.5em;text-align:center;color:var(--ee-yellow);font-weight:900}
 .ee-footer-col li{margin:.35rem 0}
+
+/* ===== Archivo análisis + header/menú móvil (fix 2026-12-16) =====
+   Clases ee-logo/ee-ticker-header/ee-drawer/ee-footer-grid/ee-redes-cross
+   existían en el HTML sin CSS: solapes en header y footer sin rejilla.
+   Y .holo-card no era columna: al filtrar pasaba a flex en fila. */
+.ee-logo{display:flex;align-items:center;gap:.45rem;width:auto;padding:.2rem .4rem}
+.ee-logo-icon{color:var(--ee-yellow);font-size:1.25rem;line-height:1}
+.ee-logo-text{font-family:Anton,Archivo,sans-serif;font-size:1.05rem;letter-spacing:.05em;color:#f4f1e8;white-space:nowrap}
+.ee-ticker-header{display:flex;align-items:center;gap:.4rem;margin-left:.6rem;font-family:Archivo,sans-serif;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.ee-ticker-header-label{color:var(--ee-red)}
+.ee-ticker-header-sep{color:#a8a49a}
+.ee-ticker-header-link{color:#f4f1e8;text-decoration:none}
+.ee-ticker-header-link:hover{color:var(--ee-yellow)}
+.ee-site-home-link{color:#f4f1e8;text-decoration:none}
+.ee-drawer-head{display:flex;align-items:center;gap:.45rem;padding:1rem 1rem .35rem}
+.ee-drawer-head .ee-logo-text{color:var(--ee-paper)}
+.ee-drawer-sub{padding:0 1rem .8rem;color:var(--ee-muted);font-size:.82rem;border-bottom:1px solid var(--ee-line)}
+.ee-drawer-cta{padding:.5rem 0 1.2rem}
+.md-content__inner:has(.holo-grid){max-width:72rem}
+.holo-grid{grid-template-columns:repeat(auto-fill,minmax(min(16rem,100%),1fr))}
+.holo-card{display:flex;flex-direction:column;min-width:0;text-decoration:none!important;color:var(--ee-paper)}
+.holo-card .holo-badge{align-self:flex-start;margin-bottom:.7rem}
+.badge-new{background:var(--ee-yellow)} .badge-pildora{background:var(--ee-red);color:#fff}
+.holo-card h3,.holo-card p{overflow-wrap:break-word}
+.holo-card p{margin:.2em 0 0}
+.holo-card .holo-meta{margin-top:auto;padding-top:.7rem}
+.holo-filter-btn{min-height:2.75rem;border-radius:0}
+.holo-filter-btn:focus-visible,#archivo-mas:focus-visible{outline:3px solid var(--ee-yellow);outline-offset:2px}
+.ee-redes-cross{border-top:1px solid var(--ee-line);margin-top:2rem;padding-top:1rem;font-size:.92rem;line-height:1.9;overflow-wrap:break-word}
+.ee-footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(13rem,100%),1fr));gap:1.6rem;max-width:72rem;margin:0 auto}
+.ee-footer-col h4{font-family:Archivo,sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:.82rem;color:var(--ee-yellow);margin:0 0 .7rem}
+.ee-footer-col ul{list-style:none;margin:0;padding:0}
+.ee-footer-col li{margin:.45rem 0}
+.ee-footer-col p{margin:.4rem 0;line-height:1.55}
+.ee-footer-bottom{max-width:72rem;margin:1.6rem auto 0;padding-top:1rem;border-top:1px solid #2a2a2e;font-size:.85rem}
+@media (max-width:60rem){
+  /* Header móvil: logo + hamburguesa + paleta. Fuera ticker y título
+     duplicado, que aplastaban el logo contra los iconos. */
+  .ee-ticker-header,.md-header__title{display:none}
+  .md-header__inner{gap:.15rem}
+  .md-header__option{margin-left:auto}
+  .ee-logo-text{font-size:.98rem}
+  /* Menú: la lista de Análisis (90) no debe enterrar el resto. */
+  .md-nav--primary .md-nav[data-md-level="1"]>.md-nav__list{max-height:46vh;overflow-y:auto;-webkit-overflow-scrolling:touch}
+  .holo-hero h1{font-size:clamp(1.7rem,9vw,2.4rem)!important}
+  /* Filtros táctiles: 3 por fila, el resto crece. Nada se sale. */
+  .holo-filters{gap:.45rem}
+  .holo-filter-btn{flex:1 1 30%;padding:.6em .3em;font-size:.68rem;letter-spacing:.04em;white-space:nowrap}
+  .holo-card{padding:.9rem}
+  #archivo-mas{width:100%;min-height:3rem}
+}

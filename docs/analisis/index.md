@@ -13,6 +13,7 @@ hide:
   <button class="holo-filter-btn" data-filter="diario">Diarios (29)</button>
   <button class="holo-filter-btn" data-filter="dossier">Dossiers (27)</button>
   <button class="holo-filter-btn" data-filter="angulo">Ángulos (28)</button>
+  <button class="holo-filter-btn" data-filter="pildora">Píldoras (6)</button>
 </div>
 
 <div class="ee-adsense-slot" id="adsense-index-top" data-slot="index-top"></div>
@@ -649,4 +650,3 @@ hide:
   </a>
 </div>
 <p style="text-align:center"><button class="btn-hero" id="archivo-mas" type="button">Mostrar más análisis</button></p>
-<script>(function(){var c=[].slice.call(document.querySelectorAll("#archivo-grid .holo-card")),n=24,b=document.getElementById("archivo-mas");function v(){c.forEach(function(x,i){x.style.display=i<n?"":"none"});if(b)b.style.display=n>=c.length?"none":""}if(b)b.onclick=function(){n+=24;v()};v()})();</script>

@@ -25,6 +25,6 @@ Puedes cambiar tu elección en cualquier momento desde el enlace **Configurar co
 
 ## Enlaces y servicios externos
 
-Si haces clic en enlaces externos o reproduces vídeos incrustados (YouTube, X, Telegram, GitHub o medios citados), aplicarán las políticas de privacidad y cookies de cada plataforma.
+Si haces clic en enlaces externos o reproduces vídeos incrustados (YouTube, X, Telegram o medios citados), aplicarán las políticas de privacidad y cookies de cada plataforma.
 
 Para cualquier consulta sobre el sitio, puedes usar la página de [Contacto](contacto.md).
