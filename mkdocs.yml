@@ -150,6 +150,7 @@ hooks:
   - hooks/og_image.py
   - hooks/seo_fix.py
   - hooks/qa_posts.py
+  - hooks/asset_version.py
 
 plugins:
   - search:

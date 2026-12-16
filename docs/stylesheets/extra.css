@@ -208,14 +208,14 @@ article .md-typeset p, .md-content__inner>p{font-size:1.06rem;line-height:1.75}
 /* Colores por formato en el índice (2026-12-16, pedido Keiz).
    Fijos en claro y oscuro: antes badge-dossier/badge-guide usaban
    variables que en modo claro daban fondo oscuro con letra negra. */
-.holo-card[data-category="diario"]{border-top-color:var(--ee-yellow)}
-.holo-card[data-category="diario"] .holo-badge{background:#ffd400;color:#0a0a0b}
-.holo-card[data-category="angulo"]{border-top-color:#16a34a}
-.holo-card[data-category="angulo"] .holo-badge{background:#16a34a;color:#fff}
-.holo-card[data-category="dossier"]{border-top-color:#38bdf8}
-.holo-card[data-category="dossier"] .holo-badge{background:#38bdf8;color:#082f49}
-.holo-card[data-category="pildora"]{border-top-color:#e10600}
-.holo-card[data-category="pildora"] .holo-badge{background:#e10600;color:#fff}
+.holo-card[data-category="diario"]{border-top:6px solid #ffd400!important}
+.holo-card[data-category="diario"] .holo-badge{background:#ffd400!important;color:#0a0a0b!important}
+.holo-card[data-category="angulo"]{border-top:6px solid #16a34a!important}
+.holo-card[data-category="angulo"] .holo-badge{background:#16a34a!important;color:#fff!important}
+.holo-card[data-category="dossier"]{border-top:6px solid #38bdf8!important}
+.holo-card[data-category="dossier"] .holo-badge{background:#38bdf8!important;color:#082f49!important}
+.holo-card[data-category="pildora"]{border-top:6px solid #e10600!important}
+.holo-card[data-category="pildora"] .holo-badge{background:#e10600!important;color:#fff!important}
 .holo-filter-btn[data-filter="angulo"].active{background:#16a34a;border-color:#16a34a;color:#fff}
 .holo-filter-btn[data-filter="dossier"].active{background:#38bdf8;border-color:#38bdf8;color:#082f49}
 .holo-filter-btn[data-filter="pildora"].active{background:#e10600;border-color:#e10600;color:#fff}

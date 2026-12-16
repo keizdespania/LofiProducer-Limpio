@@ -13,3 +13,6 @@
 
 /stylesheets/*
   Cache-Control: public, max-age=86400
+
+/javascripts/*
+  Cache-Control: public, max-age=86400
