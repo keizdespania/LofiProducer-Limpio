@@ -255,3 +255,13 @@ article .md-typeset p, .md-content__inner>p{font-size:1.06rem;line-height:1.75}
 [data-md-color-scheme="slate"] .holo-filter-btn[data-filter="dossier"].active{color:#082f49!important}
 .ee-footer a.btn-hero{color:#0a0a0b!important}
 .ee-footer a.btn-hero:hover{color:#fff!important;background:transparent}
+
+/* Boton Inicio siempre visible en header (Keiz 2026-12-17) */
+.ee-home-btn{flex:none;display:inline-flex;align-items:center;gap:.25rem;margin-left:.35rem;padding:.32rem .65rem;border-radius:999px;background:var(--ee-yellow,#ffd400);color:#0a0a0b!important;font-family:Archivo,sans-serif;font-size:.82rem;font-weight:800;letter-spacing:.02em;text-decoration:none;white-space:nowrap;line-height:1}
+.ee-home-btn:hover,.ee-home-btn:focus{background:#fff;color:#0a0a0b!important}
+@media (max-width:480px){
+  .ee-home-btn{font-size:.8rem;padding:.34rem .6rem;margin-left:.15rem}
+  .ee-logo{padding:.2rem .15rem}
+  .ee-logo-icon{display:none}
+  .ee-logo-text{font-size:.92rem}
+}
