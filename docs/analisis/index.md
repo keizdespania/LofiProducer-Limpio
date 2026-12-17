@@ -5,30 +5,58 @@ hide:
 
 <div class="holo-hero">
 <h1>El Archivo del Anti-Medio</h1>
-<p>Todo nuestro arsenal. 94 análisis publicados. Sin filtros, con enlaces verificables.</p>
+<p>Todo nuestro arsenal. 98 análisis publicados. Sin filtros, con enlaces verificables.</p>
 </div>
 
 <div class="holo-filters">
-  <button class="holo-filter-btn active" data-filter="all">Todos (94)</button>
-  <button class="holo-filter-btn" data-filter="diario">Diarios (30)</button>
-  <button class="holo-filter-btn" data-filter="dossier">Dossiers (28)</button>
-  <button class="holo-filter-btn" data-filter="angulo">Ángulos (29)</button>
-  <button class="holo-filter-btn" data-filter="pildora">Píldoras (7)</button>
+  <button class="holo-filter-btn active" data-filter="all">Todos (98)</button>
+  <button class="holo-filter-btn" data-filter="diario">Diarios (31)</button>
+  <button class="holo-filter-btn" data-filter="dossier">Dossiers (29)</button>
+  <button class="holo-filter-btn" data-filter="angulo">Ángulos (30)</button>
+  <button class="holo-filter-btn" data-filter="pildora">Píldoras (8)</button>
 </div>
 
 <div class="ee-adsense-slot" id="adsense-index-top" data-slot="index-top"></div>
 <div class="holo-grid" id="archivo-grid">
+  <a class="holo-card" href="/analisis/2026-12-17/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-17_largo_1.png" alt="La autopsia: 12 años y tres meses de cárcel y nadie pide perdón" loading="lazy" >
+    <h3>La autopsia: 12 años y tres meses de cárcel y nadie pide perdón</h3>
+    <p>La Audiencia Nacional condenó a la cúpula de Interior por Kitchen. Rajoy dice que respeta la sentencia y el PP cierra filas: ni perdón ni distancia.</p>
+    <div class="holo-meta"><span>2026-12-17</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-17/dossier/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    <img src="/media/imagenes/post_2026-12-17_dossier_1.png" alt="Dossier Kitchen: lo que la sentencia da por probado y lo que no dice" loading="lazy" >
+    <h3>Dossier Kitchen: lo que la sentencia da por probado y lo que no dice</h3>
+    <p>Fondos reservados, policías y un objetivo: Bárcenas. Esto consta según los medios; y esto otro, que Rajoy lo supiera, la sentencia no lo constata.</p>
+    <div class="holo-meta"><span>2026-12-17</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-17/angulo/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    <img src="/media/imagenes/post_2026-12-17_mediano_1.png" alt="El ángulo: Vox entra en Moncloa sin firmar nada" loading="lazy" >
+    <h3>El ángulo: Vox entra en Moncloa sin firmar nada</h3>
+    <p>Montserrat Lluís se sienta este jueves en el traspaso de poderes. Vox mira las alfombras, sale en la foto y no se compromete a entrar en el Gobierno.</p>
+    <div class="holo-meta"><span>2026-12-17</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-17/pildora/" data-category="pildora">
+    <div class="holo-badge badge-guide">Píldora del Día</div>
+    <img src="/media/imagenes/post_2026-12-17_pildora_1.png" alt="Detector de trucos: «respeto» como escudo" loading="lazy" >
+    <h3>Detector de trucos: «respeto» como escudo</h3>
+    <p>Rajoy respeta la sentencia de Kitchen, le parezca bien o mal. Respetar no es responder: es la palabra que cierra la conversación sin abrir ninguna.</p>
+    <div class="holo-meta"><span>2026-12-17</span></div>
+  </a>
   <a class="holo-card" href="/analisis/2026-12-16/" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
     <img src="/media/imagenes/post_2026-12-16_largo_1.png" alt="La autopsia: El BOE publica el decreto de subida de las pensiones" loading="lazy" >
     <h3>La autopsia: El BOE publica el decreto de subida de las pensiones</h3>
-    <p>Las pensiones contributivas y de clases pasivas suben un 3,5% para 2027, y las no contributivas y las...</p>
+    <p>Las pensiones contributivas y de clases pasivas suben un 3,5% para 2027; las mínimas y no contributivas, entre un 8,8% y un 14,2%.</p>
     <div class="holo-meta"><span>2026-12-16</span></div>
   </a>
   <a class="holo-card" href="/analisis/2026-12-16/dossier/" data-category="dossier">
     <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
-    <img src="/media/imagenes/post_2026-12-16_dossier_1.png" alt="Pruebas y cronología: El BOE publica el decreto de subida" loading="lazy" >
-    <h3>Pruebas y cronología: El BOE publica el decreto de subida</h3>
+    <img src="/media/imagenes/post_2026-12-16_dossier_1.png" alt="Pruebas y cronología: El BOE publica el decreto de subida de las pensiones" loading="lazy" >
+    <h3>Pruebas y cronología: El BOE publica el decreto de subida de las pensiones</h3>
     <p>Lo que dicen y lo que consta en el tema del día, con fuente enlazada y lo que aún no sabemos.</p>
     <div class="holo-meta"><span>2026-12-16</span></div>
   </a>
