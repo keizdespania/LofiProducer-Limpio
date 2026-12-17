@@ -10,6 +10,9 @@ medio: "El Mundo"
 ---
 
 ![La autopsia: 12 años y tres meses de cárcel y nadie pide perdón](/media/imagenes/post_2026-12-17_largo_1.png)
+<!-- ee-short:6-DE4DsA9kQ -->
+<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/6-DE4DsA9kQ" title="12 años de cárcel y nadie pide perdón #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p style="text-align:center"><a href="https://youtube.com/shorts/6-DE4DsA9kQ">Ver el Short en YouTube</a></p>
 
 ## Lo que ha pasado
 
