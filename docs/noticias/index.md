@@ -150,56 +150,48 @@ hide:
 <div class="holo-grid">
   <a class="holo-card" href="/noticias/2026-12-14/001-zeblaze-gtr-3-pro-el-reloj-inteligente-con-pantal/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-14_001.png" alt="Zeblaze GTR 3 Pro, el reloj inteligente con pantalla AMOLED y 8 días de autonomía que" loading="lazy" >
     <h3>Zeblaze GTR 3 Pro, el reloj inteligente con pantalla AMOLED y 8 días de autonomía que</h3>
     <p>Te venden chatarra china con la promesa de que parece un Apple Watch, aprovechando que no tienes dinero ni para un café decente.</p>
     <div class="holo-meta"><span>2026-12-14 · según OkDiario</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-12-14/002-s-nchez-y-feij-o-se-citan-en-moncloa-para-un-trasp/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-14_002.png" alt="Sánchez y Feijóo se citan en Moncloa para un traspaso de poderes marcado por los" loading="lazy" >
     <h3>Sánchez y Feijóo se citan en Moncloa para un traspaso de poderes marcado por los</h3>
     <p>Sánchez y Feijóo se citan en Moncloa para un traspaso de poderes marcado por los</p>
     <div class="holo-meta"><span>2026-12-14 · según eldiario.es</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-12-14/003-el-gobierno-en-funciones-aprobar-este-martes-la-s/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-14_003.png" alt="El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027" loading="lazy" >
     <h3>El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027</h3>
     <p>El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027</p>
     <div class="holo-meta"><span>2026-12-14 · según El Pais</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-12-14/004-la-extrema-derecha-de-afd-crece-en-las-encuestas-t/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-14_004.png" alt="La extrema derecha de AfD crece en las encuestas tras el nuevo gobierno de Siegmund en" loading="lazy" >
     <h3>La extrema derecha de AfD crece en las encuestas tras el nuevo gobierno de Siegmund en</h3>
     <p>La extrema derecha de AfD crece en las encuestas tras el nuevo gobierno de Siegmund en</p>
     <div class="holo-meta"><span>2026-12-14 · según ABC</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-12-14/005-china-earthquake-kills-61-as-rescuers-search-for-s/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-14_005.png" alt="China sufre un terremoto que deja 61 muertos mientras los rescatistas buscan" loading="lazy" >
     <h3>China sufre un terremoto que deja 61 muertos mientras los rescatistas buscan</h3>
     <p>China sufre un terremoto que deja 61 muertos mientras los rescatistas buscan</p>
     <div class="holo-meta"><span>2026-12-14 · según BBC World</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-12-14/006-los-sindicatos-amenazan-con-dos-huelgas-en-navidad/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-14_006.png" alt="Los sindicatos amenazan con dos huelgas en Navidad si el Gobierno no anticipa la" loading="lazy" >
     <h3>Los sindicatos amenazan con dos huelgas en Navidad si el Gobierno no anticipa la</h3>
     <p>Los sindicatos amenazan con dos huelgas en Navidad si el Gobierno no anticipa la</p>
     <div class="holo-meta"><span>2026-12-14 · según OkDiario</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-12-14/007-revolut-crear-500-empleos-en-su-nueva-sede-madril/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-14_007.png" alt="Revolut creará 500 empleos en su nueva sede madrileña y no descarta captar talento de" loading="lazy" >
     <h3>Revolut creará 500 empleos en su nueva sede madrileña y no descarta captar talento de</h3>
     <p>Revolut creará 500 empleos en su nueva sede madrileña y no descarta captar talento de</p>
     <div class="holo-meta"><span>2026-12-14 · según OkDiario</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-12-14/008-cu-nto-subir-n-las-pensiones-en-2027-as-quedan/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-14_008.png" alt="¿Cuánto subirán las pensiones en 2027? Así quedan las cuantías de jubilación, las" loading="lazy" >
     <h3>¿Cuánto subirán las pensiones en 2027? Así quedan las cuantías de jubilación, las</h3>
     <p>¿Cuánto subirán las pensiones en 2027? Así quedan las cuantías de jubilación, las</p>
     <div class="holo-meta"><span>2026-12-14 · según El Independiente</span></div>
@@ -210,49 +202,42 @@ hide:
 <div class="holo-grid">
   <a class="holo-card" href="/noticias/2026-12-03/001-la-uco-se-lanza-contra-s-nchez-por-alusiones-de-te/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-03_001.png" alt="La UCO se lanza contra Sánchez por alusiones de terceros, reuniones sin confirmar y la" loading="lazy" >
     <h3>La UCO se lanza contra Sánchez por alusiones de terceros, reuniones sin confirmar y la</h3>
     <p>La UCO parece estar lanzando una bomba de acusaciones sin pruebas, mientras el medio se deja llevar por la emoción y la narrativa de 'teoría del entorno'.</p>
     <div class="holo-meta"><span>2026-12-03 · según eldiario.es</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-12-03/002-el-socio-de-aldama-niega-irregularidades-en-la-lic/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-03_002.png" alt="El socio de Aldama niega irregularidades en la licencia de Villafuel y se desvincula" loading="lazy" >
     <h3>El socio de Aldama niega irregularidades en la licencia de Villafuel y se desvincula</h3>
     <p>¡Qué inesperado! El socio se lava las manos como si fuera una escoba, mientras el escándalo sigue allí, pero él, obviamente, no tiene nada que ver.</p>
     <div class="holo-meta"><span>2026-12-03 · según The Objective</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-12-03/003-la-guardia-civil-documenta-en-154-folios-22-episod/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-03_003.png" alt="La Guardia Civil documenta en 154 folios 22 episodios que indican que Sánchez dirigió" loading="lazy" >
     <h3>La Guardia Civil documenta en 154 folios 22 episodios que indican que Sánchez dirigió</h3>
     <p>¡Vaya, parece que el propio Sánchez se ha convertido en el chef de una mafia con receta de 22 platos, todo documentado en 154 páginas, como si fuera una novela</p>
     <div class="holo-meta"><span>2026-12-03 · según El Espanol</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-12-03/004-palma-elimina-el-pol-mico-y-peligroso-carril-bici/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-03_004.png" alt="Palma elimina el polémico y peligroso carril bici de Blanquerna habilitado por el PSOE" loading="lazy" >
     <h3>Palma elimina el polémico y peligroso carril bici de Blanquerna habilitado por el PSOE</h3>
     <p>Te están diciendo que el carril bici era una bomba de relojería que solo el PSOE sabía activar, y que su retirada es un acto heroico de salvación pública, no un</p>
     <div class="holo-meta"><span>2026-12-03 · según OkDiario</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-12-03/005-las-oma-tas-y-antonias-de-triana-vecinas-de-los/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-03_005.png" alt="Las 'Omaítas y Antonias' de Triana, vecinas de Los Morancos" loading="lazy" >
     <h3>Las 'Omaítas y Antonias' de Triana, vecinas de Los Morancos</h3>
     <p>La publicación sugiere que los habitantes de Triana llevan nombres de personajes de la infancia y se presentan como vecinos de un dúo cómico, insinuando que la</p>
     <div class="holo-meta"><span>2026-12-03 · según Canal Sur</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-12-03/006-can-ukraine-break-the-deadlock-at-the-front-these/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-03_006.png" alt="¿Puede Ucrania romper el estancamiento en el frente? Estos comandantes tienen un plan" loading="lazy" >
     <h3>¿Puede Ucrania romper el estancamiento en el frente? Estos comandantes tienen un plan</h3>
     <p>Ucrania está sangrando en el barro y sus generales recitan mantras de victoria para justificar la próxima remesa de armas mientras el frente sigue siendo una tu</p>
     <div class="holo-meta"><span>2026-12-03 · según NYT World</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-12-03/007-feij-o-y-abascal-se-re-nen-para-comenzar-las-negoc/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-03_007.png" alt="Feijóo y Abascal se reúnen para comenzar las negociaciones para formar gobierno" loading="lazy" >
     <h3>Feijóo y Abascal se reúnen para comenzar las negociaciones para formar gobierno</h3>
     <p>Feijóo y Abascal se reúnen para comenzar las negociaciones para formar gobierno</p>
     <div class="holo-meta"><span>2026-12-03 · según El Pais</span></div>
@@ -263,35 +248,30 @@ hide:
 <div class="holo-grid">
   <a class="holo-card" href="/noticias/2026-12-02/001-electrification-rte-r-affirme-le-r-le-central-du/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-02_001.png" alt="Electrification : RTE réaffirme le rôle central du nucléaire pour 2050… Macron ne peut" loading="lazy" >
     <h3>Electrification : RTE réaffirme le rôle central du nucléaire pour 2050… Macron ne peut</h3>
     <p>RTE dice que el nuclear es esencial para 2050 y Macron, como siempre, aplaude, porque claro, la energía nuclear es la respuesta a todos los problemas energético</p>
     <div class="holo-meta"><span>2026-12-02 · según Liberation</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-12-02/002-s-nchez-ofrecer-a-feij-o-un-equipo-de-transici-n/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-02_002.png" alt="Sánchez ofrecerá a Feijóo un equipo de transición ministerial para facilitar el" loading="lazy" >
     <h3>Sánchez ofrecerá a Feijóo un equipo de transición ministerial para facilitar el</h3>
     <p>Sánchez, en su gran generosidad, se ofrece a compartir su equipo de transición con Feijóo para que el nuevo gobierno pueda aterrizar sin problemas, como si fuer</p>
     <div class="holo-meta"><span>2026-12-02 · según eldiario.es</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-12-02/004-mueren-en-sant-boi-cuatro-j-venes-en-el-incendio-d/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-02_004.png" alt="Mueren en Sant Boi cuatro jóvenes en el incendio de un piso en el que vivían doce" loading="lazy" >
     <h3>Mueren en Sant Boi cuatro jóvenes en el incendio de un piso en el que vivían doce</h3>
     <p>¡Qué sorpresa! Otro trágico incendio, pero claro, los medios siempre nos recuerdan lo 'seguro' que es vivir en pisos abarrotados, como si fuera la novedad del a</p>
     <div class="holo-meta"><span>2026-12-02 · según La Vanguardia</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-12-02/005-a-mix-of-sorrow-anger-and-cheer-as-filipinos-watc/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-02_005.png" alt="Una mezcla de tristeza, ira y alegría mientras los filipinos siguen el juicio de Duterte" loading="lazy" >
     <h3>Una mezcla de tristeza, ira y alegría mientras los filipinos siguen el juicio de Duterte</h3>
     <p>Una mezcla de tristeza, ira y alegría mientras los filipinos siguen el juicio de Duterte</p>
     <div class="holo-meta"><span>2026-12-02 · según NYT World</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-12-02/006-reacciones-tras-las-elecciones-generales-29n-en-d/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-12-02_006.png" alt="Reacciones tras las elecciones generales 29N, en directo | José Félix Tezanos dimite" loading="lazy" >
     <h3>Reacciones tras las elecciones generales 29N, en directo | José Félix Tezanos dimite</h3>
     <p>Reacciones tras las elecciones generales 29N, en directo | José Félix Tezanos dimite</p>
     <div class="holo-meta"><span>2026-12-02 · según El Pais</span></div>
@@ -302,21 +282,18 @@ hide:
 <div class="holo-grid">
   <a class="holo-card" href="/noticias/2026-11-24/001-el-mentalista-anthony-blake-se-cuela-en-la-campa-a/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-24_001.png" alt="El mentalista Anthony Blake se cuela en la campaña del PP con un aplaudido vídeo sobre" loading="lazy" >
     <h3>El mentalista Anthony Blake se cuela en la campaña del PP con un aplaudido vídeo sobre</h3>
     <p>¡Qué gran trama de película! Un supuesto mentalista se infiltra en la campaña del PP y, como por arte de magia, intenta que el electorado olvide lo que ve, como</p>
     <div class="holo-meta"><span>2026-11-24 · según OkDiario</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-11-24/002-llega-el-apag-n-de-encuestas-qu-dice-el-promedi/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-24_002.png" alt="Llega el apagón de encuestas: ¿Qué dice el promedio con las últimas?" loading="lazy" >
     <h3>Llega el apagón de encuestas: ¿Qué dice el promedio con las últimas?</h3>
     <p>Os vamos a mostrar solo el promedio de las encuestas que nos conviene para no espantar a nuestros lectores de izquierda, mientras simulamos objetividad con la p</p>
     <div class="holo-meta"><span>2026-11-24 · según El Pais</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-11-24/003-el-gobierno-echa-el-resto-en-el-ltimo-consejo-de/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-24_003.png" alt="El Gobierno echa el resto en el último Consejo de Ministros antes de las elecciones con" loading="lazy" >
     <h3>El Gobierno echa el resto en el último Consejo de Ministros antes de las elecciones con</h3>
     <p>El Gobierno echa el resto en el último Consejo de Ministros antes de las elecciones con</p>
     <div class="holo-meta"><span>2026-11-24 · según eldiario.es</span></div>
@@ -327,42 +304,36 @@ hide:
 <div class="holo-grid">
   <a class="holo-card" href="/noticias/2026-11-23/001-s-nchez-agita-el-populismo-econ-mico-y-carga-contra-las/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-23_001.png" alt="Sánchez agita el populismo económico y carga contra las multinacionales, el Ibex y los" loading="lazy" >
     <h3>Sánchez agita el populismo económico y carga contra las multinacionales, el Ibex y los</h3>
     <p>Sánchez agita el populismo económico y carga contra las multinacionales, el Ibex y los</p>
     <div class="holo-meta"><span>2026-11-23 · según El Espanol</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-11-23/002-los-di-logos-clim-ticos-de-la-onu-m-s-extensos-de/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-23_002.png" alt="Los diálogos climáticos de la ONU más extensos de la historia terminan sin acuerdo, revelando profundas divisiones" loading="lazy" >
     <h3>Los diálogos climáticos de la ONU más extensos de la historia terminan sin acuerdo, revelando profundas divisiones</h3>
     <p>BBC enmarca la cumbre climática récord como un fracaso inevitable, destacando su duración y la falta de acuerdo por profundas divisiones.</p>
     <div class="holo-meta"><span>2026-11-23 · según BBC World</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-11-23/003-enorme-planeta-diminuta-estrella-el-descubrimien/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-23_003.png" alt="Enorme planeta, diminuta estrella: el descubrimiento cuestiona la visión tradicional de cómo se forman los gigantes." loading="lazy" >
     <h3>Enorme planeta, diminuta estrella: el descubrimiento cuestiona la visión tradicional de cómo se forman los gigantes.</h3>
     <p>Descubren un planeta enorme orbitando una estrella diminuta, pero el sensacionalismo encubre que el hallazgo no contradice la teoría de form</p>
     <div class="holo-meta"><span>2026-11-23 · según SCMP</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-11-23/004-rulo-y-la-contrabanda-anuncia-su-disco-m-s-ntimo-nac/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-23_004.png" alt="Rulo y la Contrabanda anuncia su disco más íntimo: «Nace de la máxima devastación»" loading="lazy" >
     <h3>Rulo y la Contrabanda anuncia su disco más íntimo: «Nace de la máxima devastación»</h3>
     <p>Rulo y la Contrabanda anuncia su disco más íntimo: «Nace de la máxima devastación»</p>
     <div class="holo-meta"><span>2026-11-23 · según Cadena Dial</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-11-23/005-cop31-qu-viene-despu-s-del-colapso-de-las-negoc/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-23_005.png" alt="COP31: ¿Qué viene después del colapso de las negociaciones climáticas de la ONU?" loading="lazy" >
     <h3>COP31: ¿Qué viene después del colapso de las negociaciones climáticas de la ONU?</h3>
     <p>Al Jazeera pinta la COP31 como un “colapso” climático, pero el mensaje real celebra avances pese al tono apocalíptico.</p>
     <div class="holo-meta"><span>2026-11-23 · según Al Jazeera</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-11-23/006-noticia/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-23_006.png" alt="006 noticia" loading="lazy" >
     <h3>006 noticia</h3>
     <p>Te venden la ansiedad de la última milla para que sientas que el destino de la nación depende de tu voto en un mapa de barras, mientras ellos ya saben quié</p>
     <div class="holo-meta"><span>2026-11-23 · según eldiario.es</span></div>
@@ -373,21 +344,18 @@ hide:
 <div class="holo-grid">
   <a class="holo-card" href="/noticias/2026-11-22/001-de-alejandro-sanz-a-antonio-orozco-las-canciones/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-22_001.png" alt="De Alejandro Sanz a Antonio Orozco: las canciones más propias del signo Sagitario" loading="lazy" >
     <h3>De Alejandro Sanz a Antonio Orozco: las canciones más propias del signo Sagitario</h3>
     <p></p>
     <div class="holo-meta"><span>2026-11-22</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-11-22/002-la-derecha-suma-mayor-a-absoluta-mientras-el-psoe/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-22_002.png" alt="La derecha suma mayoría absoluta mientras el PSOE se acerca al PP" loading="lazy" >
     <h3>La derecha suma mayoría absoluta mientras el PSOE se acerca al PP</h3>
     <p></p>
     <div class="holo-meta"><span>2026-11-22</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-11-22/003-se-ha-movido-el-voto-til-las-opciones-de-izquie/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-22_003.png" alt="¿Se ha movido el voto útil? Las opciones de izquierda y derecha en cada provincia con las últimas encuestas" loading="lazy" >
     <h3>¿Se ha movido el voto útil? Las opciones de izquierda y derecha en cada provincia con las últimas encuestas</h3>
     <p></p>
     <div class="holo-meta"><span>2026-11-22</span></div>
@@ -398,49 +366,42 @@ hide:
 <div class="holo-grid">
   <a class="holo-card" href="/noticias/2026-11-21/001-la-moviola-del-debate-feij-o-subraya-la-desgana/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-21_001.png" alt="La moviola del debate: Feijóo subraya &quot;la desgana y los silencios&quot; de Sánchez, y Sánchez &quot;la mala educación&quot; de Feijóo" loading="lazy" >
     <h3>La moviola del debate: Feijóo subraya &quot;la desgana y los silencios&quot; de Sánchez, y Sánchez &quot;la mala educación&quot; de Feijóo</h3>
     <p></p>
     <div class="holo-meta"><span>2026-11-21</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-11-21/002-california-s-coastal-communities-on-alert-as-bigge/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-21_002.png" alt="California’s coastal communities on alert as biggest waves in years hit state" loading="lazy" >
     <h3>California’s coastal communities on alert as biggest waves in years hit state</h3>
     <p></p>
     <div class="holo-meta"><span>2026-11-21</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-11-21/004-israeli-settlers-occupy-eight-palestinian-homes-in/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-21_004.png" alt="Israeli settlers occupy eight Palestinian homes in Jericho under Army escort" loading="lazy" >
     <h3>Israeli settlers occupy eight Palestinian homes in Jericho under Army escort</h3>
     <p></p>
     <div class="holo-meta"><span>2026-11-21</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-11-21/005-puente-conoc-a-el-pago-del-tratamiento-de-c-ncer-a/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-21_005.png" alt="Puente conocía el pago del tratamiento de cáncer a la exmujer de Ábalos" loading="lazy" >
     <h3>Puente conocía el pago del tratamiento de cáncer a la exmujer de Ábalos</h3>
     <p></p>
     <div class="holo-meta"><span>2026-11-21</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-11-21/006-los-momentazos-de-los40-music-awards-rosal-a-suma/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-21_006.png" alt="Los momentazos de Los40 Music Awards: Rosalía suma y sigue, la superestrella Olivia Dean, la euforia por Quevedo" loading="lazy" >
     <h3>Los momentazos de Los40 Music Awards: Rosalía suma y sigue, la superestrella Olivia Dean, la euforia por Quevedo o el mártir Guitarrica</h3>
     <p></p>
     <div class="holo-meta"><span>2026-11-21</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-11-21/007-ley-energia-renovable/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-21_007.png" alt="España aprueba la nueva Ley de Energía Renovable" loading="lazy" >
     <h3>España aprueba la nueva Ley de Energía Renovable</h3>
     <p></p>
     <div class="holo-meta"><span>2026-11-21</span></div>
   </a>
   <a class="holo-card" href="/noticias/2026-11-21/008-informe-pobreza-clima-bbc/" data-category="noticia">
     <div class="holo-badge badge-guide">Noticia</div>
-    <img src="/media/imagenes/noticia_2026-11-21_008.png" alt="Claves del informe sobre pobreza global y crisis climática" loading="lazy" >
     <h3>Claves del informe sobre pobreza global y crisis climática</h3>
     <p></p>
     <div class="holo-meta"><span>2026-11-21</span></div>
