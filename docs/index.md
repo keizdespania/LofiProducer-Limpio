@@ -14,6 +14,12 @@ hide:
   <a href="/analisis/2026-12-17/" class="btn-hero">Leer análisis completo →</a>
 </section>
 
+<!-- ee-short-portada:Do3tnl9Xs8E -->
+<section class="ee-short-portada" style="text-align:center;margin:1.2em auto;max-width:400px">
+<div style="position:relative;width:100%;max-width:315px;margin:0 auto;aspect-ratio:9/16"><iframe src="https://www.youtube.com/embed/Do3tnl9Xs8E" title="12 años de cárcel y nadie pide perdón #shorts" loading="lazy" frameborder="0" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div>
+<p style="margin:.5em 0 0"><a href="https://youtube.com/shorts/Do3tnl9Xs8E">Ver el Short en YouTube</a> · <a href="/analisis/2026-12-17/">Leer la autopsia</a></p>
+</section>
+
 <div class="ee-adsense-slot" id="adsense-home-top" data-slot="home-top"></div>
 <section class="ee-ticker">
   <div class="ee-ticker-titulo">ÚLTIMA HORA</div>
