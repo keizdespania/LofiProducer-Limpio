@@ -13,6 +13,9 @@ hide:
   <p class="ee-hero-desc">La Policía estuvo de nueve de la mañana a siete de la tarde en Bambú por tres contratos. Vox dice que era pedir dos papeles y que todo es persecución de Sánchez.</p>
   <a href="/analisis/2026-12-18/" class="btn-hero">Leer análisis completo →</a>
 </section>
+<!-- ee-short:NDoxWsu6rCo -->
+<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/NDoxWsu6rCo" title="¿10 horas de UDEF en Vox por 3 contratos? #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p style="text-align:center"><a href="https://youtube.com/shorts/NDoxWsu6rCo">Ver el Short en YouTube</a></p>
 
 <div class="ee-adsense-slot" id="adsense-home-top" data-slot="home-top"></div>
 <section class="ee-ticker">
