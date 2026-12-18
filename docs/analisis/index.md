@@ -5,19 +5,47 @@ hide:
 
 <div class="holo-hero">
 <h1>El Archivo del Anti-Medio</h1>
-<p>Todo nuestro arsenal. 98 análisis publicados. Sin filtros, con enlaces verificables.</p>
+<p>Todo nuestro arsenal. 102 análisis publicados. Sin filtros, con enlaces verificables.</p>
 </div>
 
 <div class="holo-filters">
-  <button class="holo-filter-btn active" data-filter="all">Todos (98)</button>
-  <button class="holo-filter-btn" data-filter="diario">Diarios (31)</button>
-  <button class="holo-filter-btn" data-filter="dossier">Dossiers (29)</button>
-  <button class="holo-filter-btn" data-filter="angulo">Ángulos (30)</button>
-  <button class="holo-filter-btn" data-filter="pildora">Píldoras (8)</button>
+  <button class="holo-filter-btn active" data-filter="all">Todos (102)</button>
+  <button class="holo-filter-btn" data-filter="diario">Diarios (32)</button>
+  <button class="holo-filter-btn" data-filter="dossier">Dossiers (30)</button>
+  <button class="holo-filter-btn" data-filter="angulo">Ángulos (31)</button>
+  <button class="holo-filter-btn" data-filter="pildora">Píldoras (9)</button>
 </div>
 
 <div class="ee-adsense-slot" id="adsense-index-top" data-slot="index-top"></div>
 <div class="holo-grid" id="archivo-grid">
+  <a class="holo-card" href="/analisis/2026-12-18/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-18_largo_1.png" alt="La autopsia: diez horas de UDEF en la sede de Vox y la respuesta fue «persecución»" loading="lazy" >
+    <h3>La autopsia: diez horas de UDEF en la sede de Vox y la respuesta fue «persecución»</h3>
+    <p>La Policía estuvo de nueve de la mañana a siete de la tarde en Bambú por tres contratos. Vox dice que era pedir dos papeles y que todo es persecución de Sánchez.</p>
+    <div class="holo-meta"><span>2026-12-18</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-18/dossier/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    <img src="/media/imagenes/post_2026-12-18_dossier_1.png" alt="Dossier Vox: tres contratos, dos aforados y el precedente de Le Pen" loading="lazy" >
+    <h3>Dossier Vox: tres contratos, dos aforados y el precedente de Le Pen</h3>
+    <p>Lo que consta: correos preservados sin abrir, un diputado que figura como asistente local y dice que es relación mercantil. Lo que no consta: que hubiera desvío.</p>
+    <div class="holo-meta"><span>2026-12-18</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-18/angulo/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    <img src="/media/imagenes/post_2026-12-18_mediano_1.png" alt="El ángulo: Puigdemont vuelve tras nueve años y se va el mismo día" loading="lazy" >
+    <h3>El ángulo: Puigdemont vuelve tras nueve años y se va el mismo día</h3>
+    <p>Primer pleno presencial desde 2017 y último de la legislatura: renuncia al escaño porque le conviene «más calle que escaño». La silla vacía también es un altavoz.</p>
+    <div class="holo-meta"><span>2026-12-18</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-18/pildora/" data-category="pildora">
+    <div class="holo-badge badge-guide">Píldora del Día</div>
+    <img src="/media/imagenes/post_2026-12-18_pildora_1.png" alt="Detector de trucos: «acatamos, pero no compartimos»" loading="lazy" >
+    <h3>Detector de trucos: «acatamos, pero no compartimos»</h3>
+    <p>El Gobierno sugiere el indulto al exfiscal general condenado: respeta la sentencia, cree en su inocencia y recuerda que Aznar y Rajoy indultaron a más de cien en funciones.</p>
+    <div class="holo-meta"><span>2026-12-18</span></div>
+  </a>
   <a class="holo-card" href="/analisis/2026-12-17/" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
     <img src="/media/imagenes/post_2026-12-17_largo_1.png" alt="La autopsia: 12 años y tres meses de cárcel y nadie pide perdón" loading="lazy" >

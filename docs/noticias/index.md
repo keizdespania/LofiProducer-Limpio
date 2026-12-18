@@ -5,7 +5,25 @@ hide:
 
 <div class="holo-hero">
 <h1>Noticias</h1>
-<p>Todas las noticias de El Encuadre, por fecha. 57 publicadas.</p>
+<p>Todas las noticias de El Encuadre, por fecha. 59 publicadas.</p>
+</div>
+
+<h2 class="ee-section-title">2026-12-18</h2>
+<div class="holo-grid">
+  <a class="holo-card" href="/noticias/2026-12-18/001-tres-detenidos-financiacion-alvise-180000/" data-category="noticia">
+    <div class="holo-badge badge-guide">Noticia</div>
+    <img src="/media/imagenes/noticia_2026-12-18_001.png" alt="Tres detenidos por la financiación de Alvise: 180.000 euros bajo sospecha" loading="lazy" >
+    <h3>Tres detenidos por la financiación de Alvise: 180.000 euros bajo sospecha</h3>
+    <p>Tres empresarios detenidos y un cuarto investigado por supuestas vías para ocultar el origen del dinero que llevó a Se Acabó la Fiesta a la Eurocámara. Quedaron en libertad.</p>
+    <div class="holo-meta"><span>2026-12-18 · según eldiario.es</span></div>
+  </a>
+  <a class="holo-card" href="/noticias/2026-12-18/002-ley-nietos-tipex-consulado-mexico/" data-category="noticia">
+    <div class="holo-badge badge-guide">Noticia</div>
+    <img src="/media/imagenes/noticia_2026-12-18_002.png" alt="Investigan si en México se corrigieron fechas con típex en la 'ley de nietos'" loading="lazy" >
+    <h3>Investigan si en México se corrigieron fechas con típex en la 'ley de nietos'</h3>
+    <p>El juez Pedraz abre causa por presunta prevaricación y falsedad: las denuncias hablan de formularios rehechos con fecha 22 de octubre de 2025 para colar solicitudes fuera de plazo.</p>
+    <div class="holo-meta"><span>2026-12-18 · según El Independiente</span></div>
+  </a>
 </div>
 
 <h2 class="ee-section-title">2026-12-17</h2>
