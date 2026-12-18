@@ -11,6 +11,10 @@ medio: "eldiario.es"
 
 ![La autopsia: diez horas de UDEF en la sede de Vox y la respuesta fue «persecución»](/media/imagenes/post_2026-12-18_largo_1.png)
 
+<!-- ee-short:NDoxWsu6rCo -->
+<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/NDoxWsu6rCo" title="¿10 horas de UDEF en Vox por 3 contratos? #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p style="text-align:center"><a href="https://youtube.com/shorts/NDoxWsu6rCo">Ver el Short en YouTube</a></p>
+
 ## Lo que ha pasado
 
 Según eldiario.es, agentes de la UDEF llegaron este jueves a las nueve de la mañana a la sede nacional de Vox, en la calle Bambú de Madrid, y no se marcharon hasta alrededor de las siete de la tarde. Diez horas dentro. Tenían autorización del juez de la Audiencia Nacional Ismael Moreno para volcar correos electrónicos de varias personas bajo sospecha y recabaron contratos y comunicaciones sobre el supuesto uso irregular de fondos europeos en la contratación de asesores de la delegación de Vox en la Eurocámara.
