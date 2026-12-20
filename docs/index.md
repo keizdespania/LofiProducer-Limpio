@@ -134,18 +134,18 @@ hide:
     <div class="ee-side-card">
       <h3>Últimos</h3>
       <ul class="ee-side-list">
-<li><a href="/analisis/2026-12-18/">La autopsia: diez horas de UDEF en la sede de Vox y la respuesta fue</a> <span class="ee-side-date">2026-12-18</span></li>
-<li><a href="/analisis/2026-12-18/dossier/">Dossier Vox: tres contratos, dos aforados y el precedente de Le Pen</a> <span class="ee-side-date">2026-12-18</span></li>
-<li><a href="/analisis/2026-12-18/angulo/">El ángulo: Puigdemont vuelve tras nueve años y se va el mismo día</a> <span class="ee-side-date">2026-12-18</span></li>
-<li><a href="/analisis/2026-12-18/pildora/">Detector de trucos: «acatamos, pero no compartimos»</a> <span class="ee-side-date">2026-12-18</span></li>
-<li><a href="/analisis/2026-12-17/">La autopsia: 12 años y tres meses de cárcel y nadie pide perdón</a> <span class="ee-side-date">2026-12-17</span></li>
+<li><a href="/analisis/2026-12-20/">La autopsia: pacto rápido para los sillones, lento para el programa</a> <span class="ee-side-date">2026-12-20</span></li>
+<li><a href="/analisis/2026-12-20/dossier/">Dossier: «prioridad nacional» contra la Constitución y el derecho europeo</a> <span class="ee-side-date">2026-12-20</span></li>
+<li><a href="/analisis/2026-12-20/angulo/">El ángulo: herencia con cifra, 20.000 millones de desvío hasta 2028</a> <span class="ee-side-date">2026-12-20</span></li>
+<li><a href="/analisis/2026-12-20/pildora/">Detector de trucos: SMI sin IRPF, nómina con más cotización</a> <span class="ee-side-date">2026-12-20</span></li>
+<li><a href="/analisis/2026-12-19/">La autopsia: 2.200 páginas para decir «todo entregado» y ni un informe del CNI</a> <span class="ee-side-date">2026-12-19</span></li>
       </ul>
     </div>
 
     <div class="ee-side-card ee-side-stats">
       <h3>El Encuadre en cifras</h3>
-      <p><strong>102</strong> análisis publicados</p>
-      <p><strong>2026-12-18</strong> último publicado</p>
+      <p><strong>110</strong> análisis publicados</p>
+      <p><strong>2026-12-20</strong> último publicado</p>
     </div>
   </aside>
 
