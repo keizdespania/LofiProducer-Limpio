@@ -5,19 +5,75 @@ hide:
 
 <div class="holo-hero">
 <h1>El Archivo del Anti-Medio</h1>
-<p>Todo nuestro arsenal. 102 análisis publicados. Sin filtros, con enlaces verificables.</p>
+<p>Todo nuestro arsenal. 110 análisis publicados. Sin filtros, con enlaces verificables.</p>
 </div>
 
 <div class="holo-filters">
-  <button class="holo-filter-btn active" data-filter="all">Todos (102)</button>
-  <button class="holo-filter-btn" data-filter="diario">Diarios (32)</button>
-  <button class="holo-filter-btn" data-filter="dossier">Dossiers (30)</button>
-  <button class="holo-filter-btn" data-filter="angulo">Ángulos (31)</button>
-  <button class="holo-filter-btn" data-filter="pildora">Píldoras (9)</button>
+  <button class="holo-filter-btn active" data-filter="all">Todos (110)</button>
+  <button class="holo-filter-btn" data-filter="diario">Diarios (34)</button>
+  <button class="holo-filter-btn" data-filter="dossier">Dossiers (32)</button>
+  <button class="holo-filter-btn" data-filter="angulo">Ángulos (33)</button>
+  <button class="holo-filter-btn" data-filter="pildora">Píldoras (11)</button>
 </div>
 
 <div class="ee-adsense-slot" id="adsense-index-top" data-slot="index-top"></div>
 <div class="holo-grid" id="archivo-grid">
+  <a class="holo-card" href="/analisis/2026-12-20/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-20_largo_1.svg" alt="La autopsia: pacto rápido para los sillones, lento para el programa" loading="lazy" >
+    <h3>La autopsia: pacto rápido para los sillones, lento para el programa</h3>
+    <p>PP y Vox ultiman las Mesas de las Cortes antes del 23, pero el programa de Gobierno no cierra ni antes de Nochebuena, según Servimedia.</p>
+    <div class="holo-meta"><span>2026-12-20</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-20/dossier/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    <img src="/media/imagenes/post_2026-12-20_dossier_1.svg" alt="Dossier: «prioridad nacional» contra la Constitución y el derecho europeo" loading="lazy" >
+    <h3>Dossier: «prioridad nacional» contra la Constitución y el derecho europeo</h3>
+    <p>PP y Vox no suman para reformar la Constitución y el derecho europeo limita la prioridad nacional, según el resumen del 20-12.</p>
+    <div class="holo-meta"><span>2026-12-20</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-20/angulo/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    <img src="/media/imagenes/post_2026-12-20_mediano_1.svg" alt="El ángulo: herencia con cifra, 20.000 millones de desvío hasta 2028" loading="lazy" >
+    <h3>El ángulo: herencia con cifra, 20.000 millones de desvío hasta 2028</h3>
+    <p>AIReF calcula un desvío de unos 20.000 millones entre 2026 y 2028 respecto al plan fiscal, según el resumen del 20-12.</p>
+    <div class="holo-meta"><span>2026-12-20</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-20/pildora/" data-category="pildora">
+    <div class="holo-badge badge-guide">Píldora del Día</div>
+    <img src="/media/imagenes/post_2026-12-20_pildora_1.svg" alt="Detector de trucos: SMI sin IRPF, nómina con más cotización" loading="lazy" >
+    <h3>Detector de trucos: SMI sin IRPF, nómina con más cotización</h3>
+    <p>Deducción de hasta 1.033,58 euros para que el SMI no tribute y triple subida de cotizaciones en enero de 2027, según el resumen del 20-12.</p>
+    <div class="holo-meta"><span>2026-12-20</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-19/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-19_largo_1.svg" alt="La autopsia: 2.200 páginas para decir «todo entregado» y ni un informe del CNI" loading="lazy" >
+    <h3>La autopsia: 2.200 páginas para decir «todo entregado» y ni un informe del CNI</h3>
+    <p>Moncloa presume de volumen y PP y Vox de agravio. Hay papel de sobra y la carpeta sensible sigue cerrada.</p>
+    <div class="holo-meta"><span>2026-12-19</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-19/dossier/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    <img src="/media/imagenes/post_2026-12-19_dossier_1.svg" alt="Dossier PSOE: unos 200 despachos, 3,6 millones y la palabra «prospectiva»" loading="lazy" >
+    <h3>Dossier PSOE: unos 200 despachos, 3,6 millones y la palabra «prospectiva»</h3>
+    <p>El PSOE entregó al juez Pedraz su gasto en abogados. Ni la entrega es absolución ni la investigación es condena.</p>
+    <div class="holo-meta"><span>2026-12-19</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-19/angulo/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    <img src="/media/imagenes/post_2026-12-19_mediano_1.svg" alt="El ángulo: Puerto Real vota 91% contra Felipe González y el expediente aún no existe" loading="lazy" >
+    <h3>El ángulo: Puerto Real vota 91% contra Felipe González y el expediente aún no existe</h3>
+    <p>El titular suena a expulsión. El dato es más pequeño: una agrupación pide que se estudie.</p>
+    <div class="holo-meta"><span>2026-12-19</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-19/pildora/" data-category="pildora">
+    <div class="holo-badge badge-guide">Píldora del Día</div>
+    <img src="/media/imagenes/post_2026-12-19_pildora_1.svg" alt="Detector de trucos: «remigración», la palabra que cada socio define a su manera" loading="lazy" >
+    <h3>Detector de trucos: «remigración», la palabra que cada socio define a su manera</h3>
+    <p>Cuando una palabra sirve para firmar un pacto sin acordar qué significa, no es un programa: es un envoltorio.</p>
+    <div class="holo-meta"><span>2026-12-19</span></div>
+  </a>
   <a class="holo-card" href="/analisis/2026-12-18/" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
     <img src="/media/imagenes/post_2026-12-18_largo_1.png" alt="La autopsia: diez horas de UDEF en la sede de Vox y la respuesta fue «persecución»" loading="lazy" >

@@ -8,31 +8,66 @@ hide:
 
 <section class="ee-hero-dia">
   <div class="ee-hero-badge">HOY EN EL ENCUADRE</div>
-  <img src="/media/imagenes/post_2026-12-18_largo_1.png" alt="La autopsia: diez horas de UDEF en la sede de Vox y la respuesta fue «persecución»" class="ee-hero-img" loading="eager">
-  <h1 class="ee-hero-titulo"><a href="/analisis/2026-12-18/">La autopsia: diez horas de UDEF en la sede de Vox y la respuesta fue «persecución»</a></h1>
-  <p class="ee-hero-desc">La Policía estuvo de nueve de la mañana a siete de la tarde en Bambú por tres contratos. Vox dice que era pedir dos papeles y que todo es persecución de Sánchez.</p>
-  <a href="/analisis/2026-12-18/" class="btn-hero">Leer análisis completo →</a>
+  <img src="/media/imagenes/post_2026-12-20_largo_1.svg" alt="La autopsia: pacto rápido para los sillones, lento para el programa" class="ee-hero-img" loading="eager">
+  <h1 class="ee-hero-titulo"><a href="/analisis/2026-12-20/">La autopsia: pacto rápido para los sillones, lento para el programa</a></h1>
+  <p class="ee-hero-desc">PP y Vox ultiman las Mesas de las Cortes antes del 23, pero el programa de Gobierno no cierra ni antes de Nochebuena, según Servimedia.</p>
+  <a href="/analisis/2026-12-20/" class="btn-hero">Leer análisis completo →</a>
 </section>
-<!-- ee-short:NDoxWsu6rCo -->
-<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/NDoxWsu6rCo" title="¿10 horas de UDEF en Vox por 3 contratos? #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-<p style="text-align:center"><a href="https://youtube.com/shorts/NDoxWsu6rCo">Ver el Short en YouTube</a></p>
 
 <div class="ee-adsense-slot" id="adsense-home-top" data-slot="home-top"></div>
 <section class="ee-ticker">
   <div class="ee-ticker-titulo">ÚLTIMA HORA</div>
   <ul class="ee-ticker-lista">
-<li><a href="/analisis/2026-12-18/dossier/"><span class="ee-ticker-num">01</span> Dossier Vox: tres contratos, dos aforados y el precedente de Le Pen</a></li>
-<li><a href="/analisis/2026-12-18/angulo/"><span class="ee-ticker-num">02</span> El ángulo: Puigdemont vuelve tras nueve años y se va el mismo día</a></li>
-<li><a href="/analisis/2026-12-18/pildora/"><span class="ee-ticker-num">03</span> Detector de trucos: «acatamos, pero no compartimos»</a></li>
+<li><a href="/analisis/2026-12-20/dossier/"><span class="ee-ticker-num">01</span> Dossier: «prioridad nacional» contra la Constitución y el derecho europeo</a></li>
+<li><a href="/analisis/2026-12-20/angulo/"><span class="ee-ticker-num">02</span> El ángulo: herencia con cifra, 20.000 millones de desvío hasta 2028</a></li>
+<li><a href="/analisis/2026-12-20/pildora/"><span class="ee-ticker-num">03</span> Detector de trucos: SMI sin IRPF, nómina con más cotización</a></li>
   </ul>
 </section>
-<section class=ee-ticker><div class=ee-ticker-titulo>NOTICIAS DE HOY</div><ul class=ee-ticker-lista><li><a href="/noticias/2026-12-18/001-tres-detenidos-financiacion-alvise-180000/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-18_001.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>Tres detenidos por la financiación de Alvise: 180.000 euros bajo sospecha</span></a></li><li><a href="/noticias/2026-12-18/002-ley-nietos-tipex-consulado-mexico/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-18_002.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>Investigan si en México se corrigieron fechas con típex en la 'ley de nietos'</span></a></li></ul><p style="text-align:center;margin:.6em 0 0"><a href="/noticias/" class="btn-hero">Ver todas las noticias por fecha →</a></p></section>
+<section class=ee-ticker><div class=ee-ticker-titulo>NOTICIAS DE HOY</div><ul class=ee-ticker-lista><li><a href="/noticias/2026-12-20/001-hipoteca-sube-banca-gana/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-20_001.svg" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>Tu hipoteca sube, la banca gana: 84 euros más al mes y 29.253 millones de beneficio</span></a></li><li><a href="/noticias/2026-12-20/002-paro-historico-10-por-ciento/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-20_002.svg" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>Paro «histórico» y 10% a la vez: 2.418.399 parados y previsión del 10,2%</span></a></li></ul><p style="text-align:center;margin:.6em 0 0"><a href="/noticias/" class="btn-hero">Ver todas las noticias por fecha →</a></p></section>
 
 <div class="ee-main-layout">
 
   <div class="ee-main-col">
-    <h2 class="ee-section-title">Edición 2026-12-18 · análisis</h2>
+    <h2 class="ee-section-title">Edición 2026-12-20 · análisis</h2>
     <div class="holo-grid">
+  <a class="holo-card" href="/analisis/2026-12-20/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-20_largo_1.svg" alt="La autopsia: pacto rápido para los sillones, lento para el programa" loading="lazy" >
+    <h3>La autopsia: pacto rápido para los sillones, lento para el programa</h3>
+    <p>PP y Vox ultiman las Mesas de las Cortes antes del 23, pero el programa de Gobierno no cierra ni antes de Nochebuena, según Servimedia.</p>
+    <div class="holo-meta"><span>2026-12-20</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-20/dossier/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    <img src="/media/imagenes/post_2026-12-20_dossier_1.svg" alt="Dossier: «prioridad nacional» contra la Constitución y el derecho europeo" loading="lazy" >
+    <h3>Dossier: «prioridad nacional» contra la Constitución y el derecho europeo</h3>
+    <p>PP y Vox no suman para reformar la Constitución y el derecho europeo limita la prioridad nacional, según el resumen del 20-12.</p>
+    <div class="holo-meta"><span>2026-12-20</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-20/angulo/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    <img src="/media/imagenes/post_2026-12-20_mediano_1.svg" alt="El ángulo: herencia con cifra, 20.000 millones de desvío hasta 2028" loading="lazy" >
+    <h3>El ángulo: herencia con cifra, 20.000 millones de desvío hasta 2028</h3>
+    <p>AIReF calcula un desvío de unos 20.000 millones entre 2026 y 2028 respecto al plan fiscal, según el resumen del 20-12.</p>
+    <div class="holo-meta"><span>2026-12-20</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-20/pildora/" data-category="pildora">
+    <div class="holo-badge badge-guide">Píldora del Día</div>
+    <img src="/media/imagenes/post_2026-12-20_pildora_1.svg" alt="Detector de trucos: SMI sin IRPF, nómina con más cotización" loading="lazy" >
+    <h3>Detector de trucos: SMI sin IRPF, nómina con más cotización</h3>
+    <p>Deducción de hasta 1.033,58 euros para que el SMI no tribute y triple subida de cotizaciones en enero de 2027, según el resumen del 20-12.</p>
+    <div class="holo-meta"><span>2026-12-20</span></div>
+  </a>
+    </div>
+    <h2 class="ee-section-title">Más análisis</h2>
+    <div class="holo-grid">
+  <a class="holo-card" href="/analisis/2026-12-19/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-19_largo_1.svg" alt="La autopsia: 2.200 páginas para decir «todo entregado» y ni un informe del CNI" loading="lazy" >
+    <h3>La autopsia: 2.200 páginas para decir «todo entregado» y ni un informe del CNI</h3>
+    <p>Moncloa presume de volumen y PP y Vox de agravio. Hay papel de sobra y la carpeta sensible sigue cerrada.</p>
+    <div class="holo-meta"><span>2026-12-19</span></div>
+  </a>
   <a class="holo-card" href="/analisis/2026-12-18/" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
     <img src="/media/imagenes/post_2026-12-18_largo_1.png" alt="La autopsia: diez horas de UDEF en la sede de Vox y la respuesta fue «persecución»" loading="lazy" >
@@ -40,30 +75,6 @@ hide:
     <p>La Policía estuvo de nueve de la mañana a siete de la tarde en Bambú por tres contratos. Vox dice que era pedir dos papeles y que todo es persecución de Sánchez.</p>
     <div class="holo-meta"><span>2026-12-18</span></div>
   </a>
-  <a class="holo-card" href="/analisis/2026-12-18/dossier/" data-category="dossier">
-    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
-    <img src="/media/imagenes/post_2026-12-18_dossier_1.png" alt="Dossier Vox: tres contratos, dos aforados y el precedente de Le Pen" loading="lazy" >
-    <h3>Dossier Vox: tres contratos, dos aforados y el precedente de Le Pen</h3>
-    <p>Lo que consta: correos preservados sin abrir, un diputado que figura como asistente local y dice que es relación mercantil. Lo que no consta: que hubiera desvío.</p>
-    <div class="holo-meta"><span>2026-12-18</span></div>
-  </a>
-  <a class="holo-card" href="/analisis/2026-12-18/angulo/" data-category="angulo">
-    <div class="holo-badge badge-guide">Ángulo del Día</div>
-    <img src="/media/imagenes/post_2026-12-18_mediano_1.png" alt="El ángulo: Puigdemont vuelve tras nueve años y se va el mismo día" loading="lazy" >
-    <h3>El ángulo: Puigdemont vuelve tras nueve años y se va el mismo día</h3>
-    <p>Primer pleno presencial desde 2017 y último de la legislatura: renuncia al escaño porque le conviene «más calle que escaño». La silla vacía también es un altavoz.</p>
-    <div class="holo-meta"><span>2026-12-18</span></div>
-  </a>
-  <a class="holo-card" href="/analisis/2026-12-18/pildora/" data-category="pildora">
-    <div class="holo-badge badge-guide">Píldora del Día</div>
-    <img src="/media/imagenes/post_2026-12-18_pildora_1.png" alt="Detector de trucos: «acatamos, pero no compartimos»" loading="lazy" >
-    <h3>Detector de trucos: «acatamos, pero no compartimos»</h3>
-    <p>El Gobierno sugiere el indulto al exfiscal general condenado: respeta la sentencia, cree en su inocencia y recuerda que Aznar y Rajoy indultaron a más de cien en funciones.</p>
-    <div class="holo-meta"><span>2026-12-18</span></div>
-  </a>
-    </div>
-    <h2 class="ee-section-title">Más análisis</h2>
-    <div class="holo-grid">
   <a class="holo-card" href="/analisis/2026-12-17/" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
     <img src="/media/imagenes/post_2026-12-17_largo_1.png" alt="La autopsia: 12 años y tres meses de cárcel y nadie pide perdón" loading="lazy" >
@@ -109,7 +120,7 @@ hide:
     </div>
     <div class="ee-adsense-slot" id="adsense-home-bottom" data-slot="home-bottom"></div>
     <p style="text-align:center;margin-top:2em;">
-      <a href="/analisis/" class="btn-hero">Ver los 102 análisis →</a>
+      <a href="/analisis/" class="btn-hero">Ver los 110 análisis →</a>
     </p>
   </div>
 
