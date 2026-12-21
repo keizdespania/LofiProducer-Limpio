@@ -11,6 +11,10 @@ medio: "Europa Press"
 
 ![La autopsia: de dos años de inhabilitación a un mes](/media/imagenes/post_2026-12-21_largo_1.png)
 
+<!-- ee-short:jv3GhVSEWVc -->
+<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/jv3GhVSEWVc" title="¿De 2 años a 1 mes? El indulto que no borra el delito #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p style="text-align:center"><a href="https://youtube.com/shorts/jv3GhVSEWVc">Ver el Short en YouTube</a></p>
+
 ## Lo que ha pasado
 
 Según Europa Press, el Gobierno en funciones considera que hay razones «de justicia y equidad» para indultar al ex fiscal general del Estado Álvaro García Ortiz, que verá reducida su inhabilitación de dos años a un mes. La memoria justificativa dice que su finalidad fue «preservar el prestigio» del Ministerio Fiscal y que la condena le supuso un «desproporcionado daño reputacional».

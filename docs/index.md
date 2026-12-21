@@ -14,6 +14,13 @@ hide:
   <a href="/analisis/2026-12-21/" class="btn-hero">Leer análisis completo →</a>
 </section>
 
+<section class="ee-short-home" style="text-align:center;margin:1em 0">
+<!-- ee-short:jv3GhVSEWVc -->
+<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/jv3GhVSEWVc" title="¿De 2 años a 1 mes? El indulto que no borra el delito #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p style="text-align:center"><a href="https://youtube.com/shorts/jv3GhVSEWVc">Ver el Short en YouTube</a></p>
+<p style="text-align:center"><a href="/analisis/2026-12-21/">Leer la autopsia completa →</a></p>
+</section>
+
 <div class="ee-adsense-slot" id="adsense-home-top" data-slot="home-top"></div>
 <section class="ee-ticker">
   <div class="ee-ticker-titulo">ÚLTIMA HORA</div>
