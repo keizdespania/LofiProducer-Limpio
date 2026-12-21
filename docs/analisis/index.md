@@ -5,15 +5,15 @@ hide:
 
 <div class="holo-hero">
 <h1>El Archivo del Anti-Medio</h1>
-<p>Todo nuestro arsenal. 52 análisis publicados. Sin filtros, con enlaces verificables.</p>
+<p>Todo nuestro arsenal. 114 análisis publicados. Sin filtros, con enlaces verificables.</p>
 </div>
 
 <div class="holo-filters">
-  <button class="holo-filter-btn active" data-filter="all">Todos (52)</button>
-  <button class="holo-filter-btn" data-filter="diario">Diarios (14)</button>
-  <button class="holo-filter-btn" data-filter="dossier">Dossiers (12)</button>
-  <button class="holo-filter-btn" data-filter="angulo">Ángulos (14)</button>
-  <button class="holo-filter-btn" data-filter="pildora">Píldoras (12)</button>
+  <button class="holo-filter-btn active" data-filter="all">Todos (114)</button>
+  <button class="holo-filter-btn" data-filter="diario">Diarios (34)</button>
+  <button class="holo-filter-btn" data-filter="dossier">Dossiers (32)</button>
+  <button class="holo-filter-btn" data-filter="angulo">Ángulos (33)</button>
+  <button class="holo-filter-btn" data-filter="pildora">Píldoras (11)</button>
 </div>
 
 <div class="ee-adsense-slot" id="adsense-index-top" data-slot="index-top"></div>
@@ -22,82 +22,82 @@ hide:
     <div class="holo-badge badge-new">Análisis del Día</div>
     <img src="/media/imagenes/post_2026-12-21_largo_1.png" alt="La autopsia: de dos años de inhabilitación a un mes, el indulto que no borra el delito" loading="lazy" >
     <h3>La autopsia: de dos años de inhabilitación a un mes, el indulto que no borra el delito</h3>
-    <p>El Gobierno en funciones indulta a García Ortiz por justicia y equidad y deja su inhabilitación en un mes. No recupera 56.209 euros y sigue condenado, según eldiario.es.</p>
+    <p>El Gobierno en funciones indulta a García Ortiz por justicia y equidad. No recupera 56.209 euros y sigue condenado, según eldiario.es.</p>
     <div class="holo-meta"><span>2026-12-21</span></div>
   </a>
   <a class="holo-card" href="/analisis/2026-12-21/dossier/" data-category="dossier">
     <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
-    
+    <img src="/media/imagenes/post_2026-12-21_dossier_1.svg" alt="Dossier: Supremo en contra, Fiscalía a favor y un recurso ya anunciado" loading="lazy" >
     <h3>Dossier: Supremo en contra, Fiscalía a favor y un recurso ya anunciado</h3>
-    <p>El indulto a García Ortiz nace con el informe contrario del tribunal que le condenó, el favorable de la Fiscalía y el recurso de González Amador ante el Supremo.</p>
+    <p>El indulto nace con el informe contrario del tribunal que condenó, el favorable de la Fiscalía y el recurso de González Amador.</p>
     <div class="holo-meta"><span>2026-12-21</span></div>
   </a>
   <a class="holo-card" href="/analisis/2026-12-21/angulo/" data-category="angulo">
     <div class="holo-badge badge-guide">Ángulo del Día</div>
     <img src="/media/imagenes/post_2026-12-21_mediano_1.png" alt="El ángulo: PP y Vox se reparten las Mesas antes que el programa" loading="lazy" >
     <h3>El ángulo: PP y Vox se reparten las Mesas antes que el programa</h3>
-    <p>PP presidirá Congreso y Senado y Vox entrará en ambas Mesas. El acuerdo programático no llegará al 23, según El País. 186 diputados de 350.</p>
+    <p>PP presidirá Congreso y Senado y Vox entrará en ambas Mesas. El programa no llegará al 23, según El País.</p>
     <div class="holo-meta"><span>2026-12-21</span></div>
   </a>
   <a class="holo-card" href="/analisis/2026-12-21/pildora/" data-category="pildora">
     <div class="holo-badge badge-guide">Píldora del Día</div>
     <img src="/media/imagenes/post_2026-12-21_pildora_1.png" alt="Detector de trucos: «momentos histéricos», la errata del indulto" loading="lazy" >
     <h3>Detector de trucos: «momentos histéricos», la errata del indulto</h3>
-    <p>La memoria del indulto a García Ortiz transcribe un voto particular de 2005 y convierte «momentos históricos» en «momentos histéricos», según El Español.</p>
+    <p>La memoria del indulto convierte «momentos históricos» en «momentos histéricos» al citar un voto de 2005, según El Español.</p>
     <div class="holo-meta"><span>2026-12-21</span></div>
   </a>
   <a class="holo-card" href="/analisis/2026-12-20/" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
-    
+    <img src="/media/imagenes/post_2026-12-20_largo_1.svg" alt="La autopsia: pacto rápido para los sillones, lento para el programa" loading="lazy" >
     <h3>La autopsia: pacto rápido para los sillones, lento para el programa</h3>
     <p>PP y Vox ultiman las Mesas de las Cortes antes del 23, pero el programa de Gobierno no cierra ni antes de Nochebuena, según Servimedia.</p>
     <div class="holo-meta"><span>2026-12-20</span></div>
   </a>
   <a class="holo-card" href="/analisis/2026-12-20/dossier/" data-category="dossier">
     <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
-    
+    <img src="/media/imagenes/post_2026-12-20_dossier_1.svg" alt="Dossier: «prioridad nacional» contra la Constitución y el derecho europeo" loading="lazy" >
     <h3>Dossier: «prioridad nacional» contra la Constitución y el derecho europeo</h3>
     <p>PP y Vox no suman para reformar la Constitución y el derecho europeo limita la prioridad nacional, según el resumen del 20-12.</p>
     <div class="holo-meta"><span>2026-12-20</span></div>
   </a>
   <a class="holo-card" href="/analisis/2026-12-20/angulo/" data-category="angulo">
     <div class="holo-badge badge-guide">Ángulo del Día</div>
-    
+    <img src="/media/imagenes/post_2026-12-20_mediano_1.svg" alt="El ángulo: herencia con cifra, 20.000 millones de desvío hasta 2028" loading="lazy" >
     <h3>El ángulo: herencia con cifra, 20.000 millones de desvío hasta 2028</h3>
     <p>AIReF calcula un desvío de unos 20.000 millones entre 2026 y 2028 respecto al plan fiscal, según el resumen del 20-12.</p>
     <div class="holo-meta"><span>2026-12-20</span></div>
   </a>
   <a class="holo-card" href="/analisis/2026-12-20/pildora/" data-category="pildora">
     <div class="holo-badge badge-guide">Píldora del Día</div>
-    
+    <img src="/media/imagenes/post_2026-12-20_pildora_1.svg" alt="Detector de trucos: SMI sin IRPF, nómina con más cotización" loading="lazy" >
     <h3>Detector de trucos: SMI sin IRPF, nómina con más cotización</h3>
     <p>Deducción de hasta 1.033,58 euros para que el SMI no tribute y triple subida de cotizaciones en enero de 2027, según el resumen del 20-12.</p>
     <div class="holo-meta"><span>2026-12-20</span></div>
   </a>
   <a class="holo-card" href="/analisis/2026-12-19/" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
-    
+    <img src="/media/imagenes/post_2026-12-19_largo_1.svg" alt="La autopsia: 2.200 páginas para decir «todo entregado» y ni un informe del CNI" loading="lazy" >
     <h3>La autopsia: 2.200 páginas para decir «todo entregado» y ni un informe del CNI</h3>
     <p>Moncloa presume de volumen y PP y Vox de agravio. Hay papel de sobra y la carpeta sensible sigue cerrada.</p>
     <div class="holo-meta"><span>2026-12-19</span></div>
   </a>
   <a class="holo-card" href="/analisis/2026-12-19/dossier/" data-category="dossier">
     <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
-    
+    <img src="/media/imagenes/post_2026-12-19_dossier_1.svg" alt="Dossier PSOE: unos 200 despachos, 3,6 millones y la palabra «prospectiva»" loading="lazy" >
     <h3>Dossier PSOE: unos 200 despachos, 3,6 millones y la palabra «prospectiva»</h3>
     <p>El PSOE entregó al juez Pedraz su gasto en abogados. Ni la entrega es absolución ni la investigación es condena.</p>
     <div class="holo-meta"><span>2026-12-19</span></div>
   </a>
   <a class="holo-card" href="/analisis/2026-12-19/angulo/" data-category="angulo">
     <div class="holo-badge badge-guide">Ángulo del Día</div>
-    
+    <img src="/media/imagenes/post_2026-12-19_mediano_1.svg" alt="El ángulo: Puerto Real vota 91% contra Felipe González y el expediente aún no existe" loading="lazy" >
     <h3>El ángulo: Puerto Real vota 91% contra Felipe González y el expediente aún no existe</h3>
     <p>El titular suena a expulsión. El dato es más pequeño: una agrupación pide que se estudie.</p>
     <div class="holo-meta"><span>2026-12-19</span></div>
   </a>
   <a class="holo-card" href="/analisis/2026-12-19/pildora/" data-category="pildora">
     <div class="holo-badge badge-guide">Píldora del Día</div>
-    
+    <img src="/media/imagenes/post_2026-12-19_pildora_1.svg" alt="Detector de trucos: «remigración», la palabra que cada socio define a su manera" loading="lazy" >
     <h3>Detector de trucos: «remigración», la palabra que cada socio define a su manera</h3>
     <p>Cuando una palabra sirve para firmar un pacto sin acordar qué significa, no es un programa: es un envoltorio.</p>
     <div class="holo-meta"><span>2026-12-19</span></div>
@@ -381,6 +381,440 @@ hide:
     <h3>Dossier Ejecutivo: Análisis de Expansión de Mercado</h3>
     <p>Resumen ejecutivo de 1000 palabras que presenta el análisis de oportunidades, riesgos y recomendaciones estratégicas para la expansión de la empresa en nuevos mercados.</p>
     <div class="holo-meta"><span>2026-11-21</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-19-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-11-19_largo_1.png" alt="El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:" loading="lazy" >
+    <h3>El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:</h3>
+    <p>Analisis largo: El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:</p>
+    <div class="holo-meta"><span>2026-11-19</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-19-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    <img src="/media/imagenes/post_2026-11-19_dossier_1.png" alt="Dossier del día: El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:" loading="lazy" >
+    <h3>Dossier del día: El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen:</h3>
+    <p>Dossier ejecutivo: El Encuadre: Putin, ganador de la cumbre a tres de Shenzhen: Trump y Xi desoyen</p>
+    <div class="holo-meta"><span>2026-11-19</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-19-mediano-cita/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    <img src="/media/imagenes/post_2026-11-19_mediano_1.png" alt="La cita que lo cambia todo" loading="lazy" >
+    <h3>La cita que lo cambia todo</h3>
+    <p>Analisis cita: La cita que lo cambia todo</p>
+    <div class="holo-meta"><span>2026-11-19</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-18-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-11-18_largo_1.png" alt="El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu" loading="lazy" >
+    <h3>El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu</h3>
+    <p>Analisis largo: El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu</p>
+    <div class="holo-meta"><span>2026-11-18</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-18-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    <img src="/media/imagenes/post_2026-11-18_dossier_1.png" alt="Dossier del día: El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu" loading="lazy" >
+    <h3>Dossier del día: El Encuadre: Sánchez le hace los Presupuestos a Feijóo despu</h3>
+    <p>Dossier ejecutivo: El Encuadre: Sánchez le hace los Presupuestos a Feijóo después de cuatro años si</p>
+    <div class="holo-meta"><span>2026-11-18</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-18-mediano-radar/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    <img src="/media/imagenes/post_2026-11-18_mediano_1.png" alt="Radar de medios: El Encuadre: Sánchez le hace los Presupuestos a Fe" loading="lazy" >
+    <h3>Radar de medios: El Encuadre: Sánchez le hace los Presupuestos a Fe</h3>
+    <p>Analisis radar: Radar de medios: El Encuadre: Sánchez le hace los Presupuestos a Fe</p>
+    <div class="holo-meta"><span>2026-11-18</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-17-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-11-17_largo_1.png" alt="El Encuadre: El CNI informó al Gobierno del riesgo de desbor" loading="lazy" >
+    <h3>El Encuadre: El CNI informó al Gobierno del riesgo de desbor</h3>
+    <p>Analisis largo: El Encuadre: El CNI informó al Gobierno del riesgo de desbor</p>
+    <div class="holo-meta"><span>2026-11-17</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-17-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    <img src="/media/imagenes/post_2026-11-17_dossier_1.png" alt="Dossier del día: El Encuadre: El CNI informó al Gobierno del riesgo de desbor" loading="lazy" >
+    <h3>Dossier del día: El Encuadre: El CNI informó al Gobierno del riesgo de desbor</h3>
+    <p>Dossier ejecutivo: El Encuadre: El CNI informó al Gobierno del riesgo de desbordamiento en Canarias</p>
+    <div class="holo-meta"><span>2026-11-17</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-17-mediano-tutorial/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    <img src="/media/imagenes/post_2026-11-17_mediano_1.png" alt="Cómo detectar la técnica: apelación al miedo (alarmismo)" loading="lazy" >
+    <h3>Cómo detectar la técnica: apelación al miedo (alarmismo)</h3>
+    <p>Analisis tutorial: Cómo detectar la técnica: apelación al miedo (alarmismo)</p>
+    <div class="holo-meta"><span>2026-11-17</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-16-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    
+    <h3>El Encuadre: Vox roza un hito con dos escaños en Galicia y d</h3>
+    <p>Analisis largo: El Encuadre: Vox roza un hito con dos escaños en Galicia y d</p>
+    <div class="holo-meta"><span>2026-11-16</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-16-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    
+    <h3>Dossier del día: El Encuadre: Vox roza un hito con dos escaños en Galicia y d</h3>
+    <p>Dossier ejecutivo: El Encuadre: Vox roza un hito con dos escaños en Galicia y dispara a la derecha</p>
+    <div class="holo-meta"><span>2026-11-16</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-16-mediano-quirurgico/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    
+    <h3>El ángulo que nadie cuenta: ¡El PSOE lanza un programa de 114 páginas con 500</h3>
+    <p>Analisis quirurgico: El ángulo que nadie cuenta: ¡El PSOE lanza un programa de 114 páginas con 500</p>
+    <div class="holo-meta"><span>2026-11-16</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-15-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-11-15_largo_1.png" alt="El Encuadre: SpaceX logra que Starship regrese a la platafor" loading="lazy" >
+    <h3>El Encuadre: SpaceX logra que Starship regrese a la platafor</h3>
+    <p>Analisis largo: El Encuadre: SpaceX logra que Starship regrese a la platafor</p>
+    <div class="holo-meta"><span>2026-11-15</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-15-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    <img src="/media/imagenes/post_2026-11-15_dossier_1.png" alt="Dossier del día: El Encuadre: SpaceX logra que Starship regrese a la platafor" loading="lazy" >
+    <h3>Dossier del día: El Encuadre: SpaceX logra que Starship regrese a la platafor</h3>
+    <p>Dossier ejecutivo: El Encuadre: SpaceX logra que Starship regrese a la plataforma tras casi un día</p>
+    <div class="holo-meta"><span>2026-11-15</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-15-mediano-medio_crudo/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    <img src="/media/imagenes/post_2026-11-15_mediano_1.png" alt="Libertad Digital: la tecnica del descalificación mediante etiquetado negativo y contraste polarizador" loading="lazy" >
+    <h3>Libertad Digital: la tecnica del descalificación mediante etiquetado negativo y contraste polarizador</h3>
+    <p>Analisis medio_crudo: Libertad Digital: la tecnica del descalificación mediante etiquetado negativo y contraste polarizado</p>
+    <div class="holo-meta"><span>2026-11-15</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-14-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-11-14_largo_1.png" alt="El Encuadre: Estados Unidos suspende el tráfico aéreo tras f" loading="lazy" >
+    <h3>El Encuadre: Estados Unidos suspende el tráfico aéreo tras f</h3>
+    <p>Analisis largo: El Encuadre: Estados Unidos suspende el tráfico aéreo tras f</p>
+    <div class="holo-meta"><span>2026-11-14</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-14-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    <img src="/media/imagenes/post_2026-11-14_dossier_1.png" alt="Dossier del día: El Encuadre: Estados Unidos suspende el tráfico aéreo tras f" loading="lazy" >
+    <h3>Dossier del día: El Encuadre: Estados Unidos suspende el tráfico aéreo tras f</h3>
+    <p>Dossier ejecutivo: El Encuadre: Estados Unidos suspende el tráfico aéreo tras fallos en los sistema</p>
+    <div class="holo-meta"><span>2026-11-14</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-14-mediano-dossier/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    <img src="/media/imagenes/post_2026-11-14_mediano_1.png" alt="Dossier completo del dia" loading="lazy" >
+    <h3>Dossier completo del dia</h3>
+    <p>Analisis dossier: Dossier completo del dia</p>
+    <div class="holo-meta"><span>2026-11-14</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-13-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    
+    <h3>El Encuadre: La UCO detecta un «descuadre contable» entre la</h3>
+    <p>Analisis largo: El Encuadre: La UCO detecta un «descuadre contable» entre la</p>
+    <div class="holo-meta"><span>2026-11-13</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-13-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    
+    <h3>Dossier del día: El Encuadre: La UCO detecta un «descuadre contable» entre la</h3>
+    <p>Dossier ejecutivo: El Encuadre: La UCO detecta un «descuadre contable» entre la documentación del T</p>
+    <div class="holo-meta"><span>2026-11-13</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-13-mediano-medio_analizado/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    
+    <h3>Onda Cero: la tecnica del anclaje de autoridad y exclusividad</h3>
+    <p>Analisis medio_analizado: Onda Cero: la tecnica del anclaje de autoridad y exclusividad</p>
+    <div class="holo-meta"><span>2026-11-13</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-12-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    
+    <h3>El Encuadre: La primera huelga general por la vivienda movil</h3>
+    <p>Analisis largo: El Encuadre: La primera huelga general por la vivienda movil</p>
+    <div class="holo-meta"><span>2026-11-12</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-12-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    
+    <h3>Dossier del día: El Encuadre: La primera huelga general por la vivienda movil</h3>
+    <p>Dossier ejecutivo: El Encuadre: La primera huelga general por la vivienda moviliza a millones de pe</p>
+    <div class="holo-meta"><span>2026-11-12</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-12-mediano-cita/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    
+    <h3>La cita que lo cambia todo</h3>
+    <p>Analisis cita: La cita que lo cambia todo</p>
+    <div class="holo-meta"><span>2026-11-12</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-11-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    
+    <h3>El Encuadre: Los sindicatos llaman a España a una huelga gen</h3>
+    <p>Analisis largo: El Encuadre: Los sindicatos llaman a España a una huelga gen</p>
+    <div class="holo-meta"><span>2026-11-11</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-11-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    
+    <h3>Dossier del día: El Encuadre: Los sindicatos llaman a España a una huelga gen</h3>
+    <p>Dossier ejecutivo: El Encuadre: Los sindicatos llaman a España a una huelga general por primera vez</p>
+    <div class="holo-meta"><span>2026-11-11</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-11-mediano-radar/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    
+    <h3>Radar de medios: El Encuadre: Los sindicatos llaman a España a una</h3>
+    <p>Analisis radar: Radar de medios: El Encuadre: Los sindicatos llaman a España a una</p>
+    <div class="holo-meta"><span>2026-11-11</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-10-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    
+    <h3>El Encuadre: El TS admite que 180.000 hijos de supuestos 'ni</h3>
+    <p>Analisis largo: El Encuadre: El TS admite que 180.000 hijos de supuestos 'ni</p>
+    <div class="holo-meta"><span>2026-11-10</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-10-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    
+    <h3>Dossier del día: El Encuadre: El TS admite que 180.000 hijos de supuestos 'ni</h3>
+    <p>Dossier ejecutivo: El Encuadre: El TS admite que 180.000 hijos de supuestos 'nietos' podrán votar c</p>
+    <div class="holo-meta"><span>2026-11-10</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-10-mediano-tutorial/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    
+    <h3>Cómo detectar la técnica: Sensacionalismo y polarización</h3>
+    <p>Analisis tutorial: Cómo detectar la técnica: Sensacionalismo y polarización</p>
+    <div class="holo-meta"><span>2026-11-10</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-09-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    
+    <h3>El Encuadre: Nvidia abre una investigación a su consejero de</h3>
+    <p>Analisis largo: El Encuadre: Nvidia abre una investigación a su consejero de</p>
+    <div class="holo-meta"><span>2026-11-09</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-09-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    
+    <h3>Dossier del día: El Encuadre: Nvidia abre una investigación a su consejero de</h3>
+    <p>Dossier ejecutivo: El Encuadre: Nvidia abre una investigación a su consejero delegado sobre su rela</p>
+    <div class="holo-meta"><span>2026-11-09</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-09-mediano-quirurgico/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    
+    <h3>El ángulo que nadie cuenta: ¿Te cuesta encontrar casa?</h3>
+    <p>Analisis quirurgico: El ángulo que nadie cuenta: ¿Te cuesta encontrar casa?</p>
+    <div class="holo-meta"><span>2026-11-09</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-08-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    
+    <h3>El Encuadre: El presidente de Israel encarga formar gobierno</h3>
+    <p>Analisis largo: El Encuadre: El presidente de Israel encarga formar gobierno</p>
+    <div class="holo-meta"><span>2026-11-08</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-08-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    
+    <h3>Dossier del día: El Encuadre: El presidente de Israel encarga formar gobierno</h3>
+    <p>Dossier ejecutivo: El Encuadre: El presidente de Israel encarga formar gobierno al opositor Eisenko</p>
+    <div class="holo-meta"><span>2026-11-08</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-08-mediano-medio_crudo/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    
+    <h3>Le Monde: la tecnica del marco de agenda que enfatiza la movilización y la expansión para crear la ilusión de dinamismo y inevitabilidad</h3>
+    <p>Analisis medio_crudo: Le Monde: la tecnica del marco de agenda que enfatiza la movilización y la expansión para crear la i</p>
+    <div class="holo-meta"><span>2026-11-08</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-07-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    
+    <h3>El Encuadre: Adif blindó el bonus a su cúpula horas antes de</h3>
+    <p>Analisis largo: El Encuadre: Adif blindó el bonus a su cúpula horas antes de</p>
+    <div class="holo-meta"><span>2026-11-07</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-07-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    
+    <h3>Dossier del día: El Encuadre: Adif blindó el bonus a su cúpula horas antes de</h3>
+    <p>Dossier ejecutivo: El Encuadre: Adif blindó el bonus a su cúpula horas antes de dimitir su presiden</p>
+    <div class="holo-meta"><span>2026-11-07</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-07-mediano-dossier/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    
+    <h3>Dossier completo del dia</h3>
+    <p>Analisis dossier: Dossier completo del dia</p>
+    <div class="holo-meta"><span>2026-11-07</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-06-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    
+    <h3>El Encuadre: Una nueva oleada de falsas amenazas de bomba af</h3>
+    <p>Analisis largo: El Encuadre: Una nueva oleada de falsas amenazas de bomba af</p>
+    <div class="holo-meta"><span>2026-11-06</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-06-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    
+    <h3>Dossier del día: El Encuadre: Una nueva oleada de falsas amenazas de bomba af</h3>
+    <p>Dossier ejecutivo: El Encuadre: Una nueva oleada de falsas amenazas de bomba afecta al menos a 27 a</p>
+    <div class="holo-meta"><span>2026-11-06</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-06-mediano-medio_analizado/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    
+    <h3>Onda Cero: la tecnica del uso de la metáfora de 'resaca' para sugerir un golpe económico negativo</h3>
+    <p>Analisis medio_analizado: Onda Cero: la tecnica del uso de la metáfora de 'resaca' para sugerir un golpe económico negativo</p>
+    <div class="holo-meta"><span>2026-11-06</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-05-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    
+    <h3>El Encuadre: El presidente de Adif renuncia al cargo ante Ca</h3>
+    <p>Analisis largo: El Encuadre: El presidente de Adif renuncia al cargo ante Ca</p>
+    <div class="holo-meta"><span>2026-11-05</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-05-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    
+    <h3>Dossier del día: El Encuadre: El presidente de Adif renuncia al cargo ante Ca</h3>
+    <p>Dossier ejecutivo: El Encuadre: El presidente de Adif renuncia al cargo ante Carlos Cuerpo...</p>
+    <div class="holo-meta"><span>2026-11-05</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-05-mediano-cita/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    
+    <h3>La cita que lo cambia todo</h3>
+    <p>Analisis cita: La cita que lo cambia todo</p>
+    <div class="holo-meta"><span>2026-11-05</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-04-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    
+    <h3>El Encuadre: Los demócratas sacuden el mapa electoral con vi</h3>
+    <p>Analisis largo: El Encuadre: Los demócratas sacuden el mapa electoral con vi</p>
+    <div class="holo-meta"><span>2026-11-04</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-04-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    
+    <h3>Dossier del día: El Encuadre: Los demócratas sacuden el mapa electoral con vi</h3>
+    <p>Dossier ejecutivo: El Encuadre: Los demócratas sacuden el mapa electoral con victorias en Texas y l</p>
+    <div class="holo-meta"><span>2026-11-04</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-04-mediano-radar/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    
+    <h3>Radar de medios: El Encuadre: Los demócratas sacuden el mapa electo</h3>
+    <p>Analisis radar: Radar de medios: El Encuadre: Los demócratas sacuden el mapa electo</p>
+    <div class="holo-meta"><span>2026-11-04</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-03-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    
+    <h3>El Encuadre: Feijóo: 'España está en situación de emergencia</h3>
+    <p>Analisis largo: El Encuadre: Feijóo: 'España está en situación de emergencia</p>
+    <div class="holo-meta"><span>2026-11-03</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-03-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    
+    <h3>Dossier del día: El Encuadre: Feijóo: 'España está en situación de emergencia</h3>
+    <p>Dossier ejecutivo: El Encuadre: Feijóo: 'España está en situación de emergencia y necesita gente qu</p>
+    <div class="holo-meta"><span>2026-11-03</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-03-mediano-tutorial/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    
+    <h3>Cómo detectar la técnica: Card Stacking</h3>
+    <p>Analisis tutorial: Cómo detectar la técnica: Card Stacking</p>
+    <div class="holo-meta"><span>2026-11-03</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-02-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    
+    <h3>El Encuadre: PP y Vox suman una amplia mayoría y el PSOE se</h3>
+    <p>Analisis largo: El Encuadre: PP y Vox suman una amplia mayoría y el PSOE se</p>
+    <div class="holo-meta"><span>2026-11-02</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-02-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    
+    <h3>Dossier del día: El Encuadre: PP y Vox suman una amplia mayoría y el PSOE se</h3>
+    <p>Dossier ejecutivo: El Encuadre: PP y Vox suman una amplia mayoría y el PSOE se hunde por debajo de</p>
+    <div class="holo-meta"><span>2026-11-02</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-02-mediano-quirurgico/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    
+    <h3>El ángulo que nadie cuenta: “Adif dejó ‘en visto’ las recomendaciones de la CI</h3>
+    <p>Analisis quirurgico: El ángulo que nadie cuenta: “Adif dejó ‘en visto’ las recomendaciones de la CI</p>
+    <div class="holo-meta"><span>2026-11-02</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-01-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    
+    <h3>El Encuadre: Santander abona este lunes 1.850 millones de eu</h3>
+    <p>Analisis largo: El Encuadre: Santander abona este lunes 1.850 millones de eu</p>
+    <div class="holo-meta"><span>2026-11-01</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-01-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    
+    <h3>Dossier del día: El Encuadre: Santander abona este lunes 1.850 millones de eu</h3>
+    <p>Dossier ejecutivo: El Encuadre: Santander abona este lunes 1.850 millones de euros en dividendo en</p>
+    <div class="holo-meta"><span>2026-11-01</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-11-01-mediano-medio_crudo/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    
+    <h3>HuffPost Spain: la tecnica del fear appeal</h3>
+    <p>Analisis medio_crudo: HuffPost Spain: la tecnica del fear appeal</p>
+    <div class="holo-meta"><span>2026-11-01</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-10-31-largo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    
+    <h3>El Encuadre: Sánchez aplica con Puente el 'escudo protector</h3>
+    <p>Analisis largo: El Encuadre: Sánchez aplica con Puente el 'escudo protector</p>
+    <div class="holo-meta"><span>2026-10-31</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-10-31-master/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    
+    <h3>Resumen del Día: 2026-10-31</h3>
+    <p>Análisis del Día</p>
+    <div class="holo-meta"><span>2026-10-31</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-10-31-dossier-v2/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    
+    <h3>Dossier del día: El Encuadre: Sánchez aplica con Puente el 'escudo protector</h3>
+    <p>Dossier ejecutivo: El Encuadre: Sánchez aplica con Puente el 'escudo protector' de la 'doctrina Marlaska</p>
+    <div class="holo-meta"><span>2026-10-31</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-10-31-dossier/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    
+    <h3>Dossier Completo</h3>
+    <p>Análisis satélite: Dossier Completo</p>
+    <div class="holo-meta"><span>2026-10-31</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-10-31-mediano-dossier/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    
+    <h3>Dossier completo del dia</h3>
+    <p>Analisis dossier: Dossier completo del dia</p>
+    <div class="holo-meta"><span>2026-10-31</span></div>
   </a>
 </div>
 <p style="text-align:center"><button class="btn-hero" id="archivo-mas" type="button">Mostrar más análisis</button></p>
