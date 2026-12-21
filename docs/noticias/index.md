@@ -5,7 +5,25 @@ hide:
 
 <div class="holo-hero">
 <h1>Noticias</h1>
-<p>Todas las noticias de El Encuadre, por fecha. 63 publicadas.</p>
+<p>Todas las noticias de El Encuadre, por fecha. 65 publicadas.</p>
+</div>
+
+<h2 class="ee-section-title">2026-12-21</h2>
+<div class="holo-grid">
+  <a class="holo-card" href="/noticias/2026-12-21/001-descuentos-carburantes-enero/" data-category="noticia">
+    <div class="holo-badge badge-guide">Noticia</div>
+    <img src="/media/imagenes/noticia_2026-12-21_001.png" alt="Descuentos de carburante un mes más: 20 céntimos el diésel, 15 la gasolina" loading="lazy" >
+    <h3>Descuentos de carburante un mes más: 20 céntimos el diésel, 15 la gasolina</h3>
+    <p>El Gobierno prorroga en enero los descuentos a carburantes y el bono social reforzado. Solo un mes, por respeto al nuevo Gobierno, según Europa Press.</p>
+    <div class="holo-meta"><span>2026-12-21 · según Europa Press</span></div>
+  </a>
+  <a class="holo-card" href="/noticias/2026-12-21/002-ceuta-20000-retornos/" data-category="noticia">
+    <div class="holo-badge badge-guide">Noticia</div>
+    <img src="/media/imagenes/noticia_2026-12-21_002.svg" alt="Ceuta «reconducida»: 20.000 retornos a Marruecos y 3.572 personas aún allí" loading="lazy" >
+    <h3>Ceuta «reconducida»: 20.000 retornos a Marruecos y 3.572 personas aún allí</h3>
+    <p>El Gobierno cifra en 20.000 los retornos a Marruecos desde el 25 de agosto y en 3.572 las personas que quedan en Ceuta, según El Confidencial.</p>
+    <div class="holo-meta"><span>2026-12-21 · según El Confidencial</span></div>
+  </a>
 </div>
 
 <h2 class="ee-section-title">2026-12-20</h2>
