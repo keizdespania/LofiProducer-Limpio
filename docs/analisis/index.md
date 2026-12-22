@@ -5,19 +5,47 @@ hide:
 
 <div class="holo-hero">
 <h1>El Archivo del Anti-Medio</h1>
-<p>Todo nuestro arsenal. 114 análisis publicados. Sin filtros, con enlaces verificables.</p>
+<p>Todo nuestro arsenal. 118 análisis publicados. Sin filtros, con enlaces verificables.</p>
 </div>
 
 <div class="holo-filters">
-  <button class="holo-filter-btn active" data-filter="all">Todos (114)</button>
-  <button class="holo-filter-btn" data-filter="diario">Diarios (34)</button>
-  <button class="holo-filter-btn" data-filter="dossier">Dossiers (32)</button>
-  <button class="holo-filter-btn" data-filter="angulo">Ángulos (33)</button>
-  <button class="holo-filter-btn" data-filter="pildora">Píldoras (11)</button>
+  <button class="holo-filter-btn active" data-filter="all">Todos (118)</button>
+  <button class="holo-filter-btn" data-filter="diario">Diarios (35)</button>
+  <button class="holo-filter-btn" data-filter="dossier">Dossiers (33)</button>
+  <button class="holo-filter-btn" data-filter="angulo">Ángulos (34)</button>
+  <button class="holo-filter-btn" data-filter="pildora">Píldoras (12)</button>
 </div>
 
 <div class="ee-adsense-slot" id="adsense-index-top" data-slot="index-top"></div>
 <div class="holo-grid" id="archivo-grid">
+  <a class="holo-card" href="/analisis/2026-12-22/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-22_largo_1.png" alt="La autopsia: 186 diputados, Mesas cerradas y programa aplazado" loading="lazy" >
+    <h3>La autopsia: 186 diputados, Mesas cerradas y programa aplazado</h3>
+    <p>PP y Vox cierran las Mesas, pero alejan el pacto programático antes del 23. Ni consta si Vox entrará en el Gobierno, según Europa Press.</p>
+    <div class="holo-meta"><span>2026-12-22</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-22/dossier/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    <img src="/media/imagenes/post_2026-12-22_dossier_1.png" alt="Dossier: el indulto ya está en el BOE y los dos relojes judiciales" loading="lazy" >
+    <h3>Dossier: el indulto ya está en el BOE y los dos relojes judiciales</h3>
+    <p>Un mes desde el día siguiente a su publicación, recurso en dos meses y el otro juicio sin fecha tras 26 meses, según eldiario.es.</p>
+    <div class="holo-meta"><span>2026-12-22</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-22/angulo/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    <img src="/media/imagenes/post_2026-12-22_mediano_1.png" alt="El ángulo: 2.200 páginas de traspaso y el 98,9% ya estaba en internet" loading="lazy" >
+    <h3>El ángulo: 2.200 páginas de traspaso y el 98,9% ya estaba en internet</h3>
+    <p>PP y Vox dicen que solo 24 páginas eran nuevas. Moncloa responde que entregó lo pedido en 93 peticiones.</p>
+    <div class="holo-meta"><span>2026-12-22</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-22/pildora/" data-category="pildora">
+    <div class="holo-badge badge-guide">Píldora del Día</div>
+    <img src="/media/imagenes/post_2026-12-22_pildora_1.png" alt="Detector de trucos: 2.870 millones de ilusión, 0,001% de Gordo" loading="lazy" >
+    <h3>Detector de trucos: 2.870 millones de ilusión, 0,001% de Gordo</h3>
+    <p>Reparte 2.870 millones de 4.100 emitidos. Tu décimo: 1 entre 100.000, y 85 de cada 100 no cobran nada.</p>
+    <div class="holo-meta"><span>2026-12-22</span></div>
+  </a>
   <a class="holo-card" href="/analisis/2026-12-21/" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
     <img src="/media/imagenes/post_2026-12-21_largo_1.png" alt="La autopsia: de dos años de inhabilitación a un mes, el indulto que no borra el delito" loading="lazy" >

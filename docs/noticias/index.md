@@ -5,7 +5,25 @@ hide:
 
 <div class="holo-hero">
 <h1>Noticias</h1>
-<p>Todas las noticias de El Encuadre, por fecha. 65 publicadas.</p>
+<p>Todas las noticias de El Encuadre, por fecha. 67 publicadas.</p>
+</div>
+
+<h2 class="ee-section-title">2026-12-22</h2>
+<div class="holo-grid">
+  <a class="holo-card" href="/noticias/2026-12-22/001-pensiones-banca-ultima-votacion/" data-category="noticia">
+    <div class="holo-badge badge-guide">Noticia</div>
+    <img src="/media/imagenes/noticia_2026-12-22_001.png" alt="Pensiones +3,5% y banca: la última votación, 34 contra 33 y dos llaves" loading="lazy" >
+    <h3>Pensiones +3,5% y banca: la última votación, 34 contra 33 y dos llaves</h3>
+    <p>Junts y PNV votarán a favor de prorrogar el impuesto a la banca, según La Vanguardia.</p>
+    <div class="holo-meta"><span>2026-12-22 · según La Vanguardia</span></div>
+  </a>
+  <a class="holo-card" href="/noticias/2026-12-22/002-rtve-941-millones/" data-category="noticia">
+    <div class="holo-badge badge-guide">Noticia</div>
+    <img src="/media/imagenes/noticia_2026-12-22_002.png" alt="RTVE y los 941 millones: decreto en funciones, decisión del Congreso nuevo" loading="lazy" >
+    <h3>RTVE y los 941 millones: decreto en funciones, decisión del Congreso nuevo</h3>
+    <p>El nuevo Congreso tiene 30 días para convalidarlo, según El Español.</p>
+    <div class="holo-meta"><span>2026-12-22 · según El Español</span></div>
+  </a>
 </div>
 
 <h2 class="ee-section-title">2026-12-21</h2>

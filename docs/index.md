@@ -8,33 +8,58 @@ hide:
 
 <section class="ee-hero-dia">
   <div class="ee-hero-badge">HOY EN EL ENCUADRE</div>
-  <img src="/media/imagenes/post_2026-12-21_largo_1.png" alt="La autopsia: de dos años de inhabilitación a un mes, el indulto que no borra el delito" class="ee-hero-img" loading="eager">
-  <h1 class="ee-hero-titulo"><a href="/analisis/2026-12-21/">La autopsia: de dos años de inhabilitación a un mes, el indulto que no borra el delito</a></h1>
-  <p class="ee-hero-desc">El Gobierno en funciones indulta a García Ortiz por justicia y equidad. No recupera 56.209 euros y sigue condenado, según eldiario.es.</p>
-  <a href="/analisis/2026-12-21/" class="btn-hero">Leer análisis completo →</a>
+  <img src="/media/imagenes/post_2026-12-22_largo_1.png" alt="La autopsia: 186 diputados, Mesas cerradas y programa aplazado" class="ee-hero-img" loading="eager">
+  <h1 class="ee-hero-titulo"><a href="/analisis/2026-12-22/">La autopsia: 186 diputados, Mesas cerradas y programa aplazado</a></h1>
+  <p class="ee-hero-desc">PP y Vox cierran las Mesas del Congreso y el Senado, pero alejan el pacto programático antes del 23, según Europa Press.</p>
+  <a href="/analisis/2026-12-22/" class="btn-hero">Leer análisis completo →</a>
 </section>
 
-<section class="ee-short-home" style="text-align:center;margin:1em 0">
-<!-- ee-short:jv3GhVSEWVc -->
-<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/jv3GhVSEWVc" title="¿De 2 años a 1 mes? El indulto que no borra el delito #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-<p style="text-align:center"><a href="https://youtube.com/shorts/jv3GhVSEWVc">Ver el Short en YouTube</a></p>
-<p style="text-align:center"><a href="/analisis/2026-12-21/">Leer la autopsia completa →</a></p>
-</section>
 
 <div class="ee-adsense-slot" id="adsense-home-top" data-slot="home-top"></div>
 <section class="ee-ticker">
   <div class="ee-ticker-titulo">ÚLTIMA HORA</div>
   <ul class="ee-ticker-lista">
-<li><a href="/analisis/2026-12-21/dossier/"><span class="ee-ticker-num">01</span> Dossier: Supremo en contra, Fiscalía a favor y un recurso ya anunciado</a></li>
-<li><a href="/analisis/2026-12-21/angulo/"><span class="ee-ticker-num">02</span> El ángulo: PP y Vox se reparten las Mesas antes que el programa</a></li>
-<li><a href="/analisis/2026-12-21/pildora/"><span class="ee-ticker-num">03</span> Detector de trucos: «momentos histéricos», la errata del indulto</a></li>
+<li><a href="/analisis/2026-12-22/dossier/"><span class="ee-ticker-num">01</span> Dossier: el indulto ya está en el BOE y los dos relojes judiciales</a></li>
+<li><a href="/analisis/2026-12-22/angulo/"><span class="ee-ticker-num">02</span> El ángulo: 2.200 páginas de traspaso y el 98,9% ya estaba en internet</a></li>
+<li><a href="/analisis/2026-12-22/pildora/"><span class="ee-ticker-num">03</span> Detector de trucos: 2.870 millones de ilusión, 0,001% de Gordo</a></li>
   </ul>
 </section>
-<section class=ee-ticker><div class=ee-ticker-titulo>NOTICIAS DE HOY</div><ul class=ee-ticker-lista><li><a href="/noticias/2026-12-21/001-descuentos-carburantes-enero/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-21_001.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>Descuentos de carburante un mes más: 20 céntimos el diésel, 15 la gasolina</span></a></li><li><a href="/noticias/2026-12-21/002-ceuta-20000-retornos/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-21_002.svg" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>Ceuta «reconducida»: 20.000 retornos a Marruecos y 3.572 personas aún allí</span></a></li></ul><p style="text-align:center;margin:.6em 0 0"><a href="/noticias/" class="btn-hero">Ver todas las noticias por fecha →</a></p></section>
+<section class=ee-ticker><div class=ee-ticker-titulo>NOTICIAS DE HOY</div><ul class=ee-ticker-lista><li><a href="/noticias/2026-12-22/001-pensiones-banca-ultima-votacion/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-22_001.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>Pensiones +3,5% y banca: la última votación, 34 contra 33 y dos llaves</span></a></li><li><a href="/noticias/2026-12-22/002-rtve-941-millones/" style="display:flex;gap:.7em;align-items:center"><img src="/media/imagenes/noticia_2026-12-22_002.png" alt="" loading="lazy" width="72" height="48" style="object-fit:cover;border-radius:6px"><span>RTVE y los 941 millones: decreto en funciones, decisión del Congreso nuevo</span></a></li></ul><p style="text-align:center;margin:.6em 0 0"><a href="/noticias/" class="btn-hero">Ver todas las noticias por fecha →</a></p></section>
 
 <div class="ee-main-layout">
 
   <div class="ee-main-col">
+    <h2 class="ee-section-title">Edición 2026-12-22 · análisis</h2>
+    <div class="holo-grid">
+  <a class="holo-card" href="/analisis/2026-12-22/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-22_largo_1.png" alt="La autopsia: 186 diputados, Mesas cerradas y programa aplazado" loading="lazy" >
+    <h3>La autopsia: 186 diputados, Mesas cerradas y programa aplazado</h3>
+    <p>PP y Vox cierran las Mesas, pero alejan el pacto programático antes del 23. Ni consta si Vox entrará en el Gobierno, según Europa Press.</p>
+    <div class="holo-meta"><span>2026-12-22</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-22/dossier/" data-category="dossier">
+    <div class="holo-badge badge-dossier">Dossier Ejecutivo</div>
+    <img src="/media/imagenes/post_2026-12-22_dossier_1.png" alt="Dossier: el indulto ya está en el BOE y los dos relojes judiciales" loading="lazy" >
+    <h3>Dossier: el indulto ya está en el BOE y los dos relojes judiciales</h3>
+    <p>Un mes desde el día siguiente a su publicación, recurso en dos meses y el otro juicio sin fecha tras 26 meses, según eldiario.es.</p>
+    <div class="holo-meta"><span>2026-12-22</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-22/angulo/" data-category="angulo">
+    <div class="holo-badge badge-guide">Ángulo del Día</div>
+    <img src="/media/imagenes/post_2026-12-22_mediano_1.png" alt="El ángulo: 2.200 páginas de traspaso y el 98,9% ya estaba en internet" loading="lazy" >
+    <h3>El ángulo: 2.200 páginas de traspaso y el 98,9% ya estaba en internet</h3>
+    <p>PP y Vox dicen que solo 24 páginas eran nuevas. Moncloa responde que entregó lo pedido en 93 peticiones.</p>
+    <div class="holo-meta"><span>2026-12-22</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-22/pildora/" data-category="pildora">
+    <div class="holo-badge badge-guide">Píldora del Día</div>
+    <img src="/media/imagenes/post_2026-12-22_pildora_1.png" alt="Detector de trucos: 2.870 millones de ilusión, 0,001% de Gordo" loading="lazy" >
+    <h3>Detector de trucos: 2.870 millones de ilusión, 0,001% de Gordo</h3>
+    <p>Reparte 2.870 millones de 4.100 emitidos. Tu décimo: 1 entre 100.000, y 85 de cada 100 no cobran nada.</p>
+    <div class="holo-meta"><span>2026-12-22</span></div>
+  </a>
+    </div>
     <h2 class="ee-section-title">Edición 2026-12-21 · análisis</h2>
     <div class="holo-grid">
   <a class="holo-card" href="/analisis/2026-12-21/" data-category="diario">
