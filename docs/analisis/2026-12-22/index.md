@@ -11,6 +11,11 @@ medio: "Europa Press"
 
 ![La autopsia: 186 diputados, Mesas cerradas y programa aplazado](/media/imagenes/post_2026-12-22_largo_1.png)
 
+<!-- ee-short:HZurJxCntZc -->
+<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/HZurJxCntZc" title="¿186 diputados y sin programa? Sillones hoy, programa mañana #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p style="text-align:center"><a href="https://youtube.com/shorts/HZurJxCntZc">Ver el Short en YouTube</a> · <a href="/analisis/2026-12-22/">Leer la autopsia</a></p>
+
+
 ## Lo que ha pasado
 
 Según Europa Press, PP y Vox han cerrado su primer gran acuerdo de legislatura para asegurarse la mayoría en las Mesas del Congreso y del Senado, con el PP presidiendo ambas Cámaras. Pero los dos partidos han alejado la posibilidad de llegar al 23 de diciembre, día en que se constituyen las Cortes, con un pacto programático cerrado.

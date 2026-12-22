@@ -14,6 +14,11 @@ hide:
   <a href="/analisis/2026-12-22/" class="btn-hero">Leer análisis completo →</a>
 </section>
 
+<!-- ee-short:HZurJxCntZc -->
+<div class="ee-short-embed" style="text-align:center;margin:1em 0"><iframe width="315" height="560" src="https://www.youtube.com/embed/HZurJxCntZc" title="¿186 diputados y sin programa? Sillones hoy, programa mañana #shorts" frameborder="0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p style="text-align:center"><a href="https://youtube.com/shorts/HZurJxCntZc">Ver el Short en YouTube</a> · <a href="/analisis/2026-12-22/">Leer la autopsia</a></p>
+
+
 
 <div class="ee-adsense-slot" id="adsense-home-top" data-slot="home-top"></div>
 <section class="ee-ticker">
