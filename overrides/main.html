@@ -230,6 +230,18 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .reader-body p{font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){.card,.playhead,.room{transition:none}}
+
+/* compartir + glosario, integrados en la sala */
+.glossary-link{text-decoration:none}
+.share-room{margin:0 0 26px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,rgba(255,196,0,.10),rgba(5,5,8,.65));padding:14px}
+.share-room .sr-head{display:flex;justify-content:space-between;gap:10px;font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--muted);margin-bottom:12px}
+.share-room .sr-head b{color:var(--yellow);letter-spacing:.12em}
+.share-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.share-btn{min-height:48px;display:flex;align-items:center;justify-content:center;gap:7px;border:1px solid rgba(255,255,255,.16);border-radius:11px;background:rgba(0,0,0,.45);font-weight:800;font-size:14px;text-decoration:none;padding:10px 6px;text-align:center}
+.share-btn:hover,.share-btn:focus-visible{border-color:var(--yellow);color:var(--yellow)}
+.share-status{min-height:18px;margin-top:9px;font-size:13px;color:var(--yellow)}
+#shareActive{color:var(--yellow);font-weight:800}
+@media(max-width:640px){.share-grid{grid-template-columns:repeat(2,1fr)}.share-btn{min-height:52px}.glossary-link{padding:7px 9px}}
 </style>
 </head>
 <body>
@@ -244,7 +256,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     </a>
     <div class="tools">
       <span class="pill mode"><span class="dot"></span>Edición NY · en la sala</span>
-      <nav class="archive-links" aria-label="Archivo"><a href="/analisis/">Archivo · 118 análisis</a><a href="/noticias/">Noticias</a><a href="/analisis/2026-12-26/">NY IA</a></nav><nav class="socials" aria-label="Redes de Somos El Encuadre">
+      <a class="pill glossary-link" href="/glosario/">Glosario</a><nav class="archive-links" aria-label="Archivo"><a href="/analisis/">Archivo · 118 análisis</a><a href="/noticias/">Noticias</a><a href="/analisis/2026-12-26/">NY IA</a></nav><nav class="socials" aria-label="Redes de Somos El Encuadre">
         <a href="https://www.tiktok.com/@somos.el.encuadre" target="_blank" rel="noopener" aria-label="TikTok de Somos El Encuadre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg></a>
         <a href="https://www.instagram.com/somoselencuadre" target="_blank" rel="noopener" aria-label="Instagram de Somos El Encuadre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.58.01 4.85.07 3.25.15 4.73 1.69 4.88 4.88.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.18-1.63 4.73-4.88 4.88-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.73-1.7-4.88-4.88C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85C2.42 3.96 3.9 2.42 7.15 2.27 8.42 2.21 8.8 2.2 12 2.2zM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95C23.73 2.7 21.31.27 16.95.07 15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zm0 10.15A4 4 0 1 1 16 12a4 4 0 0 1-4 3.99zm7.85-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"/></svg></a>
         <a href="https://x.com/SomosElEncuadre" target="_blank" rel="noopener" aria-label="X de Somos El Encuadre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644z"/></svg></a>
@@ -271,7 +283,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <div class="tl-head">
       <span><span class="rec">● REC</span>&nbsp; EDICION_22<span class="ext">.prproj</span></span>
       <span id="timecode">00:00:00:00</span>
-      <button id="playBtn" type="button" aria-pressed="true">❚❚ Pausa</button>
+      <button id="playBtn" type="button" aria-pressed="true">❚❚ Pausa</button><button id="shareActive" type="button" aria-label="Compartir el post activo">↗ Exportar</button>
     </div>
     <div class="ruler"></div>
     <div class="clips" id="clips"><div class="playhead" id="playhead"></div></div>
@@ -288,7 +300,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <article class="reader-body">
         <span class="tag">La autopsia</span>
         <h2 id="readerTitle">Nueva York le pone la factura a la IA: si gastas como <span class="num">diez mil hervidores</span>, pagas como todos</h2>
-        <p class="reader-meta">Según la oficina de la gobernadora de Nueva York · Método: la épica verde como cortina · <a href="/analisis/2026-12-26/">Artículo permanente</a> · <a href="https://youtu.be/90D-d49IKVI" target="_blank" rel="noopener">YouTube</a> · <a href="https://open.spotify.com/episode/210IHfwosumzJ3NySCgNlM" target="_blank" rel="noopener">Spotify</a></p>
+        <p class="reader-meta">Según la oficina de la gobernadora de Nueva York · Método: <a href="/glosario/">la épica verde como cortina</a> · <a href="/analisis/2026-12-26/">Artículo permanente</a> · <a href="https://youtu.be/90D-d49IKVI" target="_blank" rel="noopener">YouTube</a> · <a href="https://open.spotify.com/episode/210IHfwosumzJ3NySCgNlM" target="_blank" rel="noopener">Spotify</a></p>
 
         <section class="media-room" aria-label="Short y podcast de este artículo">
           <div class="mr-head"><span><span class="rec">● REC</span>&nbsp; SALA_DE_MONTAJE</span><span>short · podcast · vídeo</span></div>
@@ -304,6 +316,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <div class="mr-pane" id="paneVert" role="tabpanel" hidden><iframe class="mr-frame vert" src="https://www.youtube.com/embed/90D-d49IKVI" title="Vídeo NY en YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><p class="mr-note"><a href="https://youtu.be/90D-d49IKVI" target="_blank" rel="noopener">Ver en YouTube →</a></p></div>
         </section>
 
+        <section class="share-room" aria-label="Compartir este artículo"><div class="sr-head"><span><b>● EXPORTAR</b>&nbsp; COMPARTE_EL_CLIP</span><span>sin salir de la sala</span></div><div class="share-grid" data-share data-share-url="https://elencuadre.pages.dev/analisis/2026-12-26/" data-share-title="Nueva York le pone la factura a la IA — Somos El Encuadre"></div><p class="share-status" role="status" aria-live="polite"></p></section>
         <p>Imagina que mañana tu vecino instala en el garaje diez mil hervidores de agua, los enciende todos a la vez, los deja funcionando día y noche, y encima le pide al ayuntamiento que le perdone los impuestos porque, oye, es innovación. Tú, mientras tanto, pagas tu factura de la luz con la cara de quien ha visto el precio del kilovatio y ha decidido ducharse con agua fría por principios. Pues eso, a escala industrial y con corbata, es lo que llevaba años pasando con los centros de datos que entrenan y mueven la inteligencia artificial. Y Nueva York, esta semana, ha dicho basta. O al menos ha dicho: vale, pero pagas.</p>
         <p>La gobernadora Kathy Hochul firmó la Responsible Data Center Development Act, la ley S.10642/A.11560, anunciada por su oficina el 24 de diciembre de 2026 como las protecciones más fuertes del país frente al desarrollo descontrolado de centros de datos hiperescala (<a href="https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law" target="_blank" rel="noopener">fuente oficial</a>). Fíjate en la fecha: Nochebuena. Mientras tú peleabas con el cuñado por el último langostino, Nueva York le ponía un candado a la factura eléctrica del futuro. Hay gente que envuelve regalos y gente que envuelve moratorias. Cada uno su Navidad.</p>
 
@@ -355,7 +368,7 @@ var POSTS=[
   title:'Nueva York le pone la factura a la IA: <span class="num">10.000 hervidores</span>',
   text:"20 MW, 70 % renovable en 2040 y un millón por megavatio al barrio. Si gastas como diez mil hervidores, pagas como todos.",
   src:"Oficina de la gobernadora de NY",
-  url:"#"},
+  url:"https://elencuadre.pages.dev/analisis/2026-12-26/"},
  {tag:"La autopsia",file:"autopsia_186.mp4",
   title:'¿<span class="num">186</span> diputados y aún no saben si entran en el Gobierno?',
   text:"PP y Vox cierran las Mesas —134 + 52— y alejan el programa a después del 23. Primero los sillones; el programa, mañana.",
@@ -523,10 +536,46 @@ bgToggle.addEventListener('click',function(){
   bgToggle.innerHTML=empty?'<span class="long">Ver </span>presentador':'<span class="long">Ver </span>sala vacía';
 });
 
+
+/* compartir: lector + post activo de la timeline */
+function shareTargets(url,title){
+  var u=encodeURIComponent(url),t=encodeURIComponent(title);
+  return [
+    ['𝕏 X','https://x.com/intent/tweet?url='+u+'&text='+t],
+    ['WhatsApp','https://api.whatsapp.com/send?text='+t+'%20'+u],
+    ['Telegram','https://t.me/share/url?url='+u+'&text='+t],
+    ['Facebook','https://www.facebook.com/sharer/sharer.php?u='+u]
+  ];
+}
+function copyShare(url,status){
+  function done(){ if(status)status.textContent='Enlace copiado. Pégalo donde quieras, socio.'; }
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(done).catch(function(){window.prompt('Copia el enlace:',url);});}
+  else window.prompt('Copia el enlace:',url);
+}
+document.querySelectorAll('[data-share]').forEach(function(box){
+  var url=box.getAttribute('data-share-url'),title=box.getAttribute('data-share-title');
+  var status=box.parentElement.querySelector('.share-status');
+  shareTargets(url,title).forEach(function(x){
+    var a=document.createElement('a');a.className='share-btn';a.href=x[1];a.target='_blank';a.rel='noopener noreferrer';a.textContent=x[0];box.appendChild(a);
+  });
+  var native=document.createElement('button');native.type='button';native.className='share-btn';native.textContent='↗ Compartir';
+  native.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:title,text:title,url:url}).catch(function(){});}
+    else copyShare(url,status);
+  });box.appendChild(native);
+  var copy=document.createElement('button');copy.type='button';copy.className='share-btn';copy.textContent='🔗 Copiar enlace';
+  copy.addEventListener('click',function(){copyShare(url,status);});box.appendChild(copy);
+});
+document.getElementById('shareActive').addEventListener('click',function(){
+  var p=POSTS[idx],title=p.title.replace(/<[^>]+>/g,'')+' — Somos El Encuadre';
+  if(navigator.share){navigator.share({title:title,text:p.text,url:p.url}).catch(function(){});}
+  else window.open('https://api.whatsapp.com/send?text='+encodeURIComponent(title+' '+p.url),'_blank','noopener');
+});
+
 window.addEventListener('resize',layout);
 layout(); restart();
 </script>
-<noscript><nav><a href="/analisis/">Archivo de análisis</a> · <a href="/noticias/">Noticias</a> · <a href="/analisis/2026-12-26/">Nueva York le pone la factura a la IA</a></nav></noscript></body>
+<noscript><nav><a href="/analisis/">Archivo de análisis</a> · <a href="/noticias/">Noticias</a> · <a href="/glosario/">Glosario de métodos</a> · <a href="/analisis/2026-12-26/">Nueva York le pone la factura a la IA</a></nav></noscript></body>
 </html>
 
 {% else %}
