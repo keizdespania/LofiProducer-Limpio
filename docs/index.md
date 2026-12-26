@@ -8,10 +8,10 @@ hide:
 
 <section class="ee-hero-dia">
   <div class="ee-hero-badge">HOY EN EL ENCUADRE</div>
-  <img src="/media/imagenes/post_2026-12-22_largo_1.png" alt="La autopsia: 186 diputados, Mesas cerradas y programa aplazado" class="ee-hero-img" loading="eager">
-  <h1 class="ee-hero-titulo"><a href="/analisis/2026-12-22/">La autopsia: 186 diputados, Mesas cerradas y programa aplazado</a></h1>
-  <p class="ee-hero-desc">PP y Vox cierran las Mesas del Congreso y el Senado, pero alejan el pacto programático antes del 23, según Europa Press.</p>
-  <a href="/analisis/2026-12-22/" class="btn-hero">Leer análisis completo →</a>
+  <img src="/media/imagenes/post_2026-12-26_ny_ia.svg" alt="Nueva York le pone la factura a la IA" class="ee-hero-img" loading="eager">
+  <h1 class="ee-hero-titulo"><a href="/analisis/2026-12-26/">Nueva York le pone la factura a la IA: si gastas como diez mil hervidores, pagas como todos</a></h1>
+  <p class="ee-hero-desc">Centros de datos de 20 MW o más: 70 % renovable en 2040, fin de exenciones y un millón por megavatio para la comunidad, según la oficina de la gobernadora.</p>
+  <a href="/analisis/2026-12-26/" class="btn-hero">Leer análisis completo →</a>
 </section>
 
 <!-- ee-short:HZurJxCntZc -->
@@ -24,6 +24,7 @@ hide:
 <section class="ee-ticker">
   <div class="ee-ticker-titulo">ÚLTIMA HORA</div>
   <ul class="ee-ticker-lista">
+<li><a href="/analisis/2026-12-26/"><span class="ee-ticker-num">NY</span> Nueva York le pone la factura a la IA: diez mil hervidores</a></li>
 <li><a href="/analisis/2026-12-22/dossier/"><span class="ee-ticker-num">01</span> Dossier: el indulto ya está en el BOE y los dos relojes judiciales</a></li>
 <li><a href="/analisis/2026-12-22/angulo/"><span class="ee-ticker-num">02</span> El ángulo: 2.200 páginas de traspaso y el 98,9% ya estaba en internet</a></li>
 <li><a href="/analisis/2026-12-22/pildora/"><span class="ee-ticker-num">03</span> Detector de trucos: 2.870 millones de ilusión, 0,001% de Gordo</a></li>
