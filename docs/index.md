@@ -1,5 +1,5 @@
 ---
-template: home.html
+template: piloto.html
 title: Somos El Encuadre — Las noticias, encuadradas con guasa
 description: Blog de posts en modo comedia: el mismo dato y el mismo método, contados desde la sala de edición con el presentador amarillo.
 hide:
