@@ -2,6 +2,31 @@
 hide:
   - navigation
 ---
+<style>
+.md-header,.md-footer,.md-sidebar,.md-tabs{display:none!important}
+body{background:#050505!important;color:#fff!important}
+.md-main{background:radial-gradient(900px 500px at 80% -10%,rgba(255,210,0,.28),transparent 60%),linear-gradient(180deg,#0a0a0a,#050505)!important}
+.md-content{max-width:980px;margin:auto}
+.md-typeset{color:#f5f5f5}
+.sala-top{position:sticky;top:0;z-index:5;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:rgba(5,5,5,.92);backdrop-filter:blur(10px);border:1px solid rgba(255,210,0,.35);border-radius:18px;padding:10px 14px;margin:14px 0 22px}
+.sala-top a{color:#ffd200!important;font-weight:800;text-decoration:none}
+.sala-redes{display:flex;gap:12px;flex-wrap:wrap;font-size:.85rem}
+.holo-hero{border:1px solid rgba(255,210,0,.45)!important;background:linear-gradient(135deg,rgba(255,210,0,.16),rgba(255,255,255,.04))!important;border-radius:24px!important;padding:28px!important;box-shadow:0 20px 60px rgba(0,0,0,.55)}
+.holo-hero h1{color:#ffd200!important;font-size:clamp(2rem,7vw,4rem)!important;line-height:.95}
+.holo-filter-btn{border:1px solid rgba(255,210,0,.5)!important;background:#111!important;color:#fff!important;border-radius:999px!important;padding:8px 14px!important}
+.holo-filter-btn.active{background:#ffd200!important;color:#000!important}
+.glossary-row{background:rgba(255,255,255,.055)!important;border:1px solid rgba(255,255,255,.14)!important;border-radius:18px!important;margin:10px 0!important;overflow:hidden}
+.glossary-header{padding:16px!important;cursor:pointer}
+.glossary-term{color:#fff!important;font-size:1.05rem}
+.glossary-author,.glossary-term-en{color:#ffd200!important}
+.holo-badge{background:#ffd200!important;color:#000!important;border-radius:999px!important;padding:3px 9px!important;font-weight:800}
+.glossary-body,.glossary-definition{color:#e8e8e8!important;padding:0 16px 16px!important}
+.sala-share{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.sala-share a,.sala-share button{background:#ffd200;color:#000!important;border:0;border-radius:999px;padding:10px 16px;font-weight:900;text-decoration:none;cursor:pointer}
+@media(max-width:640px){.md-content__inner{margin:0 10px}.holo-hero{padding:20px!important}.glossary-header{padding:14px!important}}
+</style>
+<div class="sala-top"><a href="/">◉ SOMOS EL ENCUADRE</a><nav class="sala-redes"><a href="/">Sala</a><a href="/analisis/">Archivo</a><a href="/noticias/">Noticias</a><a href="https://www.tiktok.com/@somos.el.encuadre">TikTok</a><a href="https://www.instagram.com/somoselencuadre">Instagram</a><a href="https://x.com/SomosElEncuadre">X</a><a href="https://www.youtube.com/@SomosElEncuadre.oficial">YouTube</a><a href="https://t.me/somoselencuadre">Telegram</a></nav></div>
+<div class="sala-share"><strong style="align-self:center;color:#ffd200">● EXPORTAR / COMPARTE_EL_CLIP</strong><a href="https://x.com/intent/post?text=Glosario%20Somos%20El%20Encuadre&url=https%3A%2F%2Felencuadre.pages.dev%2Fglosario%2F">X</a><a href="https://wa.me/?text=Glosario%20https%3A%2F%2Felencuadre.pages.dev%2Fglosario%2F">WhatsApp</a><a href="https://t.me/share/url?url=https%3A%2F%2Felencuadre.pages.dev%2Fglosario%2F&text=Glosario">Telegram</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Felencuadre.pages.dev%2Fglosario%2F">Facebook</a><button onclick="navigator.clipboard.writeText(location.href);this.textContent='Copiado ✓'">Copiar enlace</button></div>
 
 <div class="holo-hero">
   <h1>El Arsenal Cognitivo</h1>
