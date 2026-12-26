@@ -362,8 +362,33 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   </div>
 </div>
 
+<div class="reader" id="readerPres" hidden role="dialog" aria-modal="true" aria-labelledby="readerPresTitle">
+  <div class="reader-panel">
+    <div class="reader-bar"><span></span><span></span><span></span><em>presentacion_podcast.mp4</em>
+      <button class="reader-close" id="readerPresClose" type="button">← Volver</button>
+    </div>
+    <div class="reader-scroll">
+      <article class="reader-body">
+        <span class="tag">📌 Fijado · Presentación</span>
+        <h2 id="readerPresTitle">Somos El Encuadre: las noticias, <span class="num">encuadradas con guasa</span></h2>
+        <p class="reader-meta">Mala y Doc · Podcast · 52 segundos · <a href="https://youtu.be/dbKgFlVdwpg" target="_blank" rel="noopener">Ver en YouTube</a> · <a href="https://open.spotify.com/show/18Cg2yjMYpjmqYffJr5gYp" target="_blank" rel="noopener">Escuchar en Spotify</a></p>
+        <section class="media-room" aria-label="Vídeo de presentación del podcast">
+          <div class="mr-head"><span><span class="rec">● REC</span>&nbsp; PRESENTACION</span><span>16:9 · 0:52</span></div>
+          <div class="mr-pane"><iframe class="mr-frame horiz" id="presFrame" src="https://www.youtube.com/embed/dbKgFlVdwpg" title="Presentación de Somos El Encuadre en YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><p class="mr-note"><a href="https://youtu.be/dbKgFlVdwpg" target="_blank" rel="noopener">Ver en YouTube →</a></p></div>
+        </section>
+        <p>Dato, fuente y método, en modo comedia. Esta tarjeta queda fijada la primera del timeline: la puerta de entrada a la sala.</p>
+      </article>
+    </div>
+  </div>
+</div>
+
 <script>
 var POSTS=[
+ {tag:"📌 Fijado · Presentación",file:"presentacion_podcast.mp4",reader:"presentacion",
+  title:'Somos El Encuadre: <span class="num">52 segundos</span> para encuadrarlo todo',
+  text:"Mala y Doc presentan el podcast: dato, fuente, método y guasa. Dale al play y entra en la sala.",
+  src:"Somos El Encuadre",
+  url:"https://youtu.be/dbKgFlVdwpg"},
  {tag:"La autopsia",file:"nueva_york_ia.mp4",reader:true,
   title:'Nueva York le pone la factura a la IA: <span class="num">10.000 hervidores</span>',
   text:"20 MW, 70 % renovable en 2040 y un millón por megavatio al barrio. Si gastas como diez mil hervidores, pagas como todos.",
@@ -412,19 +437,19 @@ var cards=POSTS.map(function(p,i){
   el.className='card';
   el.innerHTML='<div class="bar"><span></span><span></span><span></span><em>'+p.file+'</em></div>'+
     '<div class="body"><span class="tag">'+p.tag+'</span><h2>'+p.title+'</h2><p>'+p.text+'</p>'+
-    '<div class="meta"><span>Según '+p.src+'</span><a href="'+p.url+'">'+(p.reader?'Leer el artículo →':'Leer el post →')+'</a></div></div>';
+    '<div class="meta"><span>Según '+p.src+'</span><a href="'+p.url+'">'+(p.reader==='presentacion'?'▶ Ver presentación →':p.reader?'Leer el artículo →':'Leer el post →')+'</a></div></div>';
   if(p.reader){
-    el.querySelector('.meta a').addEventListener('click',function(e){e.preventDefault();openReader();});
+    el.querySelector('.meta a').addEventListener('click',function(e){e.preventDefault();openReader(p.reader);});
   }
   el.addEventListener('click',function(){
     if(i!==idx){go(i);restart();}
-    else if(p.reader){openReader();}
+    else if(p.reader){openReader(p.reader);}
   });
   carousel.appendChild(el);
   return el;
 });
 
-var SHORTS=['NY · IA','Autopsia','Pensiones','RTVE','Dossier','Píldora'];
+var SHORTS=['📌 Presentación','NY · IA','Autopsia','Pensiones','RTVE','Dossier','Píldora'];
 var clips=POSTS.map(function(p,i){
   var b=document.createElement('button');
   b.type='button'; b.className='clip';
@@ -498,12 +523,14 @@ carousel.addEventListener('click',function(e){ if(dragged){e.preventDefault();e.
 /* lector del artículo de Nueva York */
 var reader=document.getElementById('reader'),
     readerScroll=document.getElementById('readerScroll'),
-    readerClose=document.getElementById('readerClose');
-function openReader(){
+    readerClose=document.getElementById('readerClose'),
+    readerPres=document.getElementById('readerPres'),
+    readerPresClose=document.getElementById('readerPresClose'),
+    presFrame=document.getElementById('presFrame');
+function openReader(which){
   clearInterval(timer);
-  reader.hidden=false;
-  readerScroll.scrollTop=0;
-  readerClose.focus();
+  if(which==='presentacion'){readerPres.hidden=false;readerPresClose.focus();}
+  else{reader.hidden=false;readerScroll.scrollTop=0;readerClose.focus();}
 }
 function pauseMedia(){
   reader.querySelectorAll('video,audio').forEach(function(m){m.pause();});
@@ -511,6 +538,7 @@ function pauseMedia(){
 function closeReader(){
   pauseMedia();
   reader.hidden=true;
+  if(!readerPres.hidden){readerPres.hidden=true;var src=presFrame.src;presFrame.src='';presFrame.src=src;}
   restart();
 }
 /* pestañas de la sala de montaje */
@@ -527,6 +555,8 @@ mrTabs.forEach(function(tab){
   });
 });
 readerClose.addEventListener('click',closeReader);
+readerPresClose.addEventListener('click',closeReader);
+readerPres.addEventListener('click',function(e){ if(e.target===readerPres)closeReader(); });
 reader.addEventListener('click',function(e){ if(e.target===reader)closeReader(); });
 
 /* fondo: presentador / sala vacía */
