@@ -243,6 +243,26 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 #shareActive{color:var(--yellow);font-weight:800}
 @media(max-width:640px){.share-grid{grid-template-columns:repeat(2,1fr)}.share-btn{min-height:52px}.glossary-link{padding:7px 9px}}
 .media-btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.media-btns a{background:#ffd400;color:#111;padding:8px 12px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none}.media-btns a.sp{background:#1db954;color:#fff}.media-btns a.sh{background:#ff0033;color:#fff}
+
+/* lector ampliado: toda la web dentro del index */
+.reader-panel{width:min(880px,100%);animation:cardGrow .38s cubic-bezier(.22,.9,.24,1)}
+@keyframes cardGrow{from{transform:scale(.92) translateY(26px);opacity:.4}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.reader-panel{animation:none}}
+.gen-body h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;letter-spacing:-.015em;font-size:clamp(28px,4.6vw,44px);line-height:1.05;margin:6px 0 18px}
+.gen-body h2{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(20px,3vw,26px);line-height:1.12;margin:30px 0 12px;color:var(--yellow)}
+.gen-body h3,.gen-body h4{font-family:"Bricolage Grotesque",sans-serif;margin:24px 0 10px}
+.gen-body p,.gen-body li{font-size:16.5px;line-height:1.68;color:#f0e9d4}
+.gen-body p{margin-bottom:16px}.gen-body a{color:var(--yellow);text-decoration:underline;text-underline-offset:3px}
+.gen-body img{max-width:100%;height:auto;border-radius:14px}
+.gen-body iframe{max-width:100%;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#000}
+.gen-body iframe[src*="spotify"]{aspect-ratio:auto;height:232px}
+.gen-body iframe[src*="shorts"],.gen-body iframe[src*="embed/"][src*="vert"]{aspect-ratio:9/16;max-width:380px;display:block;margin:auto}
+.gen-body blockquote{border-left:3px solid var(--yellow);margin:20px 0;padding:4px 0 4px 16px;color:var(--muted)}
+.gen-body table{display:block;overflow-x:auto;border-collapse:collapse}.gen-body td,.gen-body th{border:1px solid rgba(255,255,255,.16);padding:8px}
+.gen-body input[type=search],.gen-body input[type=text]{width:100%;padding:14px;border-radius:12px;border:1px solid var(--line);background:#000;color:#fff;font-size:16px;margin:10px 0 18px}
+.gen-loading{padding:60px 20px;text-align:center;color:var(--yellow);font-family:"JetBrains Mono",monospace}
+.gen-share{margin-top:34px}
+@media(max-width:640px){.gen-body p,.gen-body li{font-size:16px}}
 </style>
 </head>
 <body>
@@ -383,6 +403,14 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   </div>
 </div>
 
+
+<div class="reader" id="readerGen" hidden role="dialog" aria-modal="true" aria-label="Lector ampliado">
+ <div class="reader-panel">
+  <div class="reader-bar"><span></span><span></span><span></span><em id="genFile">articulo.mp4</em>
+   <button class="reader-close" id="genClose" type="button">← Volver a la sala</button></div>
+  <div class="reader-scroll" id="genScroll"><article class="reader-body gen-body" id="genBody"></article></div>
+ </div>
+</div>
 <script>
 var POSTS=[
  {tag:"📌 Fijado · Presentación",file:"presentacion_podcast.mp4",reader:"presentacion",
@@ -601,6 +629,82 @@ document.getElementById('shareActive').addEventListener('click',function(){
   if(navigator.share){navigator.share({title:title,text:p.text,url:p.url}).catch(function(){});}
   else window.open('https://api.whatsapp.com/send?text='+encodeURIComponent(title+' '+p.url),'_blank','noopener');
 });
+
+
+/* ===== lector ampliado genérico: artículos y glosario dentro del index ===== */
+(function(){
+ var gen=document.getElementById('readerGen'),body=document.getElementById('genBody'),
+     scroll=document.getElementById('genScroll'),file=document.getElementById('genFile'),
+     curUrl=null;
+ function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+ function shareHtml(url,title){
+   var u=encodeURIComponent(url),tt=encodeURIComponent(title+' — Somos El Encuadre');
+   return '<div class="share-room gen-share"><div class="sr-head"><b>↗ EXPORTAR</b><span>comparte sin salir de la sala</span></div><div class="share-grid">'
+   +'<a class="share-btn" target="_blank" rel="noopener" href="https://x.com/intent/tweet?url='+u+'&text='+tt+'">𝕏 X</a>'
+   +'<a class="share-btn" target="_blank" rel="noopener" href="https://api.whatsapp.com/send?text='+tt+'%20'+u+'">WhatsApp</a>'
+   +'<a class="share-btn" target="_blank" rel="noopener" href="https://t.me/share/url?url='+u+'&text='+tt+'">Telegram</a>'
+   +'<a class="share-btn" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u='+u+'">Facebook</a>'
+   +'<button class="share-btn" type="button" data-gen-share>↗ Compartir</button>'
+   +'<button class="share-btn" type="button" data-gen-copy>🔗 Copiar enlace</button></div>'
+   +'<div class="share-status" aria-live="polite"></div></div>';
+ }
+ window.openGen=function(url,label){
+   curUrl=new URL(url,location.href).href;
+   file.textContent=label||curUrl.replace(location.origin,'');
+   gen.hidden=false;scroll.scrollTop=0;document.getElementById('genClose').focus();
+   body.innerHTML='<div class="gen-loading">● REC · cargando en la sala…</div>';
+   try{history.pushState({gen:curUrl},'',curUrl)}catch(e){}
+   fetch(curUrl).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(html){
+     var doc=new DOMParser().parseFromString(html,'text/html');
+     var inner=doc.querySelector('.md-content__inner')||doc.querySelector('article')||doc.body;
+     inner.querySelectorAll('.ee-share-box,.ee-redes-cross,script,style,.md-source-file').forEach(function(n){n.remove()});
+     inner.querySelectorAll('a[href]').forEach(function(a){a.href=new URL(a.getAttribute('href'),curUrl).href});
+     inner.querySelectorAll('img[src]').forEach(function(i){i.src=new URL(i.getAttribute('src'),curUrl).href;i.loading='lazy'});
+     var title=(doc.querySelector('h1')||{}).textContent||doc.title;
+     body.innerHTML=inner.innerHTML+shareHtml(curUrl,title.trim());
+     scroll.scrollTop=0;
+     var inp=body.querySelector('input[type=search],input[type=text]');
+     if(inp&&/glosario/.test(curUrl)){inp.addEventListener('input',function(){
+       var q=inp.value.toLowerCase();
+       body.querySelectorAll('h2,h3,li,p').forEach(function(n){
+         if(n.contains(inp))return;
+         n.style.display=(!q||n.textContent.toLowerCase().indexOf(q)>-1)?'':'none';});
+     });}
+   }).catch(function(){
+     body.innerHTML='<p>No ha cargado dentro de la sala.</p><p><a href="'+curUrl+'">Abrir la página permanente →</a></p>';
+   });
+ };
+ function closeGen(push){
+   body.querySelectorAll('iframe').forEach(function(f){f.src='about:blank'});
+   gen.hidden=true;curUrl=null;
+   if(push!==false){try{history.pushState({},'','/')}catch(e){}}
+   if(window.restart)restart();
+ }
+ document.getElementById('genClose').addEventListener('click',function(){closeGen(true)});
+ gen.addEventListener('click',function(e){if(e.target===gen)closeGen(true)});
+ window.addEventListener('popstate',function(){if(!gen.hidden)closeGen(false)});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!gen.hidden)closeGen(true)});
+ body.addEventListener('click',function(e){
+   var sh=e.target.closest('[data-gen-share]'),cp=e.target.closest('[data-gen-copy]');
+   if(sh){if(navigator.share)navigator.share({title:document.title,url:curUrl}).catch(function(){});return}
+   if(cp){if(navigator.clipboard)navigator.clipboard.writeText(curUrl);body.querySelector('.share-status').textContent='Enlace copiado, socio.';return}
+   var a=e.target.closest('a[href]');if(!a)return;
+   var u=new URL(a.href,location.href);
+   if(u.origin===location.origin&&u.pathname!=='/'&&!/\.(png|jpe?g|webp|svg|mp4|mp3|pdf|xml|txt)$/i.test(u.pathname)){
+     e.preventDefault();openGen(u.href,u.pathname.replace(/\//g,' ').trim()+'.mp4');
+   }
+ });
+ /* tarjetas: ver artículo = tarjeta grande dentro del index */
+ document.getElementById('carousel').addEventListener('click',function(e){
+   var a=e.target.closest('.meta a');if(!a)return;
+   var u=new URL(a.href,location.href);
+   if(u.origin===location.origin){e.preventDefault();e.stopPropagation();openGen(u.href);}
+ },true);
+ /* glosario y archivo también dentro */
+ document.querySelectorAll('.glossary-link,.archive-links a').forEach(function(a){
+   a.addEventListener('click',function(e){e.preventDefault();openGen(a.href,a.textContent.trim().toLowerCase()+'.mp4');});
+ });
+})();
 
 window.addEventListener('resize',layout);
 layout(); restart();
