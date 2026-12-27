@@ -11,6 +11,13 @@ medio: "Oficina de la gobernadora de Nueva York"
 
 ![Nueva York le pone la factura a la IA](/media/imagenes/post_2026-12-26_ny_ia.svg)
 
+<div class="ee-media-top" style="margin:18px 0">
+<div style="position:relative;padding-top:56.25%"><iframe src="https://www.youtube.com/embed/90D-d49IKVI" title="Videopodcast Somos El Encuadre" loading="lazy" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div>
+<iframe src="https://open.spotify.com/embed/episode/210IHfwosumzJ3NySCgNlM" title="Podcast en Spotify" loading="lazy" style="width:100%;height:152px;border:0;border-radius:12px;margin-top:12px" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+<p style="display:flex;gap:8px;flex-wrap:wrap"><a href="https://youtu.be/90D-d49IKVI" target="_blank" rel="noopener" style="background:#ffd400;color:#111;padding:10px 16px;border-radius:999px;font-weight:700;text-decoration:none">▶️ Vídeo</a> <a href="https://open.spotify.com/episode/210IHfwosumzJ3NySCgNlM" target="_blank" rel="noopener" style="background:#1db954;color:#fff;padding:10px 16px;border-radius:999px;font-weight:700;text-decoration:none">🎧 Spotify</a></p>
+</div>
+
+
 Imagina que mañana tu vecino instala en el garaje diez mil hervidores de agua, los enciende todos a la vez, los deja funcionando día y noche, y encima le pide al ayuntamiento que le perdone los impuestos porque, oye, es innovación. Tú, mientras tanto, pagas tu factura de la luz con la cara de quien ha visto el precio del kilovatio y ha decidido ducharse con agua fría por principios. Pues eso, a escala industrial y con corbata, es lo que llevaba años pasando con los centros de datos que entrenan y mueven la inteligencia artificial. Y Nueva York, esta semana, ha dicho basta. O al menos ha dicho: vale, pero pagas.
 
 La gobernadora Kathy Hochul firmó la Responsible Data Center Development Act, la ley S.10642/A.11560, anunciada por su oficina el 24 de diciembre de 2026 como las protecciones más fuertes del país frente al desarrollo descontrolado de centros de datos hiperescala (fuente oficial: https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law). Fíjate en la fecha: Nochebuena. Mientras tú peleabas con el cuñado por el último langostino, Nueva York le ponía un candado a la factura eléctrica del futuro. Hay gente que envuelve regalos y gente que envuelve moratorias. Cada uno su Navidad.

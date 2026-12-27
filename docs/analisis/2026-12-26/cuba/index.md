@@ -9,6 +9,13 @@ image: /media/imagenes/post_2026-12-26_cuba.svg
 
 ![Trump mira Cuba como trofeo](/media/imagenes/post_2026-12-26_cuba.svg)
 
+<div class="ee-media-top" style="margin:18px 0">
+<div style="position:relative;padding-top:56.25%"><iframe src="https://www.youtube.com/embed/ZT6ChpgG4pg" title="Videopodcast Somos El Encuadre" loading="lazy" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div>
+<iframe src="https://open.spotify.com/embed/episode/4xD7HAGjQBhbXiaIylkqBf" title="Podcast en Spotify" loading="lazy" style="width:100%;height:152px;border:0;border-radius:12px;margin-top:12px" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+<p style="display:flex;gap:8px;flex-wrap:wrap"><a href="https://youtu.be/ZT6ChpgG4pg" target="_blank" rel="noopener" style="background:#ffd400;color:#111;padding:10px 16px;border-radius:999px;font-weight:700;text-decoration:none">▶️ Vídeo</a> <a href="https://open.spotify.com/episode/4xD7HAGjQBhbXiaIylkqBf" target="_blank" rel="noopener" style="background:#1db954;color:#fff;padding:10px 16px;border-radius:999px;font-weight:700;text-decoration:none">🎧 Spotify</a></p>
+</div>
+
+
 Hay presidentes que coleccionan sellos. Donald Trump colecciona mapas. Y ahora mira a Cuba como quien mira una copa en una vitrina: no la necesita, no sabe dónde ponerla, pero le molesta que no lleve su nombre grabado. La noticia que trae laSexta lo resume sin anestesia: deseo de un nuevo triunfo personal frente al desgaste político, con los pros y los contras de invadir Cuba sobre la mesa (https://amp.lasexta.com/noticias/internacional/deseo-nuevo-triunfo-personal-desgaste-politico-pros-contras-trump-invadir-cuba_202612266b2fad2c187d0d4959bfcc19.html). Traducido del idioma titular al idioma vecino: un presidente desgastado busca una foto de victoria, y la isla entera hace de decorado.
 
 Empecemos por lo que se sabe, que en este tema ya es mucho decir. CNN contó el 23 de diciembre que existe planificación militar de alto nivel para una posible operación estadounidense en Cuba, citando a tres funcionarios actuales y a un exfuncionario al tanto de las conversaciones, con objetivos y calendario todavía sin aclarar (https://cnnespanol.cnn.com/2026/12/23/eeuu/analisis-trump-cuba-politica-exterior-trax). Planificación no es invasión, conviene repetirlo antes de que alguien compre palomitas. Los ejércitos planifican hasta cómo invadir la Luna por si acaso. Pero cuando la planificación se filtra a la prensa, ya no es solo un papel en un cajón: es un mensaje. Y el mensaje tiene destinatario en La Habana y también en la televisión estadounidense.

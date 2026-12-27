@@ -242,6 +242,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .share-status{min-height:18px;margin-top:9px;font-size:13px;color:var(--yellow)}
 #shareActive{color:var(--yellow);font-weight:800}
 @media(max-width:640px){.share-grid{grid-template-columns:repeat(2,1fr)}.share-btn{min-height:52px}.glossary-link{padding:7px 9px}}
+.media-btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.media-btns a{background:#ffd400;color:#111;padding:8px 12px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none}.media-btns a.sp{background:#1db954;color:#fff}.media-btns a.sh{background:#ff0033;color:#fff}
 </style>
 </head>
 <body>
@@ -388,27 +389,35 @@ var POSTS=[
   title:'Somos El Encuadre: <span class="num">52 segundos</span> para encuadrarlo todo',
   text:"Mala y Doc presentan el podcast: dato, fuente, método y guasa. Dale al play y entra en la sala.",
   src:"Somos El Encuadre",
-  url:"https://youtu.be/dbKgFlVdwpg"},
+  url:"https://youtu.be/dbKgFlVdwpg",
+  yt:"https://youtu.be/dbKgFlVdwpg",sp:"https://open.spotify.com/show/18Cg2yjMYpjmqYffJr5gYp",short:"",
+ },
  {tag:"La autopsia",file:"pib_decima_trofeo.mp4",
   title:'La economía brinda por una décima y tu cartera pide agua',
   text:"PIB +0,7% trimestral segun el INE, una decima mas de lo previsto. IPC de noviembre: 4,0% anual. Crecer no es llegar a fin de mes.",
   src:"El Pais - INE",
-  url:"https://elencuadre.pages.dev/analisis/2026-12-27/pib/"},
+  url:"https://elencuadre.pages.dev/analisis/2026-12-27/pib/",
+  yt:"https://youtu.be/MOabD6fh6wU",sp:"https://open.spotify.com/episode/6ssVRqkxZRsLEM1xljRwkt",short:"https://youtube.com/shorts/DVUvtOXsjZQ",
+ },
  {tag:"La autopsia",file:"repartidores_huelga.mp4",
   title:'Tu hamburguesa llega caliente, el repartidor llega pagando la gasolina',
   text:"250-300 euros al mes de gasolina, telefono y moto salen de su bolsillo. Convenio de 2006 para una app de 2026.",
   src:"Cadena SER - El Pais",
-  url:"https://elencuadre.pages.dev/analisis/2026-12-27/repartidores/"},
+  url:"https://elencuadre.pages.dev/analisis/2026-12-27/repartidores/",
+  yt:"https://youtu.be/iwGj_ddRLwA",sp:"https://open.spotify.com/episode/2YE88CPJtidlNzSzzVhzOR",short:"https://youtube.com/shorts/MBiNnnKRRiY",
+ },
  {tag:"La autopsia",file:"nueva_york_ia.mp4",reader:true,
   title:'Nueva York le pone la factura a la IA: <span class="num">10.000 hervidores</span>',
   text:"20 MW, 70 % renovable en 2040 y un millón por megavatio al barrio. Si gastas como diez mil hervidores, pagas como todos.",
   src:"Oficina de la gobernadora de NY",
-  url:"https://elencuadre.pages.dev/analisis/2026-12-26/"},
+  url:"https://elencuadre.pages.dev/analisis/2026-12-26/",
+  yt:"https://youtu.be/90D-d49IKVI",sp:"https://open.spotify.com/episode/210IHfwosumzJ3NySCgNlM",short:""},
  {tag:"La autopsia",file:"cuba_trofeo.mp4",
   title:'Trump quiere Cuba como trofeo, pero Cuba <span class="num">no tiene petróleo</span>',
   text:"La factura de invadir una isla: trofeo sin petróleo, coste sin premio. Dato, fuente y guasa.",
   src:"WSJ vía El País Dominicano · Reuters vía El País",
-  url:"https://elencuadre.pages.dev/analisis/2026-12-26/cuba/"}
+  url:"https://elencuadre.pages.dev/analisis/2026-12-26/cuba/",
+  yt:"https://youtu.be/ZT6ChpgG4pg",sp:"https://open.spotify.com/episode/4xD7HAGjQBhbXiaIylkqBf",short:""},
 ];
 
 var carousel=document.getElementById('carousel'),
@@ -422,12 +431,13 @@ var carousel=document.getElementById('carousel'),
 
 document.getElementById('total').textContent=POSTS.length;
 
+function mediaBtns(p){var h='<div class="media-btns">';if(p.yt)h+='<a href="'+p.yt+'" target="_blank" rel="noopener">▶️ Vídeo</a>';if(p.sp)h+='<a class="sp" href="'+p.sp+'" target="_blank" rel="noopener">🎧 Spotify</a>';if(p.short)h+='<a class="sh" href="'+p.short+'" target="_blank" rel="noopener">⚡ Short</a>';return h+'</div>';}
 var cards=POSTS.map(function(p,i){
   var el=document.createElement('article');
   el.className='card';
   el.innerHTML='<div class="bar"><span></span><span></span><span></span><em>'+p.file+'</em></div>'+
     '<div class="body"><span class="tag">'+p.tag+'</span><h2>'+p.title+'</h2><p>'+p.text+'</p>'+
-    '<div class="meta"><span>Según '+p.src+'</span><a href="'+p.url+'">'+(p.reader==='presentacion'?'▶ Ver presentación →':p.reader?'Leer el artículo →':'Leer el post →')+'</a></div></div>';
+    '<div class="meta"><span>Según '+p.src+'</span><a href="'+p.url+'">'+(p.reader==='presentacion'?'▶ Ver presentación →':p.reader?'Leer el artículo →':'Leer el post →')+'</a></div>'+mediaBtns(p)+'</div>';
   if(p.reader){
     el.querySelector('.meta a').addEventListener('click',function(e){e.preventDefault();openReader(p.reader);});
   }
