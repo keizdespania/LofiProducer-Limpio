@@ -233,6 +233,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* compartir + glosario, integrados en la sala */
 .glossary-link{text-decoration:none}
+.gen-frame{width:100%;height:calc(100dvh - 190px);min-height:520px;border:0;border-radius:20px;background:#0a0a0a;display:block}
 /* glosario dentro del index: cada método tarjeta como las del index */
 #genBody .sala-top,#genBody .sala-share{display:none!important}
 #genBody .holo-hero{border:1px solid rgba(255,210,0,.45);background:linear-gradient(135deg,rgba(255,210,0,.16),rgba(255,255,255,.04));border-radius:24px;padding:24px;margin-bottom:16px}
@@ -700,6 +701,14 @@ document.getElementById('shareActive').addEventListener('click',function(){
    gen.hidden=false;scroll.scrollTop=0;document.getElementById('genClose').focus();
    body.innerHTML='<div class="gen-loading">● REC · cargando en la sala…</div>';
    try{history.pushState({gen:curUrl},'',curUrl)}catch(e){}
+   if(new URL(curUrl).pathname.indexOf('/glosario')===0){
+     body.innerHTML='<iframe class="gen-frame" title="Glosario de métodos" src="/glosario/?embed=20261227"></iframe>'+shareHtml(curUrl,'Glosario de métodos');
+     var fr=body.querySelector('iframe');
+     fr.addEventListener('load',function(){try{var d=fr.contentDocument,st=d.createElement('style');
+       st.textContent='.sala-top,.sala-share,.md-header,.md-footer{display:none!important}.buscador{top:8px!important}.md-main__inner{margin-top:0!important}';
+       d.head.appendChild(st);}catch(e){}});
+     scroll.scrollTop=0;return;
+   }
    fetch(curUrl).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(html){
      var doc=new DOMParser().parseFromString(html,'text/html');
      var inner=doc.querySelector('.md-content__inner')||doc.querySelector('article')||doc.body;
