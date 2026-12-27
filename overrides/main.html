@@ -389,6 +389,11 @@ var POSTS=[
   text:"Mala y Doc presentan el podcast: dato, fuente, método y guasa. Dale al play y entra en la sala.",
   src:"Somos El Encuadre",
   url:"https://youtu.be/dbKgFlVdwpg"},
+ {tag:"La autopsia",file:"repartidores_huelga.mp4",
+  title:'Tu hamburguesa llega caliente, el repartidor llega pagando la gasolina',
+  text:"250-300 euros al mes de gasolina, telefono y moto salen de su bolsillo. Convenio de 2006 para una app de 2026.",
+  src:"Cadena SER - El Pais",
+  url:"https://elencuadre.pages.dev/analisis/2026-12-27/repartidores/"},
  {tag:"La autopsia",file:"nueva_york_ia.mp4",reader:true,
   title:'Nueva York le pone la factura a la IA: <span class="num">10.000 hervidores</span>',
   text:"20 MW, 70 % renovable en 2040 y un millón por megavatio al barrio. Si gastas como diez mil hervidores, pagas como todos.",
@@ -429,7 +434,7 @@ var cards=POSTS.map(function(p,i){
   return el;
 });
 
-var SHORTS=['📌 Presentación','NY · IA','Cuba'];
+var SHORTS=['📌 Presentación','Repartidores','NY · IA','Cuba'];
 var clips=POSTS.map(function(p,i){
   var b=document.createElement('button');
   b.type='button'; b.className='clip';
