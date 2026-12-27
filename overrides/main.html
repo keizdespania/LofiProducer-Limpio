@@ -420,6 +420,27 @@ var POSTS=[
   url:"https://youtu.be/dbKgFlVdwpg",
   yt:"https://youtu.be/dbKgFlVdwpg",sp:"https://open.spotify.com/show/18Cg2yjMYpjmqYffJr5gYp",short:"",
  },
+ {tag:"La autopsia",file:"vivienda_boe.mp4",
+  title:'Vivienda: 758,2 millones en el BOE y la casa subiendo al 11,9%',
+  text:"Máximo repartido entre 2027 y 2030 en cuatro comunidades según Capitol, mientras la vivienda subió un 11,9% anual según el INE.",
+  src:"Capitol · BOE · INE",
+  url:"https://elencuadre.pages.dev/analisis/2026-12-27/vivienda/",
+  yt:"https://youtu.be/iVIMMbsBrlI",sp:"https://open.spotify.com/show/18Cg2yjMYpjmqYffJr5gYp",short:"https://youtube.com/shorts/g28NpHzsfCQ",
+ },
+ {tag:"La autopsia",file:"bolsillo_2027.mp4",
+  title:'Bolsillo 2027: te suben por un lado y te cobran por tres',
+  text:"Pensiones +3,5% y salario mínimo de 1.286 euros brutos según El País, pero gas y telecos cobran por el otro lado.",
+  src:"El País",
+  url:"https://elencuadre.pages.dev/analisis/2026-12-27/bolsillo/",
+  yt:"https://youtu.be/i9HuTeb8hMQ",sp:"https://open.spotify.com/show/18Cg2yjMYpjmqYffJr5gYp",short:"https://youtube.com/shorts/KuiVEzJY1Do",
+ },
+ {tag:"La autopsia",file:"europa_zona_gris.mp4",
+  title:'Europa en zona gris: el dron toca el timbre y se esconde',
+  text:"Dron en Polonia, probablemente un Kh-101 en Finlandia y hasta 120 incidentes atribuibles al GRU según el CSIS vía El País.",
+  src:"El País",
+  url:"https://elencuadre.pages.dev/analisis/2026-12-27/europa/",
+  yt:"https://youtu.be/I4rzeVZOr5M",sp:"https://open.spotify.com/show/18Cg2yjMYpjmqYffJr5gYp",short:"https://youtube.com/shorts/tT1vL5bV8eo",
+ },
  {tag:"La autopsia",file:"pib_decima_trofeo.mp4",
   title:'La economía brinda por una décima y tu cartera pide agua',
   text:"PIB +0,7% trimestral segun el INE, una decima mas de lo previsto. IPC de noviembre: 4,0% anual. Crecer no es llegar a fin de mes.",
@@ -477,7 +498,7 @@ var cards=POSTS.map(function(p,i){
   return el;
 });
 
-var SHORTS=['📌 Presentación','PIB','Repartidores','NY · IA','Cuba'];
+var SHORTS=['📌 Presentación','Vivienda','Bolsillo','Europa','PIB','Repartidores','NY · IA','Cuba'];
 var clips=POSTS.map(function(p,i){
   var b=document.createElement('button');
   b.type='button'; b.className='clip';
