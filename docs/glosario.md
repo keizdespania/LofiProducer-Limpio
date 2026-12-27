@@ -26,6 +26,13 @@ body{background:#050505!important;color:#fff!important}
 .sala-share{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
 .sala-share a,.sala-share button{background:#ffd200;color:#000!important;border:0;border-radius:999px;padding:10px 16px;font-weight:900;text-decoration:none;cursor:pointer}
 @media(max-width:640px){.md-content__inner{margin:0 10px}.holo-hero{padding:20px!important}.glossary-header{padding:14px!important}}
+.buscador{position:sticky;top:76px;z-index:4;margin:18px 0;padding:14px;border:1px solid rgba(255,210,0,.45);border-radius:20px;background:rgba(10,10,10,.94);backdrop-filter:blur(12px);box-shadow:0 18px 50px rgba(0,0,0,.5)}
+.buscador label{display:block;color:#ffd200;font-weight:900;letter-spacing:.08em;text-transform:uppercase;font-size:.75rem;margin-bottom:8px}
+.buscador input{width:100%;box-sizing:border-box;min-height:52px;border-radius:999px;border:2px solid rgba(255,210,0,.6);background:#111;color:#fff;padding:12px 18px;font-size:1.05rem;outline:none}
+.buscador input:focus{border-color:#ffd200;box-shadow:0 0 0 4px rgba(255,210,0,.2)}
+#glosario-count{color:#ddd;margin-top:8px;font-size:.9rem}
+.glossary-row{transition:transform .15s,border-color .15s}.glossary-row:hover{border-color:rgba(255,210,0,.55)!important;transform:translateY(-1px)}
+@media(max-width:640px){.sala-top{top:8px}.buscador{top:132px}.sala-redes{display:none}.volver-inicio{flex:1;justify-content:center}}
 </style>
 <div class="sala-top"><a class="volver-inicio" href="/" aria-label="Volver a inicio">← Volver a inicio</a><a href="/">◉ SOMOS EL ENCUADRE</a><nav class="sala-redes"><a href="/">Sala</a><a href="/analisis/">Archivo</a><a href="/noticias/">Noticias</a><a href="https://www.tiktok.com/@somos.el.encuadre">TikTok</a><a href="https://www.instagram.com/somoselencuadre">Instagram</a><a href="https://x.com/SomosElEncuadre">X</a><a href="https://www.youtube.com/@SomosElEncuadre.oficial">YouTube</a><a href="https://t.me/somoselencuadre">Telegram</a></nav></div>
 <div class="sala-share"><strong style="align-self:center;color:#ffd200">● EXPORTAR / COMPARTE_EL_CLIP</strong><a href="https://x.com/intent/post?text=Glosario%20Somos%20El%20Encuadre&url=https%3A%2F%2Felencuadre.pages.dev%2Fglosario%2F">X</a><a href="https://wa.me/?text=Glosario%20https%3A%2F%2Felencuadre.pages.dev%2Fglosario%2F">WhatsApp</a><a href="https://t.me/share/url?url=https%3A%2F%2Felencuadre.pages.dev%2Fglosario%2F&text=Glosario">Telegram</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Felencuadre.pages.dev%2Fglosario%2F">Facebook</a><button onclick="navigator.clipboard.writeText(location.href);this.textContent='Copiado ✓'">Copiar enlace</button></div>
@@ -35,6 +42,7 @@ body{background:#050505!important;color:#fff!important}
   <p>Las 58 técnicas de manipulación y sesgos documentados. Filtra por autor y pulsa cualquier técnica para desplegar la definición.</p>
 </div>
 
+<div class="buscador"><label for="glosario-buscar">🔎 Buscar técnica</label><input id="glosario-buscar" type="search" placeholder="Ej.: miedo, autoridad, sesgo…" autocomplete="off"><div id="glosario-count">58 técnicas</div></div>
 <div class="holo-filters">
   <button class="holo-filter-btn active" data-filter="all">Todas (58)</button>
   <button class="holo-filter-btn" data-filter="bernays">Propaganda (6)</button>
@@ -933,4 +941,10 @@ body{background:#050505!important;color:#fff!important}
   </div>
 </div>
 
+<script>
+(function(){var q=document.getElementById('glosario-buscar'),c=document.getElementById('glosario-count'),rows=[].slice.call(document.querySelectorAll('.glossary-row'));
+function norm(x){return x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+q.addEventListener('input',function(){var v=norm(q.value.trim()),n=0;rows.forEach(function(r){var ok=!v||norm(r.textContent).indexOf(v)>-1;r.style.display=ok?'':'none';if(ok)n++});c.textContent=n+(n===1?' técnica':' técnicas')+(v?' para “'+q.value.trim()+'”':'');});
+})();
+</script>
 <div style="margin:32px 0 48px;text-align:center"><a class="volver-inicio" href="/" aria-label="Volver a inicio">← Volver a inicio</a></div>
