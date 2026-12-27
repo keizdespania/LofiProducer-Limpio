@@ -10,6 +10,8 @@ body{background:#050505!important;color:#fff!important}
 .md-typeset{color:#f5f5f5}
 .sala-top{position:sticky;top:0;z-index:5;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:rgba(5,5,5,.92);backdrop-filter:blur(10px);border:1px solid rgba(255,210,0,.35);border-radius:18px;padding:10px 14px;margin:14px 0 22px}
 .sala-top a{color:#ffd200!important;font-weight:800;text-decoration:none}
+.volver-inicio{display:inline-flex;align-items:center;gap:8px;background:#ffd200;color:#000!important;border-radius:999px;padding:12px 18px;font-weight:900;font-size:1rem;text-decoration:none;min-height:48px;box-shadow:0 8px 24px rgba(255,210,0,.35)}
+.volver-inicio:active{transform:scale(.98)}
 .sala-redes{display:flex;gap:12px;flex-wrap:wrap;font-size:.85rem}
 .holo-hero{border:1px solid rgba(255,210,0,.45)!important;background:linear-gradient(135deg,rgba(255,210,0,.16),rgba(255,255,255,.04))!important;border-radius:24px!important;padding:28px!important;box-shadow:0 20px 60px rgba(0,0,0,.55)}
 .holo-hero h1{color:#ffd200!important;font-size:clamp(2rem,7vw,4rem)!important;line-height:.95}
@@ -25,7 +27,7 @@ body{background:#050505!important;color:#fff!important}
 .sala-share a,.sala-share button{background:#ffd200;color:#000!important;border:0;border-radius:999px;padding:10px 16px;font-weight:900;text-decoration:none;cursor:pointer}
 @media(max-width:640px){.md-content__inner{margin:0 10px}.holo-hero{padding:20px!important}.glossary-header{padding:14px!important}}
 </style>
-<div class="sala-top"><a href="/">◉ SOMOS EL ENCUADRE</a><nav class="sala-redes"><a href="/">Sala</a><a href="/analisis/">Archivo</a><a href="/noticias/">Noticias</a><a href="https://www.tiktok.com/@somos.el.encuadre">TikTok</a><a href="https://www.instagram.com/somoselencuadre">Instagram</a><a href="https://x.com/SomosElEncuadre">X</a><a href="https://www.youtube.com/@SomosElEncuadre.oficial">YouTube</a><a href="https://t.me/somoselencuadre">Telegram</a></nav></div>
+<div class="sala-top"><a class="volver-inicio" href="/" aria-label="Volver a inicio">← Volver a inicio</a><a href="/">◉ SOMOS EL ENCUADRE</a><nav class="sala-redes"><a href="/">Sala</a><a href="/analisis/">Archivo</a><a href="/noticias/">Noticias</a><a href="https://www.tiktok.com/@somos.el.encuadre">TikTok</a><a href="https://www.instagram.com/somoselencuadre">Instagram</a><a href="https://x.com/SomosElEncuadre">X</a><a href="https://www.youtube.com/@SomosElEncuadre.oficial">YouTube</a><a href="https://t.me/somoselencuadre">Telegram</a></nav></div>
 <div class="sala-share"><strong style="align-self:center;color:#ffd200">● EXPORTAR / COMPARTE_EL_CLIP</strong><a href="https://x.com/intent/post?text=Glosario%20Somos%20El%20Encuadre&url=https%3A%2F%2Felencuadre.pages.dev%2Fglosario%2F">X</a><a href="https://wa.me/?text=Glosario%20https%3A%2F%2Felencuadre.pages.dev%2Fglosario%2F">WhatsApp</a><a href="https://t.me/share/url?url=https%3A%2F%2Felencuadre.pages.dev%2Fglosario%2F&text=Glosario">Telegram</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Felencuadre.pages.dev%2Fglosario%2F">Facebook</a><button onclick="navigator.clipboard.writeText(location.href);this.textContent='Copiado ✓'">Copiar enlace</button></div>
 
 <div class="holo-hero">
@@ -930,3 +932,5 @@ body{background:#050505!important;color:#fff!important}
     </div>
   </div>
 </div>
+
+<div style="margin:32px 0 48px;text-align:center"><a class="volver-inicio" href="/" aria-label="Volver a inicio">← Volver a inicio</a></div>
