@@ -15,4 +15,4 @@ El medio advierte que este “apagón de encuestas” no es un simple fallo téc
 
 Este fenómeno importa porque la ausencia de datos fiables crea un vacío que puede ser llenado por rumores, discursos polarizadores y decisiones basadas en conjeturas. En un contexto donde la confianza en las instituciones ya está erosionada, la falta de claridad sobre la opinión popular podría acelerar la **desinformación** y dificultar la construcción de políticas consensuadas. La ciudadanía, por tanto, debe mantenerse alerta y exigir transparencia antes de que el silencio se convierta en la nueva norma.  
 
-[Fuente original]([https://elencuadre.pages.dev/noticias/2026-11-24/002/])
+[Fuente original](https://elencuadre.pages.dev/noticias/2026-11-24/002/)

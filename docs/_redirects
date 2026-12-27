@@ -13,3 +13,32 @@
 /noticias/2026-12-03/005/ /noticias/2026-12-03/005-las-oma-tas-y-antonias-de-triana-vecinas-de-los/ 301
 /noticias/2026-12-03/006/ /noticias/2026-12-03/006-can-ukraine-break-the-deadlock-at-the-front-these/ 301
 /noticias/2026-12-03/007/ /noticias/2026-12-03/007-feij-o-y-abascal-se-re-nen-para-comenzar-las-negoc/ 301
+# 404 Search Console 2026-12-27: enlaces .md viejos del footer
+/index.md / 301
+/glosario.md /glosario/ 301
+/sobre.md /sobre/ 301
+/privacidad.md /privacidad/ 301
+/contacto.md /contacto/ 301
+/aviso-legal.md /aviso-legal/ 301
+/proximamente.md /proximamente/ 301
+/metodo/ /glosario/ 301
+/metodo /glosario/ 301
+/search/ /analisis/ 301
+# Imagenes de posts oct/nov perdidas -> fondo de marca (302, si vuelven se quita)
+/media/imagenes/post_2026-10-31_* /media/imagenes/fondo_encuadre.jpg 302
+/media/imagenes/post_2026-11-01_* /media/imagenes/fondo_encuadre.jpg 302
+/media/imagenes/post_2026-11-02_* /media/imagenes/fondo_encuadre.jpg 302
+/media/imagenes/post_2026-11-03_* /media/imagenes/fondo_encuadre.jpg 302
+/media/imagenes/post_2026-11-04_* /media/imagenes/fondo_encuadre.jpg 302
+/media/imagenes/post_2026-11-05_* /media/imagenes/fondo_encuadre.jpg 302
+/media/imagenes/post_2026-11-06_* /media/imagenes/fondo_encuadre.jpg 302
+/media/imagenes/post_2026-11-07_* /media/imagenes/fondo_encuadre.jpg 302
+/media/imagenes/post_2026-11-08_* /media/imagenes/fondo_encuadre.jpg 302
+/media/imagenes/post_2026-11-09_* /media/imagenes/fondo_encuadre.jpg 302
+/media/imagenes/post_2026-11-10_* /media/imagenes/fondo_encuadre.jpg 302
+/media/imagenes/post_2026-11-11_* /media/imagenes/fondo_encuadre.jpg 302
+/media/imagenes/post_2026-11-12_* /media/imagenes/fondo_encuadre.jpg 302
+/media/imagenes/post_2026-11-13_* /media/imagenes/fondo_encuadre.jpg 302
+/media/imagenes/post_2026-11-16_* /media/imagenes/fondo_encuadre.jpg 302
+/media/imagenes/post_2026-11-20_* /media/imagenes/fondo_encuadre.jpg 302
+/media/imagenes/post_2026-11-21_* /media/imagenes/fondo_encuadre.jpg 302

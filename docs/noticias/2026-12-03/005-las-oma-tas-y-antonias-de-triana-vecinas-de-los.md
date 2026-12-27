@@ -17,4 +17,4 @@ El ambiente se volvió aún más picante cuando una testigo anónima aseguró ha
 
 ¿Por qué importa? Porque este inesperado cruce de personajes ha reavivado el espíritu de comunidad y picardía que caracteriza a Triana, recordándonos que, más allá de los escenarios, el verdadero espectáculo se cuece en los pasillos del barrio. Además, la interacción entre estos íconos locales promete nuevas anécdotas que podrían convertirse en material para futuros sketches, manteniendo viva la tradición del humor sevillano.  
 
-[Ver más detalles]([https://elencuadre.pages.dev/noticias/2026-12-03/005/])
+[Ver más detalles](https://elencuadre.pages.dev/noticias/2026-12-03/005/)
