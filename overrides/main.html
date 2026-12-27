@@ -233,6 +233,25 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* compartir + glosario, integrados en la sala */
 .glossary-link{text-decoration:none}
+/* glosario dentro del index: cada método tarjeta como las del index */
+#genBody .sala-top,#genBody .sala-share{display:none!important}
+#genBody .holo-hero{border:1px solid rgba(255,210,0,.45);background:linear-gradient(135deg,rgba(255,210,0,.16),rgba(255,255,255,.04));border-radius:24px;padding:24px;margin-bottom:16px}
+#genBody .holo-hero h1{color:#ffd200;font-size:clamp(1.9rem,7vw,3.2rem);line-height:.95;margin:0 0 10px}
+#genBody .buscador{position:sticky;top:0;z-index:4;margin:14px 0;padding:14px;border:1px solid rgba(255,210,0,.45);border-radius:20px;background:rgba(10,10,10,.96);box-shadow:0 18px 50px rgba(0,0,0,.5)}
+#genBody .buscador label{display:block;color:#ffd200;font-weight:900;letter-spacing:.08em;text-transform:uppercase;font-size:.75rem;margin-bottom:8px}
+#genBody .buscador input{width:100%;box-sizing:border-box;min-height:52px;border-radius:999px;border:2px solid rgba(255,210,0,.6);background:#111;color:#fff;padding:12px 18px;font-size:16px;outline:none}
+#genBody #glosario-count{color:#ddd;margin-top:8px;font-size:.9rem}
+#genBody .glossary-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:14px}
+#genBody .glossary-row{background:var(--glass,rgba(20,20,28,.72));backdrop-filter:blur(14px) saturate(1.2);border:1px solid rgba(255,255,255,.16);border-radius:20px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.65);text-align:left;margin:0}
+#genBody .glossary-header{padding:16px;cursor:pointer}
+#genBody .glossary-term{color:#fff;font-size:1.1rem;font-weight:900}
+#genBody .glossary-author,#genBody .glossary-term-en{color:#ffd200}
+#genBody .holo-badge{background:#ffd200;color:#000;border-radius:999px;padding:3px 9px;font-weight:800;font-size:.75rem}
+#genBody .glossary-body,#genBody .glossary-definition{color:#e8e8e8;padding:0 16px 16px}
+#genBody .holo-filter-btn{border:1px solid rgba(255,210,0,.5);background:#111;color:#fff;border-radius:999px;padding:8px 14px;margin:0 6px 8px 0;min-height:44px}
+#genBody .holo-filter-btn.active{background:#ffd200;color:#000}
+@media(max-width:640px){#genBody .glossary-list{grid-template-columns:1fr}#genBody .holo-hero{padding:18px}}
+
 .share-room{margin:0 0 26px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,rgba(255,196,0,.10),rgba(5,5,8,.65));padding:14px}
 .share-room .sr-head{display:flex;justify-content:space-between;gap:10px;font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--muted);margin-bottom:12px}
 .share-room .sr-head b{color:var(--yellow);letter-spacing:.12em}
@@ -690,13 +709,21 @@ document.getElementById('shareActive').addEventListener('click',function(){
      var title=(doc.querySelector('h1')||{}).textContent||doc.title;
      body.innerHTML=inner.innerHTML+shareHtml(curUrl,title.trim());
      scroll.scrollTop=0;
-     var inp=body.querySelector('input[type=search],input[type=text]');
-     if(inp&&/glosario/.test(curUrl)){inp.addEventListener('input',function(){
-       var q=inp.value.toLowerCase();
-       body.querySelectorAll('h2,h3,li,p').forEach(function(n){
-         if(n.contains(inp))return;
-         n.style.display=(!q||n.textContent.toLowerCase().indexOf(q)>-1)?'':'none';});
-     });}
+     var inp=body.querySelector('#glosario-buscar')||body.querySelector('input[type=search]');
+     if(inp&&/glosario/.test(curUrl)){
+       var norm=function(t){return (t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')};
+       var rows=[].slice.call(body.querySelectorAll('.glossary-row'));
+       var count=body.querySelector('#glosario-count');
+       var apply=function(){var q=norm(inp.value.trim()),n=0;
+         rows.forEach(function(r){var ok=!q||norm(r.textContent).indexOf(q)>-1;r.style.display=ok?'':'none';if(ok)n++});
+         if(count)count.textContent=n+' de '+rows.length+' métodos';};
+       inp.addEventListener('input',apply);apply();
+       body.querySelectorAll('.holo-filter-btn').forEach(function(b){b.addEventListener('click',function(){
+         body.querySelectorAll('.holo-filter-btn').forEach(function(x){x.classList.remove('active')});b.classList.add('active');
+         var f=b.getAttribute('data-filter'),m=b.getAttribute('data-mechanism'),n=0;
+         rows.forEach(function(r){var ok=m?(r.getAttribute('data-mecanismo')||'')===m:(!f||f==='all'||(r.getAttribute('data-category')||'')===f);r.style.display=ok?'':'none';if(ok)n++});
+         if(count)count.textContent=n+' de '+rows.length+' métodos';});});
+     }
    }).catch(function(){
      body.innerHTML='<p>No ha cargado dentro de la sala.</p><p><a href="'+curUrl+'">Abrir la página permanente →</a></p>';
    });
