@@ -420,6 +420,12 @@ var POSTS=[
   url:"https://youtu.be/dbKgFlVdwpg",
   yt:"https://youtu.be/dbKgFlVdwpg",sp:"https://open.spotify.com/show/18Cg2yjMYpjmqYffJr5gYp",short:"",
  },
+ {tag:"La autopsia",file:"atencion_cliente.mp4",
+  title:'Atención al cliente: tres minutos o la sala de espera se queda sin música',
+  text:"Desde mañana, si pides una persona te la tienen que poner: 95% en menos de 3 minutos de media según el BOE.",
+  src:"BOE · Ley 10/2025",
+  url:"https://elencuadre.pages.dev/analisis/2026-12-27/atencion-cliente/",
+  yt:"https://youtu.be/izuKkHeCbdI",sp:"https://open.spotify.com/show/18Cg2yjMYpjmqYffJr5gYp",short:"https://youtube.com/shorts/5QpRfY1Rw64"},
  {tag:"La autopsia",file:"vivienda_boe.mp4",
   title:'Vivienda: 758,2 millones en el BOE y la casa subiendo al 11,9%',
   text:"Máximo repartido entre 2027 y 2030 en cuatro comunidades según Capitol, mientras la vivienda subió un 11,9% anual según el INE.",
@@ -498,7 +504,7 @@ var cards=POSTS.map(function(p,i){
   return el;
 });
 
-var SHORTS=['📌 Presentación','Vivienda','Bolsillo','Europa','PIB','Repartidores','NY · IA','Cuba'];
+var SHORTS=['📌 Presentación','Atención cliente','Vivienda','Bolsillo','Europa','PIB','Repartidores','NY · IA','Cuba'];
 var clips=POSTS.map(function(p,i){
   var b=document.createElement('button');
   b.type='button'; b.className='clip';
