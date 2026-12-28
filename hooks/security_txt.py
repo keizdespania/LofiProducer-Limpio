@@ -17,7 +17,7 @@ def on_post_build(config):
 
 import re
 
-_GENERATOR = re.compile(r'<meta name="generator"[^>]*>\s*')
+_GENERATOR = re.compile(r'<meta name="?generator"?[^>]*>\s*')
 
 
 def on_post_page(html, page, config):
