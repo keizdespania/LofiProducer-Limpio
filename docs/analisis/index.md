@@ -5,12 +5,12 @@ hide:
 
 <div class="holo-hero">
 <h1>El Archivo del Anti-Medio</h1>
-<p>Todo nuestro arsenal. 118 análisis publicados. Sin filtros, con enlaces verificables.</p>
+<p>Todo nuestro arsenal. 130 análisis publicados. Sin filtros, con enlaces verificables.</p>
 </div>
 
 <div class="holo-filters">
-  <button class="holo-filter-btn active" data-filter="all">Todos (118)</button>
-  <button class="holo-filter-btn" data-filter="diario">Diarios (35)</button>
+  <button class="holo-filter-btn active" data-filter="all">Todos (130)</button>
+  <button class="holo-filter-btn" data-filter="diario">Diarios (47)</button>
   <button class="holo-filter-btn" data-filter="dossier">Dossiers (33)</button>
   <button class="holo-filter-btn" data-filter="angulo">Ángulos (34)</button>
   <button class="holo-filter-btn" data-filter="pildora">Píldoras (12)</button>
@@ -18,6 +18,90 @@ hide:
 
 <div class="ee-adsense-slot" id="adsense-index-top" data-slot="index-top"></div>
 <div class="holo-grid" id="archivo-grid">
+  <a class="holo-card" href="/analisis/2026-12-28/euribor/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-28_euribor.svg" alt="El euríbor sube la fiebre y tu hipoteca paga el termómetro" loading="lazy" >
+    <h3>El euríbor sube la fiebre y tu hipoteca paga el termómetro</h3>
+    <p>Euríbor diario 3,369% el 24/12 y media oficial de noviembre 3,314% según Rankia y el Banco de España/BOE. En el escenario de 150.000 euros a 25 años, 84,31 euros más al mes que en noviembre de 2025.</p>
+    <div class="holo-meta"><span>2026-12-28</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-28/pensiones/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-28_pensiones.svg" alt="Pensiones que suben un 3,5% y un impuesto a la banca que promete casas" loading="lazy" >
+    <h3>Pensiones que suben un 3,5% y un impuesto a la banca que promete casas</h3>
+    <p>Pensiones contributivas +3,5% desde el 1 de enero de 2027 e impuesto a la banca prorrogado con 1.400 millones previstos para vivienda, según El País. Una parte tiene fecha y cuenta; la casa, todavía no.</p>
+    <div class="holo-meta"><span>2026-12-28</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-28/bitcoin/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-28_bitcoin.svg" alt="Bitcoin a 45.176 euros: la foto de las 08:11 y el ascensor con espejo" loading="lazy" >
+    <h3>Bitcoin a 45.176 euros: la foto de las 08:11 y el ascensor con espejo</h3>
+    <p>Bitcoin a 45.176 euros el 28 de diciembre a las 08:11 según CriptoInforme con datos de CoinGecko. Foto con hora, conversión que cuadra y ningún futuro incluido en el precio.</p>
+    <div class="holo-meta"><span>2026-12-28</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-28/inocente/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-28_inocente.svg" alt="Mirar tu saldo tendrá peaje: 28 céntimos desde la cuarta consulta diaria" loading="lazy" >
+    <h3>Mirar tu saldo tendrá peaje: 28 céntimos desde la cuarta consulta diaria</h3>
+    <p>Tres consultas de saldo gratis al día y 28 céntimos por cada vistazo extra: hacemos las cuentas del peaje y preguntamos dónde está el papel.</p>
+    <div class="holo-meta"><span>2026-12-28</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-27/atencion-cliente/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/assets/images/logo-nuevo.svg" alt="Atención al cliente: Tres minutos o la sala de espera se queda sin música" loading="lazy" >
+    <h3>Atención al cliente: Tres minutos o la sala de espera se queda sin música</h3>
+    <p>Desde mañana, si pides una persona te la tienen que poner: 95% en menos de tres minutos de media según el BOE, Ley 10/2025. La media como cortina.</p>
+    <div class="holo-meta"><span>2026-12-27</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-27/vivienda/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/assets/images/logo-nuevo.svg" alt="Vivienda: 758,2 millones en el BOE y la casa subiendo al 11,9%" loading="lazy" >
+    <h3>Vivienda: 758,2 millones en el BOE y la casa subiendo al 11,9%</h3>
+    <p>758,2 millones como máximo estatal de cuatro convenios del BOE entre 2027 y 2030 según Capitol, mientras la vivienda subió un 11,9% anual según el INE. El hasta y el calendario cambian el titular.</p>
+    <div class="holo-meta"><span>2026-12-27</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-27/bolsillo/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/assets/images/logo-nuevo.svg" alt="Bolsillo 2027: te suben por un lado y te cobran por tres" loading="lazy" >
+    <h3>Bolsillo 2027: te suben por un lado y te cobran por tres</h3>
+    <p>Pensiones contributivas +3,5% y salario mínimo de 1.286 euros brutos según El País, pero el gas puede subir un 10% y las telecos de 1 a 7 euros al mes. La resta completa del bolsillo 2027.</p>
+    <div class="holo-meta"><span>2026-12-27</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-27/europa/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/assets/images/logo-nuevo.svg" alt="Europa en zona gris: el dron toca el timbre y se esconde" loading="lazy" >
+    <h3>Europa en zona gris: el dron toca el timbre y se esconde</h3>
+    <p>Polonia afirmó que un dron ruso violó su espacio aéreo y Finlandia habló de probablemente un Kh-101 según El País; el CSIS contó hasta 120 incidentes atribuibles al GRU. Zona gris sin inventar la factura.</p>
+    <div class="holo-meta"><span>2026-12-27</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-27/pib/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-27_pib.jpg" alt="La economía brinda por una décima y tu cartera pide agua" loading="lazy" >
+    <h3>La economía brinda por una décima y tu cartera pide agua</h3>
+    <p>El PIB creció un 0,7% en el tercer trimestre, según el INE, una décima más de lo previsto. Pero el IPC de noviembre fue del 4,0% anual. Crecer no es lo mismo que llegar a fin de mes.</p>
+    <div class="holo-meta"><span>2026-12-27</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-27/repartidores/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-27_repartidores.jpg" alt="Tu hamburguesa llega caliente, el repartidor llega pagando la gasolina" loading="lazy" >
+    <h3>Tu hamburguesa llega caliente, el repartidor llega pagando la gasolina</h3>
+    <p>Huelga de repartidores de Glovo y Uber Eats: 250-300 € al mes de gasolina, teléfono y moto salen de su bolsillo, según Cadena SER. Convenio de 2006 para una app de 2026.</p>
+    <div class="holo-meta"><span>2026-12-27</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-26/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-26_ny_ia.svg" alt="Nueva York le pone la factura a la IA: si gastas como diez mil hervidores, pagas como todos" loading="lazy" >
+    <h3>Nueva York le pone la factura a la IA: si gastas como diez mil hervidores, pagas como todos</h3>
+    <p>Nueva York exige a los centros de datos de 20 MW o más un 70 % renovable en 2040, fin de exenciones y un millón de dólares por megavatio para la comunidad, según la oficina de la gobernadora.</p>
+    <div class="holo-meta"><span>2026-12-26</span></div>
+  </a>
+  <a class="holo-card" href="/analisis/2026-12-26/cuba/" data-category="diario">
+    <div class="holo-badge badge-new">Análisis del Día</div>
+    <img src="/media/imagenes/post_2026-12-26_cuba.svg" alt="Trump quiere Cuba como trofeo, pero Cuba no tiene petróleo: la factura de invadir una isla" loading="lazy" >
+    <h3>Trump quiere Cuba como trofeo, pero Cuba no tiene petróleo: la factura de invadir una isla</h3>
+    <p>Trump mira Cuba como trofeo, pero reconoce que no tiene petróleo: planificación, ultimátum y la factura de invadir una isla, según laSexta, CNN, El País y WSJ.</p>
+    <div class="holo-meta"><span>2026-12-26</span></div>
+  </a>
   <a class="holo-card" href="/analisis/2026-12-22/" data-category="diario">
     <div class="holo-badge badge-new">Análisis del Día</div>
     <img src="/media/imagenes/post_2026-12-22_largo_1.png" alt="La autopsia: 186 diputados, Mesas cerradas y programa aplazado" loading="lazy" >
