@@ -177,6 +177,7 @@ hooks:
   - hooks/seo_fix.py
   - hooks/qa_posts.py
   - hooks/asset_version.py
+  - hooks/security_txt.py
 
 plugins:
   - search:
@@ -198,7 +199,8 @@ extra_javascript:
   - javascripts/consent-elencuadre.js
   - javascripts/ga4-elencuadre.js
 
-extra: {}
+extra:
+  generator: false
 
 markdown_extensions:
   - attr_list
