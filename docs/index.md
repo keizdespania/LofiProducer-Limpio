@@ -1,7 +1,7 @@
 ---
 template: piloto.html
 title: Somos El Encuadre | Podcast — Las noticias, encuadradas con guasa
-description: Podcast de noticias con guasa. Mala y el vecino enfadado: chiste primero, dato con fuente y lo que te cuesta el titular.
+description: "Podcast de noticias con guasa. Mala y el vecino enfadado: chiste primero, dato con fuente y lo que te cuesta el titular."
 hide:
   - navigation
   - toc
