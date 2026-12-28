@@ -38,11 +38,11 @@ hide:
   <div class="holo-card" style="cursor: default;">
     <div class="holo-badge badge-new">📺 Cuartel General</div>
     <h3>YouTube</h3>
-    <p style="margin-bottom: 1rem;">Nuestro formato principal. Vídeos largos con el análisis técnico completo y shorts con lo más destacado del día.</p>
+    <p style="margin-bottom: 1rem;">Videopodcast, Shorts y la playlist oficial del podcast.</p>
     <div style="background: rgba(0,0,0,0.5); padding: 10px; border-radius: 6px; font-family: monospace; color: var(--holo-cyan); font-size: 0.85em; margin-bottom: 1rem; text-align: center; border: 1px solid rgba(0, 240, 255, 0.2);">
-      @SomosElEncuadre
+      @SomosElEncuadre.oficial
     </div>
-    <a href="https://www.youtube.com/@SomosElEncuadre" target="_blank" rel="noopener" class="md-button md-button--primary" style="width: 100%; text-align: center; display: block;">Abrir Canal</a>
+    <a href="https://www.youtube.com/@SomosElEncuadre.oficial" target="_blank" rel="noopener" class="md-button md-button--primary" style="width: 100%; text-align: center; display: block;">Abrir Canal</a>
   </div>
 
   <!-- TikTok -->
@@ -67,6 +67,30 @@ hide:
     <a href="https://x.com/SomosElEncuadre" target="_blank" rel="noopener" class="md-button md-button--primary" style="width: 100%; text-align: center; display: block;">Abrir X</a>
   </div>
 
+  <!-- Spotify -->
+  <div class="holo-card" style="cursor: default;">
+    <div class="holo-badge badge-new">🎙️ Podcast</div>
+    <h3>Spotify</h3>
+    <p style="margin-bottom: 1rem;">El podcast en audio: Mala y el vecino enfadado, dato con fuente y guasa.</p>
+    <a href="https://open.spotify.com/show/18Cg2yjMYpjmqYffJr5gYp" target="_blank" rel="noopener" class="md-button md-button--primary" style="width: 100%; text-align: center; display: block;">Escuchar en Spotify</a>
+  </div>
+
+  <!-- iVoox -->
+  <div class="holo-card" style="cursor: default;">
+    <div class="holo-badge badge-new">🎧 Podcast</div>
+    <h3>iVoox</h3>
+    <p style="margin-bottom: 1rem;">Los mismos episodios en iVoox, con su comunidad para comentar.</p>
+    <a href="https://go.ivoox.com/sq/3267015" target="_blank" rel="noopener" class="md-button md-button--primary" style="width: 100%; text-align: center; display: block;">Escuchar en iVoox</a>
+  </div>
+
+  <!-- Telegram -->
+  <div class="holo-card" style="cursor: default;">
+    <div class="holo-badge badge-guide">✈️ Avisos</div>
+    <h3>Telegram</h3>
+    <p style="margin-bottom: 1rem;">Cada episodio y cada post, directo al móvil sin algoritmo de por medio.</p>
+    <a href="https://t.me/somoselencuadre" target="_blank" rel="noopener" class="md-button md-button--primary" style="width: 100%; text-align: center; display: block;">Abrir Telegram</a>
+  </div>
+
   <!-- Email -->
   <div class="holo-card" style="cursor: default;">
     <div class="holo-badge badge-guide">🔒 Directo</div>
@@ -79,6 +103,9 @@ hide:
   </div>
 
 </div>
+
+<h2 class="holo-section-title">Correcciones</h2>
+<p>¿Un error en una pieza? Escríbenos a <a href="mailto:somoselencuadre@gmail.com">somoselencuadre@gmail.com</a> con la pieza y el dato. Corregimos en la misma pieza y dejamos constancia. Método completo en <a href="../sobre/">Método, autoría y correcciones</a>.</p>
 
 <h2 class="holo-section-title">Filtraciones y Seguridad</h2>
 

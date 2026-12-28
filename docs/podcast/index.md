@@ -1,86 +1,46 @@
 ---
+title: Somos El Encuadre Podcast
+description: Podcast de noticias con guasa. Mala y el vecino enfadado: chiste primero, dato con fuente y lo que te cuesta el titular. En YouTube, Spotify e iVoox.
 hide:
   - navigation
 ---
 
 <div class="holo-hero">
-  <h1>El Podcast del Encuadre</h1>
-  <p>Los analisis diarios en formato audio. Voz de Alvaro + musica CC0.</p>
+  <h1>Somos El Encuadre | Podcast</h1>
+  <p>Podcast de noticias con guasa. Mala y el vecino enfadado: chiste primero, dato con fuente y lo que te cuesta el titular.</p>
 </div>
 
-<p style="text-align:center;color:#888;"><b>6 episodios</b></p>
+Actualidad, política, economía e IA sin humo, en modo comedia. Cada episodio nace de un post de esta web: dato, fuente y método, y al final la pregunta de siempre, ¿quién paga la factura?
 
-<div class="holo-grid">
-  <div class="holo-card" style="cursor: default;">
-    <div class="holo-badge badge-new">Episodio</div>
-    <h3>El Encuadre - 19 de noviembre de 2026</h3>
-    <p>Analisis del dia en audio. Voz de Alvaro + musica CC0 de fondo.</p>
-    <div style="background: rgba(0,0,0,0.5); padding: 12px; border-radius: 8px; border: 1px solid rgba(0, 240, 255, 0.2); margin-bottom: 1rem;">
-      <audio controls preload="none" style="width: 100%;"><source src="2026-11-19.mp3" type="audio/mpeg"></audio>
-    </div>
-    <div class="holo-meta">
-      <span>13 min | 11.9 MB</span>
-      <a href="2026-11-19.mp3" download style="color: var(--holo-cyan); text-decoration: none;">Descargar</a>
-    </div>
-  </div>
-  <div class="holo-card" style="cursor: default;">
-    <div class="holo-badge badge-new">Episodio</div>
-    <h3>El Encuadre - 18 de noviembre de 2026</h3>
-    <p>Analisis del dia en audio. Voz de Alvaro + musica CC0 de fondo.</p>
-    <div style="background: rgba(0,0,0,0.5); padding: 12px; border-radius: 8px; border: 1px solid rgba(0, 240, 255, 0.2); margin-bottom: 1rem;">
-      <audio controls preload="none" style="width: 100%;"><source src="2026-11-18.mp3" type="audio/mpeg"></audio>
-    </div>
-    <div class="holo-meta">
-      <span>11 min | 10.2 MB</span>
-      <a href="2026-11-18.mp3" download style="color: var(--holo-cyan); text-decoration: none;">Descargar</a>
-    </div>
-  </div>
-  <div class="holo-card" style="cursor: default;">
-    <div class="holo-badge badge-new">Episodio</div>
-    <h3>El Encuadre - 17 de noviembre de 2026</h3>
-    <p>Analisis del dia en audio. Voz de Alvaro + musica CC0 de fondo.</p>
-    <div style="background: rgba(0,0,0,0.5); padding: 12px; border-radius: 8px; border: 1px solid rgba(0, 240, 255, 0.2); margin-bottom: 1rem;">
-      <audio controls preload="none" style="width: 100%;"><source src="2026-11-17.mp3" type="audio/mpeg"></audio>
-    </div>
-    <div class="holo-meta">
-      <span>12 min | 11.0 MB</span>
-      <a href="2026-11-17.mp3" download style="color: var(--holo-cyan); text-decoration: none;">Descargar</a>
-    </div>
-  </div>
-  <div class="holo-card" style="cursor: default;">
-    <div class="holo-badge badge-new">Episodio</div>
-    <h3>El Encuadre - 16 de noviembre de 2026</h3>
-    <p>Analisis del dia en audio. Voz de Alvaro + musica CC0 de fondo.</p>
-    <div style="background: rgba(0,0,0,0.5); padding: 12px; border-radius: 8px; border: 1px solid rgba(0, 240, 255, 0.2); margin-bottom: 1rem;">
-      <audio controls preload="none" style="width: 100%;"><source src="2026-11-16.mp3" type="audio/mpeg"></audio>
-    </div>
-    <div class="holo-meta">
-      <span>12 min | 11.0 MB</span>
-      <a href="2026-11-16.mp3" download style="color: var(--holo-cyan); text-decoration: none;">Descargar</a>
-    </div>
-  </div>
-  <div class="holo-card" style="cursor: default;">
-    <div class="holo-badge badge-new">Episodio</div>
-    <h3>El Encuadre - 15 de noviembre de 2026</h3>
-    <p>Analisis del dia en audio. Voz de Alvaro + musica CC0 de fondo.</p>
-    <div style="background: rgba(0,0,0,0.5); padding: 12px; border-radius: 8px; border: 1px solid rgba(0, 240, 255, 0.2); margin-bottom: 1rem;">
-      <audio controls preload="none" style="width: 100%;"><source src="2026-11-15.mp3" type="audio/mpeg"></audio>
-    </div>
-    <div class="holo-meta">
-      <span>13 min | 11.7 MB</span>
-      <a href="2026-11-15.mp3" download style="color: var(--holo-cyan); text-decoration: none;">Descargar</a>
-    </div>
-  </div>
-  <div class="holo-card" style="cursor: default;">
-    <div class="holo-badge badge-new">Episodio</div>
-    <h3>El Encuadre - 14 de noviembre de 2026</h3>
-    <p>Analisis del dia en audio. Voz de Alvaro + musica CC0 de fondo.</p>
-    <div style="background: rgba(0,0,0,0.5); padding: 12px; border-radius: 8px; border: 1px solid rgba(0, 240, 255, 0.2); margin-bottom: 1rem;">
-      <audio controls preload="none" style="width: 100%;"><source src="2026-11-14.mp3" type="audio/mpeg"></audio>
-    </div>
-    <div class="holo-meta">
-      <span>11 min | 10.3 MB</span>
-      <a href="2026-11-14.mp3" download style="color: var(--holo-cyan); text-decoration: none;">Descargar</a>
-    </div>
-  </div>
-</div>
+## Escúchalo donde quieras
+
+- [YouTube @SomosElEncuadre.oficial](https://www.youtube.com/@SomosElEncuadre.oficial) — videopodcast y Shorts
+- [Spotify](https://open.spotify.com/show/18Cg2yjMYpjmqYffJr5gYp) — solo audio
+- [iVoox](https://go.ivoox.com/sq/3267015) — solo audio, 13 episodios
+- [Telegram](https://t.me/somoselencuadre) — avisos de cada episodio
+
+## Últimos episodios
+
+### 28 de diciembre de 2026
+- [El euríbor sube la fiebre y tu hipoteca paga el termómetro](../analisis/2026-12-28/euribor/index.md) · [YouTube](https://youtu.be/K5JvgVF9xkY) · [Spotify](https://open.spotify.com/episode/1jPAObi29q1YrrIJTYkVba)
+- [Pensiones que suben un 3,5% y un impuesto a la banca que llega tarde](../analisis/2026-12-28/pensiones/index.md) · [YouTube](https://youtu.be/IlAEd_0Z0o4) · [Spotify](https://open.spotify.com/episode/249rHAomgRyEjPA98QFOFf)
+- [Bitcoin a 45.176 euros: la foto de las 08:11 y el ascensor con espejo](../analisis/2026-12-28/bitcoin/index.md) · [YouTube](https://youtu.be/NYn92HHzwDY) · [Spotify](https://open.spotify.com/episode/55vyfKsUyBqiCWvkmh9IYM)
+- [Mirar tu saldo tendrá peaje: 28 céntimos desde la cuarta consulta diaria](../analisis/2026-12-28/inocente/index.md) · [YouTube](https://youtu.be/jNQ2UMv4oHs) · [Spotify](https://open.spotify.com/episode/2rIfvTytGH8pQPEqSXZjWH)
+
+### 27 de diciembre de 2026
+- [Atención al cliente: tres minutos o la sala de espera se convierte en peaje](../analisis/2026-12-27/atencion-cliente/index.md) · [YouTube](https://youtu.be/izuKkHeCbdI) · [Spotify](https://open.spotify.com/episode/6ipBZuhIxHmb6TY8jp9ypc)
+- [Vivienda: 758,2 millones en el BOE y la casa subiendo a la luna](../analisis/2026-12-27/vivienda/index.md) · [YouTube](https://youtu.be/iVIMMbsBrlI) · [Spotify](https://open.spotify.com/episode/1pnPzeM5V4u0UDgyNSesOe)
+- [Bolsillo 2027: te suben por un lado y te cobran por tres](../analisis/2026-12-27/bolsillo/index.md) · [YouTube](https://youtu.be/i9HuTeb8hMQ) · [Spotify](https://open.spotify.com/episode/1MP7ECmkExE14kGmMvLh3q)
+- [Europa en zona gris: el dron toca el timbre y se esconde la mano](../analisis/2026-12-27/europa/index.md) · [YouTube](https://youtu.be/I4rzeVZOr5M) · [Spotify](https://open.spotify.com/episode/5lLz57AdL4aFUyjHO1o4Sl)
+- [La economía brinda por una décima y tu cartera pide agua](../analisis/2026-12-27/pib/index.md) · [YouTube](https://youtu.be/MOabD6fh6wU) · [Spotify](https://open.spotify.com/episode/6ssVRqkxZRsLEM1xlrRwkt)
+- [Tu hamburguesa llega caliente, el repartidor llega pagando](../analisis/2026-12-27/repartidores/index.md) · [YouTube](https://youtu.be/iwGj_ddRLwA) · [Spotify](https://open.spotify.com/episode/2YE88CPJtidlNzSzzVhzOR)
+
+### 26 de diciembre de 2026
+- [Nueva York le pone la factura a la IA](../analisis/2026-12-26/index.md) · [YouTube](https://youtu.be/90D-d49IKVI) · [Spotify](https://open.spotify.com/episode/210IHfwosumzJ3NySCgNlM)
+- [Trump quiere Cuba como trofeo, pero Cuba no tiene petróleo que regalar](../analisis/2026-12-26/cuba/index.md) · [YouTube](https://youtu.be/ZT6ChpgG4pg) · [Spotify](https://open.spotify.com/episode/4xD7HAGjQBhbXiaIylkqBf)
+
+Y el capítulo cero, la presentación del programa, en [YouTube](https://youtu.be/dbKgFlVdwpg) e [iVoox](https://go.ivoox.com/sq/3267015).
+
+## Cómo se hace
+
+Guion con dato y fuente, voz de Mala, canción propia de cabecera y música bajo la voz. Usamos IA en la producción y lo declaramos; el método completo está en [Método, autoría y correcciones](../sobre.md).
