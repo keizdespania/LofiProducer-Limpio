@@ -23,6 +23,15 @@ body{background:#050505!important;color:#fff!important}
 .glossary-author,.glossary-term-en{color:#ffd200!important}
 .holo-badge{background:#ffd200!important;color:#000!important;border-radius:999px!important;padding:3px 9px!important;font-weight:800}
 .glossary-body,.glossary-definition{color:#e8e8e8!important;padding:0 16px 16px!important}
+.glossary-definition{display:none}
+.glossary-row.expanded .glossary-definition{display:block}
+.glossary-arrow{display:inline-block;transition:transform .15s}
+.glossary-row.expanded .glossary-arrow{transform:rotate(180deg)}
+.glossary-header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.glossary-header-left{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.glossary-header-right{display:flex;align-items:center;gap:10px}
+.holo-filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+#glosario-vacio{display:none;padding:22px;text-align:center;color:#ddd;border:1px dashed rgba(255,210,0,.5);border-radius:18px;margin:14px 0}
 .sala-share{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
 .sala-share a,.sala-share button{background:#ffd200;color:#000!important;border:0;border-radius:999px;padding:10px 16px;font-weight:900;text-decoration:none;cursor:pointer}
 @media(max-width:640px){.md-content__inner{margin:0 10px}.holo-hero{padding:20px!important}.glossary-header{padding:14px!important}}
@@ -45,9 +54,9 @@ body{background:#050505!important;color:#fff!important}
 <div class="buscador"><label for="glosario-buscar">🔎 Buscar técnica</label><input id="glosario-buscar" type="search" placeholder="Ej.: miedo, autoridad, sesgo…" autocomplete="off"><div id="glosario-count">58 técnicas</div></div>
 <div class="holo-filters">
   <button class="holo-filter-btn active" data-filter="all">Todas (58)</button>
-  <button class="holo-filter-btn" data-filter="bernays">Propaganda (6)</button>
+  <button class="holo-filter-btn" data-filter="bernays">Propaganda (7)</button>
   <button class="holo-filter-btn" data-filter="kahneman">Sesgos (13)</button>
-  <button class="holo-filter-btn" data-filter="chomsky">Medios (3)</button>
+  <button class="holo-filter-btn" data-filter="chomsky">Medios (4)</button>
   <button class="holo-filter-btn" data-filter="lebon">Masas (11)</button>
   <button class="holo-filter-btn" data-filter="cialdini">Persuasión (7)</button>
   <button class="holo-filter-btn" data-filter="ipa">IPA 1937 (7)</button>
@@ -941,10 +950,36 @@ body{background:#050505!important;color:#fff!important}
   </div>
 </div>
 
+<div id="glosario-vacio">Ninguna técnica coincide. Prueba con otra palabra o pulsa «Todas».</div>
 <script>
-(function(){var q=document.getElementById('glosario-buscar'),c=document.getElementById('glosario-count'),rows=[].slice.call(document.querySelectorAll('.glossary-row'));
-function norm(x){return x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
-q.addEventListener('input',function(){var v=norm(q.value.trim()),n=0;rows.forEach(function(r){var ok=!v||norm(r.textContent).indexOf(v)>-1;r.style.display=ok?'':'none';if(ok)n++});c.textContent=n+(n===1?' técnica':' técnicas')+(v?' para “'+q.value.trim()+'”':'');});
+(function(){
+var q=document.getElementById('glosario-buscar'),c=document.getElementById('glosario-count'),
+vacio=document.getElementById('glosario-vacio'),
+rows=[].slice.call(document.querySelectorAll('.glossary-row')),
+catBtns=[].slice.call(document.querySelectorAll('[data-filter]')),
+mecBtns=[].slice.call(document.querySelectorAll('[data-mechanism]')),
+cat='all',mec='';
+function norm(x){return (x||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+function recount(btns,attr,rowAttr){btns.forEach(function(b){var v=b.getAttribute(attr),n=v==='all'?rows.length:rows.filter(function(r){return r.getAttribute(rowAttr)===v}).length;b.textContent=b.textContent.replace(/\(\d+\)/,'('+n+')')})}
+recount(catBtns,'data-filter','data-category');recount(mecBtns,'data-mechanism','data-mecanismo');
+function apply(){
+ var v=norm(q.value.trim()),n=0;
+ rows.forEach(function(r){
+  var ok=(cat==='all'||r.getAttribute('data-category')===cat)
+      &&(!mec||r.getAttribute('data-mecanismo')===mec)
+      &&(!v||norm(r.textContent).indexOf(v)>-1);
+  r.style.display=ok?'':'none';if(ok)n++;
+ });
+ c.textContent=n+(n===1?' técnica':' técnicas')+(v?' para “'+q.value.trim()+'”':'');
+ if(vacio)vacio.style.display=n?'none':'block';
+ catBtns.forEach(function(b){var on=b.getAttribute('data-filter')===cat;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on)});
+ mecBtns.forEach(function(b){var on=b.getAttribute('data-mechanism')===mec;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on)});
+}
+catBtns.forEach(function(b){b.type='button';b.addEventListener('click',function(){cat=b.getAttribute('data-filter');if(cat==='all')mec='';apply()})});
+mecBtns.forEach(function(b){b.type='button';b.addEventListener('click',function(){var v=b.getAttribute('data-mechanism');mec=(mec===v?'':v);apply()})});
+q.addEventListener('input',apply);
+apply();
 })();
 </script>
+
 <div style="margin:32px 0 48px;text-align:center"><a class="volver-inicio" href="/" aria-label="Volver a inicio">← Volver a inicio</a></div>
