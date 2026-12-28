@@ -7,8 +7,8 @@ theme:
   custom_dir: overrides
   name: material
   language: es
-  logo: assets/images/logo.jpg
-  favicon: assets/images/logo.jpg
+  logo: assets/images/logo-nuevo.svg
+  favicon: assets/images/logo-nuevo.svg
   palette:
     - scheme: slate
       primary: custom
