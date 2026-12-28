@@ -1,6 +1,6 @@
 ---
 title: Somos El Encuadre Podcast
-description: Podcast de noticias con guasa. Mala y el vecino enfadado: chiste primero, dato con fuente y lo que te cuesta el titular. En YouTube, Spotify e iVoox.
+description: "Podcast de noticias con guasa. Mala y el vecino enfadado: chiste primero, dato con fuente y lo que te cuesta el titular. En YouTube, Spotify e iVoox."
 hide:
   - navigation
 ---

@@ -1,4 +1,6 @@
 ---
+title: Contacto
+description: "Contacta con Somos El Encuadre: correcciones, rectificaciones y propuestas de titulares para encuadrar."
 hide:
   - navigation
 ---
