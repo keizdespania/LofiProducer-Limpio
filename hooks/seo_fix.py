@@ -219,12 +219,19 @@ def _write_feed(site, locs):
             continue
         h = f.read_text(encoding="utf-8", errors="ignore")
         tm = re.search(r"<title>(.*?)</title>", h, flags=re.S)
-        dm = (re.search(r'name=["\']description["\'][^>]*content=["\']([^"\']*)', h)
-              or re.search(r'content=["\']([^"\']*)["\'][^>]*name=["\']description["\']', h)
-              or re.search(r'property=["\']og:description["\'][^>]*content=["\']([^"\']*)', h))
+        desc = ""
+        for tag in re.findall(r"<meta[^>]+>", h):
+            if "og:description" in tag or 'name="description"' in tag or "name=description" in tag:
+                cm = re.search(r'content=(?:"([^"]*)"|\'([^\']*)\'|([^ >]+))', tag)
+                if cm:
+                    cand = html.unescape(next(g for g in cm.groups() if g)).strip()
+                    if cand and cand != DESC:
+                        desc = cand
+                        break
+                    desc = desc or cand
         title = html.unescape(tm.group(1)).strip() if tm else loc
-        title = re.sub(r"\s*-\s*Somos El Encuadre\s*$", "", title)
-        desc = html.unescape(dm.group(1)).strip() if dm else DESC
+        title = re.sub(r"\s*[-|]\s*Somos El Encuadre\s*$", "", title)
+        desc = desc or DESC
         items.append((m.group(1), loc, title, desc))
     items.sort(reverse=True)
     items = items[:30]
