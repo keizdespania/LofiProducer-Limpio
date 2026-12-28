@@ -13,3 +13,13 @@ def on_post_build(config):
     os.makedirs(out, exist_ok=True)
     with open(os.path.join(out, "security.txt"), "w", encoding="utf-8") as f:
         f.write(CONTENT)
+
+
+import re
+
+_GENERATOR = re.compile(r'<meta name="generator"[^>]*>\s*')
+
+
+def on_post_page(html, page, config):
+    """Quita el meta generator (versiones MkDocs/Material) de cada página."""
+    return _GENERATOR.sub("", html)
