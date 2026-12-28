@@ -72,6 +72,31 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   background:rgba(0,0,0,.5);backdrop-filter:blur(8px);border-radius:50%}
 .socials a:hover{border-color:var(--yellow);color:var(--yellow)}
 .socials svg{width:18px;height:18px;fill:currentColor}
+/* menú global (desplegable) de la sala */
+.top{position:relative;z-index:60}
+.menu-btn{display:none;cursor:pointer;color:inherit;font:inherit}
+.global-menu{position:absolute;top:calc(100% + 10px);right:0;z-index:70;
+  min-width:min(320px,calc(100vw - 28px));padding:8px;border-radius:18px;
+  border:1px solid var(--line);background:rgba(8,8,8,.94);backdrop-filter:blur(14px);
+  box-shadow:0 24px 60px rgba(0,0,0,.65)}
+.global-menu[hidden]{display:none}
+.global-menu a{display:flex;align-items:center;justify-content:space-between;gap:12px;
+  min-height:48px;padding:10px 14px;border-radius:12px;text-decoration:none;
+  font-size:16px;font-weight:700;color:inherit}
+.global-menu a small{font-size:11px;font-weight:600;color:var(--muted)}
+.global-menu a:hover,.global-menu a:focus-visible{background:rgba(255,210,62,.12);color:var(--yellow);outline:none}
+.global-menu .gm-socials{display:flex;gap:8px;padding:8px 6px 4px;border-top:1px solid var(--line);margin-top:6px}
+.global-menu .gm-socials a{flex:1;justify-content:center;min-height:44px;font-size:13px;
+  border:1px solid var(--line);border-radius:999px}
+@media(max-width:900px){
+  .top .archive-links,.top .glossary-link,.top .pill.mode{display:none}
+  .menu-btn{display:inline-flex;align-items:center;gap:7px}
+  .brand small{display:none}.brand b{font-size:16px}
+}
+@media(max-width:640px){
+  .top .socials{display:none}
+  .global-menu{left:0;right:0;min-width:0}
+}
 @media(max-width:640px){.pill.mode{display:none}.brand{gap:6px}.brand b{font-size:12px;white-space:nowrap}
 .brand small{display:none}.brand img{width:32px;height:32px;border-radius:8px}
 .top{gap:6px}.top .tools{gap:5px}
@@ -310,7 +335,22 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
         <a href="https://x.com/SomosElEncuadre" target="_blank" rel="noopener" aria-label="X de Somos El Encuadre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644z"/></svg></a>
       </nav>
       <button class="pill" id="bgToggle" type="button"><span class="long">Ver </span>sala vacía</button>
+      <button class="pill menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="globalMenu" aria-haspopup="true"><span aria-hidden="true">☰</span> Menú</button>
     </div>
+    <nav class="global-menu" id="globalMenu" aria-label="Menú principal" hidden>
+      <a href="/">Inicio <small>la sala</small></a>
+      <a class="gen-link" href="/analisis/">Archivo <small>todos los posts</small></a>
+      <a class="gen-link" href="/glosario/">Glosario <small>58 métodos</small></a>
+      <a class="gen-link" href="/podcast/">Podcast <small>YouTube · Spotify · iVoox</small></a>
+      <a class="gen-link" href="/sobre/">Método <small>autoría y correcciones</small></a>
+      <a class="gen-link" href="/contacto/">Contacto <small>escríbenos</small></a>
+      <a class="gen-link" href="/noticias/">Noticias <small>archivo breve</small></a>
+      <div class="gm-socials">
+        <a href="https://www.tiktok.com/@somos.el.encuadre" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.instagram.com/somoselencuadre" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://x.com/SomosElEncuadre" target="_blank" rel="noopener">X</a>
+      </div>
+    </nav>
   </header>
 
   <div class="headline">
@@ -794,8 +834,22 @@ document.getElementById('shareActive').addEventListener('click',function(){
    var u=new URL(a.href,location.href);
    if(u.origin===location.origin){e.preventDefault();e.stopPropagation();openGen(u.href);}
  },true);
+ /* menú global desplegable */
+ var menuBtn=document.getElementById('menuBtn'),globalMenu=document.getElementById('globalMenu');
+ function setMenu(open){
+   globalMenu.hidden=!open;
+   menuBtn.setAttribute('aria-expanded',open?'true':'false');
+ }
+ menuBtn.addEventListener('click',function(e){e.stopPropagation();setMenu(globalMenu.hidden);});
+ globalMenu.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false);});
+ document.addEventListener('click',function(e){
+   if(!globalMenu.hidden&&!e.target.closest('.top'))setMenu(false);
+ });
+ document.addEventListener('keydown',function(e){
+   if(e.key==='Escape'&&!globalMenu.hidden){setMenu(false);menuBtn.focus();}
+ });
  /* glosario y archivo también dentro */
- document.querySelectorAll('.glossary-link,.archive-links a').forEach(function(a){
+ document.querySelectorAll('.glossary-link,.archive-links a,.global-menu a.gen-link').forEach(function(a){
    a.addEventListener('click',function(e){e.preventDefault();openGen(a.href,a.textContent.trim().toLowerCase()+'.mp4');});
  });
 })();
