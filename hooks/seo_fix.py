@@ -76,6 +76,13 @@ def _post_page(output, page):
         output = re.sub(r"<title>.*?</title>",
                         "<title>" + _esc(ptitle) + "</title>", output, count=1, flags=re.S)
         title = ptitle
+    if meta.get("title") and url not in PAGE_META:
+        # La nav trunca titulos a ~60 caracteres; el <title> usa el completo
+        full = str(meta["title"]).strip()
+        if "Somos El Encuadre" not in full:
+            full += " | Somos El Encuadre"
+        output = re.sub(r"<title>.*?</title>",
+                        "<title>" + _esc(full) + "</title>", output, count=1, flags=re.S)
     if not desc:
         desc = DESC
     if not title:
@@ -212,7 +219,9 @@ def _write_feed(site, locs):
             continue
         h = f.read_text(encoding="utf-8", errors="ignore")
         tm = re.search(r"<title>(.*?)</title>", h, flags=re.S)
-        dm = re.search(r'name=["\']description["\']\s+content=["\']([^"\']*)', h)
+        dm = (re.search(r'name=["\']description["\'][^>]*content=["\']([^"\']*)', h)
+              or re.search(r'content=["\']([^"\']*)["\'][^>]*name=["\']description["\']', h)
+              or re.search(r'property=["\']og:description["\'][^>]*content=["\']([^"\']*)', h))
         title = html.unescape(tm.group(1)).strip() if tm else loc
         title = re.sub(r"\s*-\s*Somos El Encuadre\s*$", "", title)
         desc = html.unescape(dm.group(1)).strip() if dm else DESC
