@@ -2,29 +2,30 @@
 User-agent: *
 Allow: /
 Disallow: /search/
-Disallow: /en/
-Disallow: /fr/
-Disallow: /de/
-Disallow: /pt/
 
-# Sitemap explícito
+# Sitemap explicito
 Sitemap: https://elencuadre.pages.dev/sitemap.xml
 
-# LLMs (GPTBot, ClaudeBot, Perplexity, etc.) - permitidos
+# LLMs (GPTBot, ClaudeBot, Perplexity, etc.) - permitidos, sin /search/
 User-agent: GPTBot
 Allow: /
+Disallow: /search/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /search/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /search/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /search/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /search/
 
-# Política de cita (Art. 32 LPI)
+# Politica de cita (Art. 32 LPI)
 # Citar titulares con enlace es bienvenido.
