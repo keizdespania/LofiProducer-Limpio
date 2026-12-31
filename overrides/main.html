@@ -120,7 +120,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .card{width:84vw;top:57%}
   .card .bar{padding:8px 14px}
   .arrow{width:40px;height:40px}
-  .controls{padding:2px 0 8px}
+  .controls{position:relative;z-index:40;padding:2px 0 8px}
   .clip{height:40px}
   .tl-head{font-size:10.5px;flex-wrap:nowrap;white-space:nowrap}
   .tl-head .ext,#timecode{display:none}
@@ -157,7 +157,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .card:not(.active) .meta a{pointer-events:none}
 
 /* flechas + contador */
-.controls{display:flex;align-items:center;justify-content:center;gap:16px;padding:4px 0 12px}
+.controls{position:relative;z-index:40;display:flex;align-items:center;justify-content:center;gap:16px;padding:4px 0 12px}
 .arrow{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
   background:rgba(0,0,0,.55);backdrop-filter:blur(8px);font-size:20px;line-height:1}
 .arrow:hover{background:var(--yellow);color:#111}
@@ -167,7 +167,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @media(max-width:640px){.hint{display:none}}
 
 /* timeline de editor */
-.timeline{background:rgba(5,5,8,.78);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.12);
+.timeline{position:relative;z-index:40;background:rgba(5,5,8,.78);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.12);
   border-radius:16px;padding:12px 14px 14px}
 .tl-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;
   font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--muted)}
@@ -486,6 +486,24 @@ var POSTS=[
   url:"https://youtu.be/dbKgFlVdwpg",
   yt:"https://youtu.be/dbKgFlVdwpg",sp:"https://open.spotify.com/show/18Cg2yjMYpjmqYffJr5gYp",short:"",
  },
+ {tag:"La autopsia",file:"cuba_bajo_fuego.mp4",
+  title:"Cuba bajo fuego de Trump",
+  text:"CNN en Español: Trump llamó ataque de precisión a la acción contra Cuba; analistas señalan pocas pruebas.",
+  src:"CNN en Español",
+  url:"https://elencuadre.pages.dev/analisis/2026-12-30/cuba/",
+  yt:"https://youtu.be/gYyveYASNms",sp:"https://open.spotify.com/episode/2BBANJVbpK0mdiG7YxItNK",short:"https://youtube.com/shorts/TKqkbEXlT1s"},
+ {tag:"Bolsillo",file:"vivienda_93m.mp4",
+  title:"93 millones para alquiler y ni una convocatoria abierta",
+  text:"93.518.700 euros y 17.318 beneficiarios previstos según Marina Baixa Digital y BOE-A-2026-27311; convenio 2027-2030.",
+  src:"Marina Baixa Digital · BOE",
+  url:"https://elencuadre.pages.dev/analisis/2026-12-30/vivienda/",
+  yt:"https://youtu.be/rFN9Q13XRP8",sp:"https://open.spotify.com/episode/6mPhUULYsiTrolB4bqe2Ow",short:"https://youtube.com/shorts/g6bvD-i6kvI"},
+ {tag:"La autopsia",file:"diaq_datos.mp4",
+  title:"Te roban los datos hoy y te los leen mañana",
+  text:"Cadena SER: datos robados hoy podrían leerse mañana; AEPD más de 8.800 brechas en 2026.",
+  src:"Cadena SER · AEPD",
+  url:"https://elencuadre.pages.dev/analisis/2026-12-30/diaq/",
+  yt:"https://youtu.be/Te_wMdPs_Rk",sp:"https://open.spotify.com/episode/6Yv3hf8Raac2L4VapTmNPW",short:"https://youtube.com/shorts/uALvsGwJVWU"},
  {tag:"Bolsillo",file:"luz_2026.mp4",
   title:"Te venden un euro al mes como si hubieran domado la factura gigante",
   text:"Casa tipo 11,99 €/año según Casa kWh; cargos -4,2% frente -5,6% propuesto. BOE-A-2026-27419 y BOE-A-2026-27471.",
@@ -612,7 +630,7 @@ var cards=POSTS.map(function(p,i){
   return el;
 });
 
-var SHORTS=['📌 Presentación','Euríbor','Pensiones','Bitcoin','Peaje saldo','Atención cliente','Vivienda','Bolsillo','Europa','PIB','Repartidores','NY · IA','Cuba'];
+var SHORTS=['📌 Presentación','Cuba','Vivienda 93M','DíaQ','Luz','Carburantes','Sabadell','Euríbor','Pensiones','Bitcoin','Peaje saldo','Atención cliente','Vivienda','Bolsillo','Europa','PIB','Repartidores','NY · IA','Cuba'];
 var clips=POSTS.map(function(p,i){
   var b=document.createElement('button');
   b.type='button'; b.className='clip';
