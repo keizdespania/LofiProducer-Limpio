@@ -114,3 +114,6 @@
 /noticias/2026-12-16/* /noticias/ 301
 /citas/* /analisis/ 301
 /pildoras/* /analisis/ 301
+# Search Console 2026-12-31: /inicio/ 404 -> home
+/inicio / 301
+/inicio/ / 301
